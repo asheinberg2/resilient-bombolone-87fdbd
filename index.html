@@ -504,8 +504,7 @@ function movieInfo(m){
  const query=encodeURIComponent(m.title+' '+m.year);
  const imdb=src.id ? `https://www.imdb.com/title/${src.id}/` : `https://www.imdb.com/find/?q=${query}&s=tt`;
  const rt='https://www.rottentomatoes.com/search?search='+encodeURIComponent(m.title);
- const trailer=src.id ? imdb+'videogallery/?contentType=Trailer' :
-   'https://www.youtube.com/results?search_query='+query+'%20official%20trailer';
+ const trailer='https://www.youtube.com/results?search_query='+query+'%20official%20trailer';
  const watch='https://www.justwatch.com/us/search?q='+encodeURIComponent(m.title);
  const external='target="_blank" rel="noopener noreferrer"';
  const facts=[
@@ -519,7 +518,7 @@ function movieInfo(m){
    <div class="movie-meta">${facts}</div>
    <p class="movie-desc">${escapeHTML(m.summary)}</p>
    <div class="movie-links">
-     <a href="${trailer}" ${external}>▶ Trailers</a>
+     <a href="${trailer}" ${external}>▶ Trailers on YouTube</a>
      <a href="${watch}" ${external} title="Check streaming, rental and purchase options on JustWatch US">Where to watch ↗</a>
    </div>
    </div>`;
