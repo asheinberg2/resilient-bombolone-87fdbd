@@ -36,11 +36,18 @@
 #ratedPanel p{font-size:13px;color:var(--muted);margin:5px 0 16px}
 #ratedSearch{font-size:16px;background:white;margin-bottom:14px}
 .rating-history{list-style:none;padding:0;margin:0;border-radius:12px;background:white;border:1px solid var(--border)}
-.rating-history li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;overflow-wrap:anywhere}
+.rating-history .poster-frame{width:64px;height:96px}
+.rating-history .rated-genre{color:var(--muted);font-size:12px;margin-top:2px}
+.rating-history li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:14px;overflow-wrap:anywhere}
 .rating-history li+li{border-top:1px solid var(--border)}
 .rating-history small{color:var(--muted);font-weight:500}
 .rating-history .secondary-btn{padding:9px 12px;white-space:nowrap;font-size:12px}
-.rating-history .small-chip{white-space:normal}
+.rating-history .small-chip{white-space:normal;font-size:11px}
+@media(max-width:480px){
+ .rating-history li{grid-template-columns:auto minmax(0,1fr);gap:8px 12px;padding:12px}
+ .rating-history .poster-frame{grid-row:span 2;align-self:start;width:76px;height:114px}
+ .rating-history .secondary-btn{grid-column:2;justify-self:start;padding:7px 12px}
+}
 </style>
 </head>
 <body>
@@ -117,7 +124,7 @@
       <h1 id="ratedHeading">Already Rated</h1>
       <p>These scores help rank your recommendations. Ratings saved in this browser appear first. A new family score replaces the original score for that movie.</p>
       <label class="field">Find a rated movie
-        <input type="search" id="ratedSearch" placeholder="Search by title or year">
+        <input type="search" id="ratedSearch" placeholder="Search by title, genre or year">
       </label>
       <p id="ratedStatus" role="status"></p>
       <ul id="ratedList" class="rating-history"></ul>
@@ -345,6 +352,94 @@ const CANDIDATES = [
    Unknown ratings are omitted. Poster images are loaded from external media hosts;
    client also attempts iTunes movie art for missing posters. */
 const MEDIA_META = {
+ 'Argo':{year:2012,id:'tt1024648'},
+ 'The Town':{year:2010,id:'tt0840361'},
+ 'Blood Diamond':{year:2006,id:'tt0450259'},
+ 'Moneyball':{year:2011,id:'tt1210166'},
+ 'Spotlight':{year:2015,id:'tt1895587'},
+ 'Goodfellas':{year:1990,id:'tt0099685'},
+ 'The Shawshank Redemption':{year:1994,id:'tt0111161'},
+ 'The Blind Side':{year:2009,id:'tt0878804'},
+ 'The Hangover':{year:2009,id:'tt1119646'},
+ 'Step Brothers':{year:2008,id:'tt0838283'},
+ 'The Other Guys':{year:2010,id:'tt1386588'},
+ 'Game Night':{year:2018,id:'tt2704998'},
+ 'Wedding Crashers':{year:2005,id:'tt0396269'},
+ 'Crazy, Stupid, Love':{year:2011,id:'tt1570728'},
+ 'Forrest Gump':{year:1994,id:'tt0109830'},
+ 'A Beautiful Mind':{year:2001,id:'tt0268978'},
+ 'The Wolf of Wall Street':{year:2013,id:'tt0993846'},
+ 'The Big Short':{year:2015,id:'tt1596363'},
+ 'American Made':{year:2017,id:'tt3532216'},
+ 'Catch Me If You Can':{year:2002,id:'tt0264464'},
+ 'The Social Network':{year:2010,id:'tt1285016'},
+ "Molly's Game":{year:2017,id:'tt4209788'},
+ 'Sicario':{year:2015,id:'tt3397884'},
+ 'The Accountant':{year:2016,id:'tt2140479'},
+ 'Knives Out':{year:2019,id:'tt8946378'},
+ 'The Dark Knight':{year:2008,id:'tt0468569'},
+ 'Oppenheimer':{year:2023,id:'tt15398776'},
+ 'War Dogs':{year:2016,id:'tt2005151'},
+ 'Superbad':{year:2007,id:'tt0829482'},
+ '21 Jump Street':{year:2012,id:'tt1232829'},
+ 'Bridesmaids':{year:2011,id:'tt1478338'},
+ 'The Fugitive':{year:1993,id:'tt0106977'},
+ 'The Usual Suspects':{year:1995,id:'tt0114814'},
+ 'Inception':{year:2010,id:'tt1375666'},
+ 'Interstellar':{year:2014,id:'tt0816692'},
+ 'Top Gun: Maverick':{year:2022,id:'tt1745960'},
+ 'Whiplash':{year:2014,id:'tt2582802'},
+ 'Parasite':{year:2019,id:'tt6751668'},
+ 'Anchorman':{year:2004,id:'tt0357413'},
+ 'Talladega Nights':{year:2006,id:'tt0415306'},
+ 'Borat':{year:2006,id:'tt0443453'},
+ 'The 40-Year-Old Virgin':{year:2005,id:'tt0405422'},
+ 'The Revenant':{year:2015,id:'tt1663202'},
+ 'The Bourne Identity':{year:2002,id:'tt0258463'},
+ 'Love Actually':{year:2003,id:'tt0314331'},
+ 'The Devil Wears Prada':{year:2006,id:'tt0458352'},
+ 'Trading Places':{year:1983,id:'tt0086465'},
+ 'Dodgeball: A True Underdog Story':{year:2004,id:'tt0364725'},
+ 'Old School':{year:2003,id:'tt0302886'},
+ 'Meet the Parents':{year:2000,id:'tt0212338'},
+ 'Ted':{year:2012,id:'tt1637725'},
+ 'Jerry Maguire':{year:1996,id:'tt0116695'},
+ 'The Dark Knight Rises':{year:2012,id:'tt1345836'},
+ 'Top Gun':{year:1986,id:'tt0092099'},
+ "The King's Speech":{year:2010,id:'tt1504320'},
+ 'The Help':{year:2011,id:'tt1454029'},
+ 'Slumdog Millionaire':{year:2008,id:'tt1010048'},
+ 'Pulp Fiction':{year:1994,id:'tt0110912'},
+ 'Horrible Bosses':{year:2011,id:'tt1499658'},
+ 'Air':{year:2023,id:'tt16419074'},
+ 'The Imitation Game':{year:2014,id:'tt2084970'},
+ 'The Intern':{year:2015,id:'tt2361509'},
+ 'The Sting':{year:1973,id:'tt0070735'},
+ 'My Cousin Vinny':{year:1992,id:'tt0104952'},
+ 'The Irishman':{year:2019,id:'tt1302006'},
+ 'Manchester by the Sea':{year:2016,id:'tt4034228'},
+ 'Skyfall':{year:2012,id:'tt1074638'},
+ 'The Proposal':{year:2009,id:'tt1041829'},
+ 'No Country for Old Men':{year:2007,id:'tt0477348'},
+ 'Uncut Gems':{year:2019,id:'tt5727208'},
+ 'Gone Girl':{year:2014,id:'tt2267998'},
+ 'Planes, Trains and Automobiles':{year:1987,id:'tt0093748'},
+ 'Casino Royale':{year:2006,id:'tt0381061'},
+ 'Taken':{year:2008,id:'tt0936501'},
+ 'Everything Everywhere All at Once':{year:2022,id:'tt6710474'},
+ 'The Founder':{year:2016,id:'tt4276820'},
+ 'The Lincoln Lawyer':{year:2011,id:'tt1189340'},
+ 'Tropic Thunder':{year:2008,id:'tt0942385'},
+ 'There Will Be Blood':{year:2007,id:'tt0469494'},
+ 'Avatar':{year:2009,id:'tt0499549'},
+ 'Back to the Future':{year:1985,id:'tt0088763'},
+ "Ferris Bueller's Day Off":{year:1986,id:'tt0091042'},
+ "National Lampoon's Christmas Vacation":{year:1989,id:'tt0097958'},
+ 'The Silence of the Lambs':{year:1991,id:'tt0102926'},
+ 'Office Space':{year:1999,id:'tt0151804'},
+ 'Toy Story':{year:1995,id:'tt0114709'},
+ 'Shrek':{year:2001,id:'tt0126029'},
+ 'Ratatouille':{year:2007,id:'tt0382932'},
  'The Disaster Artist':{year:2017,id:'tt3521126'},
  'The Hundred-Foot Journey':{year:2014,id:'tt2980648'},
  'The Death of Stalin':{year:2017,id:'tt4686844'},
@@ -583,7 +678,7 @@ function renderHistory(){
  $('ratedCount').textContent=rated.length;
  if($('ratedPanel').hidden)return;
  const query=$('ratedSearch').value.trim().toLowerCase();
- const matches=rated.filter(m=>(m.title+' '+m.year).toLowerCase().includes(query));
+ const matches=rated.filter(m=>(m.title+' '+m.year+' '+m.genre).toLowerCase().includes(query));
  $('ratedStatus').textContent=query ? (matches.length ? `${matches.length} of ${rated.length} movies` : 'No rated movies match your search.') :
    `${saved.length} movies rated in this browser · ${originals.length} with original scores only`;
  $('ratedList').hidden=!matches.length;
@@ -597,10 +692,14 @@ function renderHistory(){
      const score=individualRating(m.id,i);
      if(score)scores.push(`<span class="small-chip">${escapeHTML(name)} · ${score}/5</span>`);
    });
-   return `<li><div><strong>${escapeHTML(m.title)} <small>(${m.year})</small></strong>
+   return `<li data-movie="${escapeHTML(m.id)}">
+     ${posterMarkup(m)}
+     <div><strong>${escapeHTML(m.title)} <small>(${m.year})</small></strong>
+     <div class="rated-genre">${escapeHTML(m.genre)}</div>
      <div class="member-summary">${scores.join('')}</div></div>
      <button class="secondary-btn" data-open-rate="${escapeHTML(m.id)}" aria-label="Edit rating for ${escapeHTML(m.title)} (${m.year})">Edit rating</button></li>`;
  }).join('');
+ resolvePosters(matches);
 }
 function showHistory(open){
  $('ratedPanel').hidden=!open;
