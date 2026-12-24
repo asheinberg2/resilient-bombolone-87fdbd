@@ -27,6 +27,20 @@
 .pick-body .movie-title{overflow-wrap:anywhere;font-size:19px}
 .pick-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
 @media(max-width:540px){.pick-bar{gap:6px}.pick-bar button{width:100%;justify-content:center}.pick-bar span{margin:auto;font-size:11px}.movie-links{column-gap:10px}.movie-meta .fact-divider{display:none}}
+
+.library-nav{margin-top:22px;max-width:460px;background:#e7edf3}
+.library-nav button{padding:10px 4px;font-size:12px}
+#ratedCount{font-variant-numeric:tabular-nums;margin-left:4px}
+#ratedPanel{padding-top:24px}
+#ratedPanel h1{margin:0;font-size:28px;letter-spacing:-.04em}
+#ratedPanel p{font-size:13px;color:var(--muted);margin:5px 0 16px}
+#ratedSearch{font-size:16px;background:white;margin-bottom:14px}
+.rating-history{list-style:none;padding:0;margin:0;border-radius:12px;background:white;border:1px solid var(--border)}
+.rating-history li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;overflow-wrap:anywhere}
+.rating-history li+li{border-top:1px solid var(--border)}
+.rating-history small{color:var(--muted);font-weight:500}
+.rating-history .secondary-btn{padding:9px 12px;white-space:nowrap;font-size:12px}
+.rating-history .small-chip{white-space:normal}
 </style>
 </head>
 <body>
@@ -38,6 +52,11 @@
   </header>
 
   <main class="shell">
+    <nav class="mode-tabs library-nav" id="libraryNav" aria-label="Movie lists" hidden>
+      <button id="recommendationsBtn" class="active" aria-pressed="true" aria-controls="recommendationsPanel">Recommendations</button>
+      <button id="ratedBtn" aria-pressed="false" aria-controls="ratedPanel">Already Rated <span id="ratedCount"></span></button>
+    </nav>
+    <div id="recommendationsPanel">
     <section class="list-head">
       <div>
         <div class="eyebrow">CURATED FOR YOUR FAMILY</div>
@@ -92,6 +111,16 @@
         <label class="checkbox-label"><input type="checkbox" id="includeHistorical"> Include movies previously rated</label>
         <button type="button" class="text-action" id="addMovieBtn">+ Add a missing movie</button>
       </div>
+    </section>
+    </div>
+    <section id="ratedPanel" aria-labelledby="ratedHeading" hidden>
+      <h1 id="ratedHeading">Already Rated</h1>
+      <p>These scores help rank your recommendations. Ratings saved in this browser appear first. A new family score replaces the original score for that movie.</p>
+      <label class="field">Find a rated movie
+        <input type="search" id="ratedSearch" placeholder="Search by title or year">
+      </label>
+      <p id="ratedStatus" role="status"></p>
+      <ul id="ratedList" class="rating-history"></ul>
     </section>
     <footer>Family Film Club · Demo data is saved in this browser. Scores are snapshots. Follow the IMDb and Rotten Tomatoes links for updates. Where to watch opens JustWatch US. Poster images load from third-party sources where available.</footer>
   </main>
@@ -547,7 +576,50 @@ function pickMovie(){
 $('pickBar').hidden=false;
 $('pickTonight').onclick=pickMovie;
 $('pickAgain').onclick=pickMovie;
-function renderList(){cachedList=filteredMovies();$('pickHint').textContent='Unwatched movies matching your filters';$('movieGrid').innerHTML=cachedList.slice(0,limit).map(movieRow).join('');$('resultsCount').textContent=`${cachedList.length} movies`;$('emptyState').hidden=Boolean(cachedList.length);$('showMoreBtn').hidden=cachedList.length<=limit;resolvePosters(cachedList.slice(0,limit));}
+function renderHistory(){
+ const saved=allMovies.filter(m=>hasRating(m.id));
+ const originals=allMovies.filter(m=>m.source==='historical'&&!hasRating(m.id));
+ const rated=[...saved,...originals];
+ $('ratedCount').textContent=rated.length;
+ if($('ratedPanel').hidden)return;
+ const query=$('ratedSearch').value.trim().toLowerCase();
+ const matches=rated.filter(m=>(m.title+' '+m.year).toLowerCase().includes(query));
+ $('ratedStatus').textContent=query ? (matches.length ? `${matches.length} of ${rated.length} movies` : 'No rated movies match your search.') :
+   `${saved.length} movies rated in this browser · ${originals.length} with original scores only`;
+ $('ratedList').hidden=!matches.length;
+ $('ratedList').innerHTML=matches.map(m=>{
+   const family=groupRating(m.id);
+   const scores=[];
+   if(family || m.source==='historical'){
+     scores.push(`<span class="small-chip group">${family?'Family':'Original family'} · ${family||m.rating}/5</span>`);
+   }
+   state.names.forEach((name,i)=>{
+     const score=individualRating(m.id,i);
+     if(score)scores.push(`<span class="small-chip">${escapeHTML(name)} · ${score}/5</span>`);
+   });
+   return `<li><div><strong>${escapeHTML(m.title)} <small>(${m.year})</small></strong>
+     <div class="member-summary">${scores.join('')}</div></div>
+     <button class="secondary-btn" data-open-rate="${escapeHTML(m.id)}" aria-label="Edit rating for ${escapeHTML(m.title)} (${m.year})">Edit rating</button></li>`;
+ }).join('');
+}
+function showHistory(open){
+ $('ratedPanel').hidden=!open;
+ $('recommendationsPanel').hidden=open;
+ for(const button of [$('ratedBtn'),$('recommendationsBtn')]){
+   const selected=button===$('ratedBtn') ? open : !open;
+   button.classList.toggle('active',selected);
+   button.setAttribute('aria-pressed',String(selected));
+ }
+ if(open){
+   $('ratedSearch').value='';
+   renderHistory();
+ }
+}
+$('libraryNav').hidden=false;
+$('ratedBtn').onclick=()=>showHistory(true);
+$('recommendationsBtn').onclick=()=>showHistory(false);
+$('ratedSearch').oninput=renderHistory;
+function renderList(){renderHistory();cachedList=filteredMovies();$('pickHint').textContent='Unwatched movies matching your filters';$('movieGrid').innerHTML=cachedList.slice(0,limit).map(movieRow).join('');$('resultsCount').textContent=`${cachedList.length} movies`;$('emptyState').hidden=Boolean(cachedList.length);$('showMoreBtn').hidden=cachedList.length<=limit;resolvePosters(cachedList.slice(0,limit));}
 let posterPending=new Set();
 async function resolvePosters(list){ // Public artwork lookup, no API key. Failures leave an intentional fallback.
  for(const m of list){if(((media(m).poster||media(m).id)&&!posterFailed.has(m.id))||posterCache[m.id]||posterPending.has(m.id)||posterFailed.has('lookup:'+m.id))continue;
@@ -575,13 +647,13 @@ function renderDialog(){const m=byId(currentMovie);if(!m)return;
  $('groupMode').classList.toggle('active',mode==='group');$('individualMode').classList.toggle('active',mode==='individual');
  $('groupMode').setAttribute('aria-selected',String(mode==='group'));$('individualMode').setAttribute('aria-selected',String(mode==='individual'));
  $('groupRatingSection').hidden=mode!=='group';$('individualRatingSection').hidden=mode!=='individual';
- $('groupScoreLabel').textContent=groupRating(m.id)?`${groupRating(m.id)} / 5`:'Not rated';
+ $('groupScoreLabel').textContent=groupRating(m.id)?`${groupRating(m.id)} / 5`:m.source==='historical'?`Original: ${m.rating} / 5`:'Not rated';
  $('groupStars').innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-set-group="${n}" class="${groupRating(m.id)===n?'selected':''}" aria-label="Family rating ${n}/5" aria-pressed="${groupRating(m.id)===n}">${n}</button>`).join('');
  $('memberPicker').innerHTML=state.names.map((name,i)=>`<option value="${i}">${escapeHTML(name)}</option>`).join('');$('memberPicker').value=String(person);
  const individual=individualRating(m.id,person),effective=individual||groupRating(m.id);
  $('individualScoreLabel').textContent=individual?`${individual} / 5`:effective?`Family default: ${effective} / 5`:'Not rated';
  $('individualStars').innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-set-individual="${n}" class="${individual===n?'selected':''}" aria-label="${escapeHTML(state.names[person])} rating ${n}/5" aria-pressed="${individual===n}">${n}</button>`).join('');
- $('modalHistorical').textContent=m.source==='historical'?`Previous group score: ${m.rating}/5. A new family rating here replaces it in recommendation learning.`:'Scores save immediately. To edit later, select “Include movies previously rated” in Filters.';
+ $('modalHistorical').textContent=m.source==='historical'?`Previous group score: ${m.rating}/5. A new family rating here replaces it in recommendation learning.`:'Scores save immediately. To edit later, open Already Rated.';
 }
 function update(){save();rebuildModel();renderList();renderDialog();}
 function setGroupRating(value){state.groupRatings[currentMovie]=value;update();toast('Family rating saved for all five.');}
@@ -617,7 +689,7 @@ $('clearGroupRating').addEventListener('click',clearGroupRating);
 $('clearIndividualRating').addEventListener('click',clearIndividualRating);
 $('closeRatingBtn').addEventListener('click',()=>$('ratingDialog').close());
 $('doneRatingBtn').addEventListener('click',()=>$('ratingDialog').close());
-$('renameProfilesBtn').addEventListener('click',()=>{state.names=state.names.map((old,i)=>{const value=prompt(`Name for family member ${i+1}`,old);return value===null?old:value.trim().slice(0,30)||old;});save();renderDialog();toast('Member names updated.');});
+$('renameProfilesBtn').addEventListener('click',()=>{state.names=state.names.map((old,i)=>{const value=prompt(`Name for family member ${i+1}`,old);return value===null?old:value.trim().slice(0,30)||old;});save();renderDialog();renderHistory();toast('Member names updated.');});
 $('addMovieBtn').addEventListener('click',()=>$('addDialog').showModal());
 $('closeAddBtn').addEventListener('click',()=>$('addDialog').close());
 $('addMovieForm').addEventListener('submit',e=>{e.preventDefault();const form=new FormData(e.currentTarget);const title=String(form.get('title')||'').trim(),year=Number(form.get('year')),genre=String(form.get('genre')),vibe=String(form.get('vibe'));if(!title||!year)return;const id=slug(title,year);if(!byId(id)){state.custom.push({id,title,year,genre,summary:'Added to your family movie list.',tags:tokens(genre.toLowerCase()+' '+vibe),runtime:0,source:'custom',editorial:1000});buildCatalog();save();rebuildModel();renderList();}e.currentTarget.reset();$('addDialog').close();openRating(id);});
