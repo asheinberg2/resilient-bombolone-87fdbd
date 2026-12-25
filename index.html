@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7f9">
   <meta name="description" content="A simple personalized family movie shortlist. Rate individually or for the whole family.">
-  <title>Family Film Club · Movie shortlist</title>
+  <title>Family Movie Night</title>
   <style>
 :root{--bg:#f7f8fa;--paper:#fff;--ink:#1e2836;--muted:#667184;--border:#e3e7ed;--accent:#203d59;--accent-light:#eef3f7;--radius:12px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #95b8d1;outline-offset:2px}[hidden]{display:none!important}.shell{width:min(100% - 48px,1050px);margin-inline:auto}.site-header{border-bottom:1px solid var(--border);background:#fff}.header-content{min-height:63px;display:flex;align-items:center;justify-content:space-between;gap:14px}.logo{font-size:15px;font-weight:800;letter-spacing:-.025em}.logo-icon{display:inline-grid;place-items:center;background:#203d59;color:white;border-radius:7px;width:28px;height:28px;margin-right:7px;font-size:20px}.header-right{font-size:10px;letter-spacing:.12em;color:#8792a2;font-weight:750}.header-dot{margin:0 5px}.list-head{padding:37px 0 23px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.eyebrow{font-size:10px;font-weight:850;letter-spacing:.13em;color:#758398;margin-bottom:8px}.list-head h1{font-size:clamp(27px,3.6vw,38px);line-height:1.1;letter-spacing:-.045em;margin:0 0 8px}.list-head p{color:var(--muted);font-size:13px;margin:0}.list-status{display:flex;align-items:center;gap:15px;white-space:nowrap;padding-bottom:3px;color:var(--muted);font-size:12px}.text-action{border:0;background:none;padding:5px 0;color:var(--accent);font-weight:700;font-size:12px}.text-action:hover{text-decoration:underline}.movie-list{display:flex;flex-direction:column;gap:9px}.movie-row{border:1px solid var(--border);background:var(--paper);border-radius:var(--radius);padding:13px 16px;display:grid;grid-template-columns:22px 88px minmax(0,1fr) 138px;gap:17px;align-items:center;transition:background .15s,border-color .15s}.movie-row:hover{border-color:#bbcbd8}.movie-row.watched{background:#f1f4f7}.rank{align-self:start;color:#8793a2;font-size:12px;font-weight:750;padding-top:5px;text-align:center}.poster-frame{width:88px;height:125px;border-radius:6px;overflow:hidden;background:linear-gradient(150deg,#5d7988,#2c3847);position:relative;display:grid;place-items:center;box-shadow:0 3px 7px #10233816}.poster-frame img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;display:block}.poster-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:100%;height:100%;text-align:center;padding:8px;background:linear-gradient(145deg,var(--p1),var(--p2));color:#fff}.poster-placeholder:before{content:'◈';font-size:19px;opacity:.6}.poster-placeholder span{font-size:10px;font-weight:850;letter-spacing:-.02em;line-height:1.15}.movie-main{min-width:0}.movie-title{margin:0 0 4px;font-weight:800;font-size:17px;line-height:1.2;letter-spacing:-.025em}.movie-title small{color:#8993a0;font-weight:550;font-size:13px;margin-left:6px}.movie-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px;color:#667184;font-size:11px}.rating-fact{display:inline-flex;gap:4px;align-items:center;white-space:nowrap}.rating-fact b{color:#2a3749;font-weight:800}.fact-divider{color:#bec5cf}.movie-desc{color:#526071;font-size:12px;line-height:1.52;margin:0;max-width:620px}.member-summary{display:flex;gap:8px;align-items:center;margin-top:7px;flex-wrap:wrap}.small-chip{font-size:10px;line-height:1.3;color:#516a7e;background:#eef3f7;padding:3px 7px;border-radius:4px;font-weight:650}.small-chip.group{background:#e7f2ed;color:#2c6950}.small-chip.warning{background:#fff0e8;color:#9a5533}.movie-controls{display:flex;flex-direction:column;align-items:stretch;gap:9px}.checkbox-label input{accent-color:#284c68;width:15px;height:15px;margin:0;cursor:pointer}.primary-btn{background:var(--accent);color:white;border:1px solid var(--accent);border-radius:8px;font-weight:750;font-size:12px;padding:10px 12px;white-space:nowrap}.primary-btn:hover{background:#325877}.secondary-btn{background:#fff;border:1px solid #cbd4de;color:#293e52;border-radius:8px;font-weight:750;padding:10px 17px}.secondary-btn:hover{border-color:#5b7992}.load-more{display:flex;justify-content:center;padding:22px 0 28px}.empty{padding:35px;text-align:center;color:var(--muted);border:1px dashed #c6ced6;border-radius:12px}.filter-panel{background:#fff;border:1px solid var(--border);border-radius:12px;padding:22px 24px;margin:14px 0 28px;scroll-margin-top:18px}.filter-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:18px}.filter-heading h2{font-size:17px;margin:0 0 2px;letter-spacing:-.01em}.filter-heading p{margin:0;color:var(--muted);font-size:12px}.filter-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1fr;gap:12px}.field{color:#5b6879;font-size:11px;font-weight:700;display:flex;flex-direction:column;gap:6px;min-width:0}.field input,.field select{width:100%;min-width:0;border:1px solid #dbe1e8;border-radius:7px;background:#fbfcfd;color:#243447;padding:10px;font-size:12px;font-weight:500}.filter-bottom{display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:17px;margin-top:18px}.checkbox-label{display:inline-flex;gap:8px;align-items:center;cursor:pointer;color:#617084;font-size:12px}footer{padding:0 0 30px;color:#929ba8;font-size:11px}.modal{border:1px solid var(--border);border-radius:16px;background:#fff;box-shadow:0 24px 70px #17233733;color:var(--ink);width:min(94vw,520px);max-height:90vh;overflow-y:auto;padding:23px}.modal::backdrop{background:#18233593;backdrop-filter:blur(3px)}.modal-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.modal-top h2{margin:0 0 4px;font-size:22px;letter-spacing:-.03em}.modal-top p{color:var(--muted);font-size:12px;margin:0 0 20px}.close-btn{border:0;background:#f1f3f6;border-radius:8px;font-size:23px;color:#596a7e;width:34px;height:34px;line-height:1}.mode-tabs{background:#f0f3f7;border-radius:10px;display:flex;gap:4px;padding:4px}.mode-tabs button{background:transparent;border:0;color:#677487;font-size:13px;font-weight:750;padding:10px;flex:1;border-radius:7px}.mode-tabs button.active{color:#243c54;background:white;box-shadow:0 1px 4px #25334218}.rating-section{padding-top:18px}.field-note{color:#6e7b8b;font-size:12px;margin:0 0 17px}.rating-question{margin:19px 0 10px;font-size:13px;font-weight:750;display:flex;justify-content:space-between}.score-label{color:#7e8998;font-size:12px;font-weight:550}.number-buttons{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.number-buttons button{border:1px solid #d1dae4;border-radius:8px;background:white;color:#34485c;font-size:17px;font-weight:800;height:49px}.number-buttons button.selected{background:#284c68;color:#fff;border-color:#284c68}.number-buttons button:hover{border-color:#284c68}.clear-link{margin-top:11px;padding:5px 0;border:0;background:transparent;color:#7d8897;font-size:11px;text-decoration:underline}.rename-btn{display:block;margin-top:15px}.person-field{margin-bottom:16px}.historical-note{margin:14px 0 0;color:#788596;font-size:11px}.done-btn{width:100%;margin-top:20px}.add-form{margin-top:10px;display:flex;flex-direction:column;gap:14px}#toast{position:fixed;bottom:20px;right:20px;z-index:10;max-width:90vw;padding:11px 16px;background:#284c68;color:white;border-radius:9px;box-shadow:0 12px 40px #111a2c22;font-size:12px;font-weight:700;opacity:0;transform:translateY(10px);transition:.18s;pointer-events:none}#toast.visible{opacity:1;transform:translateY(0)}@media(max-width:850px){.filter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.search-field{grid-column:span 2}.movie-row{grid-template-columns:18px 80px minmax(0,1fr) 115px;gap:12px;padding:11px}.poster-frame{width:80px;height:115px}.movie-title{font-size:15px}.header-right{display:none}}@media(max-width:600px){.shell{width:min(100% - 28px,1050px)}.list-head{padding:26px 0 19px;align-items:flex-start}.list-head h1{font-size:28px}.list-head p{font-size:12px}.list-status{flex-direction:column;align-items:end;gap:2px;font-size:11px;padding-top:14px}.movie-row{grid-template-columns:16px 68px minmax(0,1fr);gap:9px;align-items:start;padding:11px 10px}.rank{padding-top:3px;font-size:10px}.poster-frame{width:68px;height:100px}.movie-main{padding:1px 0 0}.movie-title{font-size:14px}.movie-title small{font-size:11px}.movie-meta{gap:5px;font-size:10px;line-height:1.6;margin-bottom:4px}.movie-desc{font-size:11px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.movie-controls{grid-column:3;flex-direction:row;justify-content:space-between;align-items:center;margin-top:-2px;gap:6px}.primary-btn{padding:7px 12px;font-size:11px}.member-summary{margin-top:5px}.filter-panel{padding:18px 13px}.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.search-field{grid-column:span 2}.filter-bottom{align-items:flex-start;flex-direction:column;gap:12px}.poster-placeholder span{font-size:9px}.modal{padding:18px}}@media(max-width:375px){.list-status{font-size:10px}.list-head h1{font-size:25px}.movie-row{grid-template-columns:13px 61px minmax(0,1fr);gap:7px}.poster-frame{width:61px;height:92px}.movie-meta{font-size:9px}.movie-desc{font-size:10px}.movie-title{font-size:13px}}
 
@@ -34,6 +34,18 @@
 #ratedPanel{padding-top:24px}
 #ratedPanel h1{margin:0;font-size:28px;letter-spacing:-.04em}
 #ratedPanel p{font-size:13px;color:var(--muted);margin:5px 0 16px}
+.quick-tools{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;background:var(--bg);padding:8px 0;position:sticky;top:0;z-index:2;font-weight:600;font-size:13px}
+.quick-tools select{width:auto;font-size:16px;margin-left:6px}
+.quick-tools input{vertical-align:middle;width:17px;height:17px}
+.quick-stars{display:flex;gap:5px}
+.quick-stars button{border:1px solid #cad6df;border-radius:10px;background:white;color:var(--accent);font-weight:bold;min-height:44px;width:44px}
+.quick-stars button[aria-pressed=true]{background:var(--accent);color:white}
+@media(max-width:650px){
+ .rating-history li.quick-row{grid-template-columns:auto minmax(0,1fr)}
+ .rating-history .quick-row .poster-frame{grid-row:auto;width:44px;height:66px}
+ .quick-stars{grid-column:1/-1}
+ .quick-stars button{flex:1}
+}
 #ratedSearch{font-size:16px;background:white;margin-bottom:14px}
 .rating-history{list-style:none;padding:0;margin:0;border-radius:12px;background:white;border:1px solid var(--border)}
 .rating-history .poster-frame{width:64px;height:96px}
@@ -48,21 +60,149 @@
  .rating-history .poster-frame{grid-row:span 2;align-self:start;width:76px;height:114px}
  .rating-history .secondary-btn{grid-column:2;justify-self:start;padding:7px 12px}
 }
+#sharing{margin-top:18px;color:var(--muted);font-size:13px}
+.sync-row{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
+#manageFamily{margin-left:auto}
+#profile{border:1px solid var(--border);padding:7px;border-radius:8px;color:var(--accent);background:white}
+#familyOptions{background:white;border:1px solid var(--border);border-radius:12px;padding:14px;margin-top:10px;max-width:540px}
+#familyOptions p{margin:0 0 10px}
+#familyPassword{font-size:16px;margin-bottom:10px}
+.movie-credit{font-size:11px;color:var(--muted);margin-top:4px}
+#discoverSearch{font-size:16px}
+#filters{margin:0 0 16px}
+#watching{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px;margin-bottom:16px}
+#viewers{display:contents}
+#watching button{background:white;color:var(--muted);border:1px solid #cbd4de;border-radius:18px;padding:7px 12px;font-size:12px;font-weight:700;overflow-wrap:anywhere}
+#watching button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+#viewers button[aria-pressed=true]::before{content:'✓ ';color:#b5efdd}
+#viewerNote{flex-basis:100%;font-size:12px;color:var(--muted)}
+.prediction{font-size:12px;color:#46576a;margin-top:9px;overflow-wrap:anywhere}
+.prediction summary{cursor:pointer;color:var(--accent);font-weight:650}
+.prediction summary b{background:#e5f3ed;color:#195940;border-radius:6px;padding:4px 7px;display:inline-block;margin-right:6px}
+.prediction ul{margin:8px 0;padding-left:16px}
+.prediction p{margin:6px 0}
+.breakdown{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:11px;font-weight:650}
+@media(max-width:540px){#watching{gap:6px}#watching button{padding:7px 10px}.prediction summary{line-height:1.8}}
+.library-nav{max-width:530px}
+#viewerSettings{margin:14px 0 0;font-size:13px;color:var(--accent)}
+#viewerSettings summary{cursor:pointer;font-weight:700;overflow-wrap:anywhere}
+#audienceName{font-weight:500;color:var(--muted);margin-left:4px}
+#viewerSettings #watching{margin:10px 0}
+#viewerLabel{display:none}
+#tonightTitle{font-size:clamp(27px,4vw,36px);letter-spacing:-.045em;margin:16px 0 0;line-height:1.2}
+.night-note{font-size:13px;color:var(--muted);margin:5px 0 17px}
+#five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.night-card{background:white;border:1px solid var(--border);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:12px;overflow-wrap:anywhere}
+.night-card.kept{border-color:#318069;box-shadow:0 0 0 1px #318069;background:#f7fffa}
+.night-card .poster-frame{width:100%;height:auto;aspect-ratio:2/3}
+.night-card .poster-placeholder span{font-size:15px}
+.night-card .movie-main{display:flex;flex-direction:column;flex:1}
+.night-card .movie-title{font-size:16px}
+.night-card .movie-meta{gap:5px;font-size:11px}
+.night-card .movie-meta .fact-divider:first-of-type{display:inline}
+.night-card .rating-fact{font-size:10px}
+.night-card .movie-desc{display:block;font-size:12px;line-height:1.4}
+.night-card .prediction{margin:0 0 6px}
+.night-card .prediction summary{line-height:1.7}
+.night-card .movie-links{margin-top:auto;padding-top:10px;display:grid;grid-template-columns:1fr auto;gap:6px 3px;align-items:center}
+.night-card .movie-links a,.night-card .movie-links button{font-size:11px;text-align:center}
+.night-card .movie-links .trailer,.interest{grid-column:1/-1;border-radius:8px;padding:9px 3px;line-height:1.5;font-weight:750;font-size:13px}
+.night-card .movie-links .trailer{background:var(--accent);color:white}
+.interest{color:var(--accent);border:1px solid #c9d5e0;background:white}
+.interest[aria-pressed=true]{background:#dff3ea;border-color:#b9e3d1;color:#125c46}
+.night-card .text-action{color:var(--muted);padding:5px 0}
+.night-history,.night-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin-top:18px}
+.night-actions button{padding:12px 20px;font-size:14px}
+.night-history{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+#tonightPanel button:disabled{opacity:.45;cursor:default}
+@media(min-width:961px){
+ #viewerSettings:not([open]){float:right;margin-top:-33px;max-width:34%}
+ #tonightPanel{clear:both}
+ .night-card .poster-frame{width:min(100%,max(115px,17vh));align-self:center}
+ .night-card .movie-links{grid-template-columns:1fr 1fr;gap:6px}
+ .night-card .movie-links .trailer,.night-card .movie-links .interest{grid-column:auto;font-size:11px}
+ .night-card .prediction summary{font-size:11px}
+ .night-card .prediction summary b{padding:3px 4px;margin-right:2px}
+}
+@media(max-width:960px){
+ #five{grid-template-columns:1fr}
+ .night-card{display:grid;grid-template-columns:clamp(78px,23vw,135px) minmax(0,1fr);align-items:start}
+ .night-card .movie-links{grid-template-columns:1fr 1fr;gap:5px}
+ .night-card .movie-links .trailer,.night-card .movie-links .interest{grid-column:auto;font-size:12px}
+ .night-card .poster-placeholder span{font-size:10px}
+}
+@media(max-width:480px){
+ .library-nav button{font-size:11px;padding:10px 2px}
+ .night-card{padding:10px;gap:10px}
+ .night-card .movie-title{font-size:15px}
+ .night-actions{gap:8px}
+ .night-actions button{font-size:12px;padding:12px 10px}
+ .night-card .movie-links .trailer,.night-card .movie-links .interest{font-size:11px}
+ .night-card .movie-links a,.night-card .text-action{line-height:1.4}
+ .night-history{gap:8px}
+}
 </style>
 </head>
 <body>
   <header class="site-header">
     <div class="shell header-content">
-      <div class="logo"><span class="logo-icon">◈</span> Family Film Club</div>
-      <span class="header-right">PRIVATE FAMILY SHORTLIST <span class="header-dot">·</span> 5 MEMBERS</span>
+      <div class="logo"><span class="logo-icon">◈</span> Family Movie Night</div>
+      <span class="header-right">FAMILY SHORTLIST <span class="header-dot">·</span> 5 MEMBERS</span>
     </div>
   </header>
 
   <main class="shell">
+    <section id="sharing" hidden aria-label="Family access">
+      <div class="sync-row">
+        <span role="status" id="syncStatus"></span>
+        <label id="profileLabel" hidden>Rate as <select id="profile"></select></label>
+        <button class="text-action" id="manageFamily">Family sign-in</button>
+      </div>
+      <div id="familyOptions" hidden>
+        <form id="signInForm">
+          <p>Use your shared family password. Everyone signed in can see and edit all five profiles. This browser’s existing ratings stay separate until you import them.</p>
+          <label class="field">Family password<input id="familyPassword" type="password" minlength="8" autocomplete="current-password" required></label>
+          <button class="primary-btn">Sign in</button>
+        </form>
+        <div id="connectedOptions" hidden>
+          <p>Refresh to see recent changes from other devices. You can also import this browser’s ratings, names and added movies. Profiles match by position. Shared scores take priority. Your local copy stays on this device.</p>
+          <div class="sync-row">
+            <button id="importLocal" class="secondary-btn">Import local ratings</button>
+            <button id="refreshFamily" class="text-action">Refresh</button>
+            <button id="signOut" class="text-action">Sign out</button>
+          </div>
+        </div>
+      </div>
+    </section>
     <nav class="mode-tabs library-nav" id="libraryNav" aria-label="Movie lists" hidden>
-      <button id="recommendationsBtn" class="active" aria-pressed="true" aria-controls="recommendationsPanel">Recommendations</button>
+      <button id="tonightBtn" class="active" aria-pressed="true" aria-controls="tonightPanel">Tonight’s 5</button>
+      <button id="recommendationsBtn" aria-pressed="false" aria-controls="recommendationsPanel">Browse All</button>
       <button id="ratedBtn" aria-pressed="false" aria-controls="ratedPanel">Already Rated <span id="ratedCount"></span></button>
     </nav>
+    <details id="viewerSettings" hidden>
+      <summary>Who’s watching? <span id="audienceName">Everyone</span></summary>
+      <div id="watching" role="group" aria-labelledby="viewerLabel" hidden>
+        <strong id="viewerLabel">Who’s watching?</strong>
+        <button id="everyone" type="button">Everyone</button>
+        <div id="viewers"></div>
+        <div id="viewerNote" role="status"></div>
+      </div>
+
+    </details>
+    <section id="tonightPanel" hidden aria-labelledby="tonightTitle">
+      <h1 id="tonightTitle" tabindex="-1">Tonight’s 5</h1>
+      <p class="night-note">Tap <b>♡ Interested</b> to keep a movie and find more like it.</p>
+      <div id="five"></div>
+      <div class="night-actions">
+        <button class="primary-btn" id="nextFive">Show 5 More</button>
+        <button class="secondary-btn" id="decide">Pick one for us</button>
+      </div>
+      <div class="night-history">
+        <button class="text-action" id="previousFive">← Previous picks</button>
+        <span id="nightStatus" role="status"></span>
+        <button class="text-action" id="restartFive">Start over</button>
+      </div>
+    </section>
     <div id="recommendationsPanel">
     <section class="list-head">
       <div>
@@ -70,15 +210,30 @@
         <h1>What should we watch?</h1>
         <p>Choose Watched to rate a movie. Rated movies leave your shortlist.</p>
       </div>
-      <div class="list-status"><span id="resultsCount">45 recommendations</span><button type="button" id="jumpToFilters" class="text-action">Filters ↓</button></div>
+      <div class="list-status"><span id="resultsCount">15 featured movies</span><button type="button" id="jumpToFilters" class="text-action">Filters ↓</button></div>
     </section>
 
+    <section class="filter-panel" id="filters" aria-label="Recommendation filters">
+      <div class="filter-heading"><div><h2>Refine your shortlist</h2><p>Best fit balances viewer preferences and mixes genres.</p></div><button class="text-action" type="button" id="resetFilters">Reset filters</button></div>
+      <div class="filter-grid">
+        <label class="field search-field">Search the catalog<input id="discoverSearch" type="search" placeholder="Title, director or keyword" autocomplete="off"></label>
+        <label class="field">Genre<select id="genreFilter"><option value="any">All genres</option><option>Comedy</option><option>Crime</option><option>Drama</option><option>Thriller</option><option>Sports</option><option>Romance</option><option>Sci-fi</option><option>Action</option><option>Mystery</option><option>Documentary</option><option>Animation</option></select></label>
+        <label class="field">Mood<select id="moodFilter"><option value="any">Any mood</option><option value="comedy">Funny</option><option value="suspense">Suspenseful</option><option value="uplifting">Uplifting</option><option value="true-story">Based on real events</option><option value="clever">Clever</option></select></label>
+        <label class="field">Release year<select id="yearFilter"><option value="any">Any year</option><option value="2025">2025 or newer</option><option value="2020">2020 or newer</option><option value="2015">2015 or newer</option><option value="before2010">Before 2010</option></select></label>
+        <label class="field">Sort by<select id="sortFilter"><option value="fit">Best fit for viewers</option><option value="recent">Newest first</option><option value="short">Shortest first</option><option value="imdb">Highest IMDb</option><option value="rt">Highest Rotten Tomatoes</option></select></label>
+      </div>
+      <div class="filter-bottom">
+        <label class="checkbox-label"><input type="checkbox" id="hideSeen"> Hide movies watched by 2+ people</label>
+        <label class="checkbox-label"><input type="checkbox" id="includeHistorical"> Include movies previously rated</label>
+        <button type="button" class="text-action" id="addMovieBtn">+ Add a missing movie</button>
+      </div>
+    </section>
     <div class="pick-bar" id="pickBar" hidden>
       <button type="button" class="primary-btn" id="pickTonight">
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="16" height="16" rx="4"/><path stroke-linecap="round" stroke-width="2.8" d="M6 6h0m8 0h0m-4 4h0m-4 4h0m8 0h0"/></svg>
         Pick a movie for tonight
       </button>
-      <span id="pickHint" role="status">Unwatched movies matching your filters</span>
+      <span id="pickHint" role="status">Random pick from your top 10 unwatched matches</span>
     </div>
     <section aria-label="Ranked movie recommendations" id="shortlist">
       <noscript><p class="preview-notice">You can browse the recommendations here. To rate movies, open the website in a browser that allows JavaScript.</p></noscript>
@@ -104,32 +259,21 @@
       <div class="load-more"><button type="button" id="showMoreBtn" class="secondary-btn">Show more movies ↓</button></div>
     </section>
 
-    <section class="filter-panel" id="filters" aria-label="Recommendation filters">
-      <div class="filter-heading"><div><h2>Refine your shortlist</h2><p>Search, sort or filter movies.</p></div><button class="text-action" type="button" id="resetFilters">Reset filters</button></div>
-      <div class="filter-grid">
-        <label class="field search-field">Search any movie<input id="discoverSearch" type="search" placeholder="Movie title or keyword" autocomplete="off"></label>
-        <label class="field">Genre<select id="genreFilter"><option value="any">All genres</option><option>Comedy</option><option>Crime</option><option>Drama</option><option>Thriller</option><option>Sports</option><option>Romance</option><option>Sci-fi</option><option>Action</option><option>Mystery</option><option>Documentary</option></select></label>
-        <label class="field">Mood<select id="moodFilter"><option value="any">Any mood</option><option value="comedy">Funny</option><option value="suspense">Suspenseful</option><option value="uplifting">Uplifting</option><option value="true-story">Based on real events</option><option value="clever">Clever</option></select></label>
-        <label class="field">Release year<select id="yearFilter"><option value="any">Any year</option><option value="2020">2020 or newer</option><option value="2015">2015 or newer</option><option value="before2010">Before 2010</option></select></label>
-        <label class="field">Sort by<select id="sortFilter"><option value="fit">Best family fit</option><option value="recent">Newest first</option><option value="short">Shortest first</option><option value="imdb">Highest IMDb</option><option value="rt">Highest Rotten Tomatoes</option></select></label>
-      </div>
-      <div class="filter-bottom">
-        <label class="checkbox-label"><input type="checkbox" id="hideSeen"> Hide movies watched by 2+ people</label>
-        <label class="checkbox-label"><input type="checkbox" id="includeHistorical"> Include movies previously rated</label>
-        <button type="button" class="text-action" id="addMovieBtn">+ Add a missing movie</button>
-      </div>
-    </section>
     </div>
     <section id="ratedPanel" aria-labelledby="ratedHeading" hidden>
       <h1 id="ratedHeading">Already Rated</h1>
-      <p>These scores help rank your recommendations. Ratings saved in this browser appear first. A new family score replaces the original score for that movie.</p>
-      <label class="field">Find a rated movie
+      <p>Choose your name to rate movies in one tap. Skip any you haven’t seen.</p>
+      <label class="field">Find a movie
         <input type="search" id="ratedSearch" placeholder="Search by title, genre or year">
       </label>
+      <div class="quick-tools">
+        <label>Quick Rate <select id="quickPerson"><option value="">Off</option></select></label>
+        <label id="quickFilter" hidden><input type="checkbox" id="pendingOnly"> Only movies I haven’t rated</label>
+      </div>
       <p id="ratedStatus" role="status"></p>
       <ul id="ratedList" class="rating-history"></ul>
     </section>
-    <footer>Family Film Club · Demo data is saved in this browser. Scores are snapshots. Follow the IMDb and Rotten Tomatoes links for updates. Where to watch opens JustWatch US. Poster images load from third-party sources where available.</footer>
+    <footer>Family Movie Night · <span id="sharingHint">Sign in to share new ratings with your family.</span> IMDb and Rotten Tomatoes scores are snapshots. A dash means no score is stored. Follow the IMDb and Rotten Tomatoes links for updates. Where to watch opens JustWatch US. Poster images load from third-party sources where available.</footer>
   </main>
 
   <dialog id="pickDialog" class="modal" aria-labelledby="pickHeading">
@@ -147,13 +291,13 @@
     <div class="modal-top"><div><div class="eyebrow">WATCHED & RATED</div><h2 id="modalTitle"></h2><p id="modalSubtitle"></p></div><button type="button" id="closeRatingBtn" class="close-btn" aria-label="Close">×</button></div>
     <div class="mode-tabs" role="tablist" aria-label="Rating scope"><button class="active" id="groupMode" type="button" data-mode="group" role="tab" aria-selected="true">Whole family</button><button id="individualMode" type="button" data-mode="individual" role="tab" aria-selected="false">Individual</button></div>
     <section id="groupRatingSection" class="rating-section">
-      <p class="field-note">One combined rating counts for all five people. Individual ratings can override it.</p>
+      <p class="field-note">A family score applies to anyone without an individual rating.</p>
       <div class="rating-question">Family rating <span id="groupScoreLabel" class="score-label">Not rated</span></div>
       <div class="number-buttons" id="groupStars"></div>
       <button type="button" class="clear-link" id="clearGroupRating">Clear family rating</button>
     </section>
     <section id="individualRatingSection" class="rating-section" hidden>
-      <p class="field-note">Choose one member. Their score only changes their profile and can override the family score.</p>
+      <p class="field-note">Choose a member to edit their individual score.</p>
       <label class="field person-field">Family member<select id="memberPicker"></select></label>
       <div class="rating-question">Individual rating <span id="individualScoreLabel" class="score-label">Not rated</span></div>
       <div class="number-buttons" id="individualStars"></div>
@@ -170,9 +314,15 @@
   </dialog>
   <div id="toast" role="status" aria-live="polite"></div>
   <script>
-/* Family Film Club demo catalog. Historical scores transcribed from the conversation.
+/* Family Movie Night demo catalog. Historical scores transcribed from the conversation.
    Individual preferences are NOT inferred from family-level ratings. */
 const HISTORICAL = [
+ ['The Internship',2013,3,'Comedy','comedy workplace friendship'],
+ ['Four Christmases',2008,4,'Comedy','comedy romance holiday family'],
+ ['Fast Times at Ridgemont High',1982,2,'Comedy','comedy teen friendship'],
+ ['Official Secrets',2019,2,'Thriller','thriller political suspense true-story drama'],
+ ['Office Christmas Party',2016,3,'Comedy','comedy workplace holiday raunchy'],
+ ["Don't Look Up",2021,2,'Comedy','comedy satire political dark'],
  ['Argo',2012,5,'Thriller','history suspense true-story clever tense drama'],
  ['The Town',2010,5,'Crime','crime heist suspense tense action gritty'],
  ['Blood Diamond',2006,5,'Thriller','crime history suspense gritty drama action'],
@@ -235,7 +385,7 @@ const HISTORICAL = [
  ['Horrible Bosses',2011,4,'Comedy','comedy crime ensemble chaotic irreverent'],
  ['Air',2023,4,'Drama','true-story sports ambitious comedy clever dialogue'],
  ['The Imitation Game',2014,3,'Drama','history true-story cerebral drama'],
- ['The Intern',2015,3,'Comedy','comedy warm drama slow'],
+ ['The Intern',2015,2,'Comedy','comedy warm drama slow'],
  ['The Sting',1973,3,'Crime','crime heist clever comedy slow'],
  ['My Cousin Vinny',1992,3,'Comedy','comedy legal dialogue clever'],
  ['The Irishman',2019,3,'Crime','crime history slow gritty dark drama'],
@@ -265,7 +415,340 @@ const HISTORICAL = [
 ];
 
 // Candidate descriptions and tags are hand-curated for this demo, not live TMDB data.
+// Additional picks: title, year, primary genre, synopsis, tags, minutes, IMDb ID, rating snapshot, director.
+const MORE_MOVIES = [
+ ["Hidden Figures", 2016, "Drama", "Three mathematicians help put an American astronaut into orbit.", "true-story history clever drama biography", 127, "tt4846340", 7.8, "Theodore Melfi"],
+ ["The Post", 2017, "Drama", "A publisher stakes her newspaper on the Pentagon Papers.", "true-story history clever drama biography", 116, "tt6294822", 7.2, "Steven Spielberg"],
+ ["Bridge of Spies", 2015, "Drama", "A lawyer negotiates a Cold War prisoner exchange.", "true-story history clever drama thriller suspense", 142, "tt3682448", 7.6, "Steven Spielberg"],
+ ["The Insider", 1999, "Drama", "A tobacco whistleblower risks everything for a televised interview.", "true-story history clever drama biography", 157, "tt0140352", 7.8, "Michael Mann"],
+ ["All the President's Men", 1976, "Drama", "Two reporters follow the money behind Watergate.", "true-story history clever drama thriller suspense", 138, "tt0074119", 7.9, "Alan J. Pakula"],
+ ["Erin Brockovich", 2000, "Drama", "A legal assistant traces a town’s illnesses to polluted water.", "true-story history clever drama biography", 131, "tt0195685", 7.5, "Steven Soderbergh"],
+ ["Dark Waters", 2019, "Drama", "A corporate lawyer takes on a chemical giant.", "true-story history clever drama biography", 126, "tt9071322", 7.6, "Todd Haynes"],
+ ["The Report", 2019, "Drama", "A Senate investigator digs through classified CIA records.", "true-story history clever drama biography crime", 119, "tt8236336", 7.2, "Scott Z. Burns"],
+ ["Steve Jobs", 2015, "Drama", "Three product launches expose the man backstage.", "true-story history clever drama biography", 122, "tt2080374", 7.2, "Danny Boyle"],
+ ["Apollo 13", 1995, "Drama", "Mission Control races to bring three astronauts home.", "true-story history clever drama adventure", 140, "tt0112384", 7.7, "Ron Howard"],
+ ["First Man", 2018, "Drama", "Neil Armstrong prepares for a journey to the moon.", "true-story history clever drama biography", 141, "tt1213641", 7.3, "Damien Chazelle"],
+ ["The Right Stuff", 1983, "Drama", "Test pilots compete for a place in America’s space program.", "true-story history clever drama adventure biography", 193, "tt0086197", 7.8, "Philip Kaufman"],
+ ["Sully", 2016, "Drama", "A pilot defends his decision to land on the Hudson.", "true-story history clever drama biography", 96, "tt3263904", 7.4, "Clint Eastwood"],
+ ["The Aviator", 2004, "Drama", "Howard Hughes builds a flying empire as his fears grow.", "true-story history clever drama biography", 170, "tt0338751", 7.5, "Martin Scorsese"],
+ ["The Theory of Everything", 2014, "Drama", "Stephen Hawking and Jane Wilde face a life-changing diagnosis.", "true-story history clever drama biography romance", 123, "tt2980516", 7.7, "James Marsh"],
+ ["Lincoln", 2012, "Drama", "A president trades political favors to abolish slavery.", "true-story history clever drama biography", 150, "tt0443272", 7.3, "Steven Spielberg"],
+ ["Darkest Hour", 2017, "Drama", "Churchill faces calls to negotiate with Hitler.", "true-story history clever drama biography", 125, "tt4555426", 7.4, "Joe Wright"],
+ ["Hotel Rwanda", 2004, "Drama", "A hotel manager shelters refugees during the genocide.", "true-story history clever drama biography", 121, "tt0395169", 8.1, "Terry George"],
+ ["The Pianist", 2002, "Drama", "A musician struggles to survive in occupied Warsaw.", "true-story history clever drama biography music", 150, "tt0253474", 8.5, "Roman Polanski"],
+ ["Schindler's List", 1993, "Drama", "A factory owner shelters Jewish workers during the Holocaust.", "true-story history clever drama biography", 196, "tt0108052", 9.0, "Steven Spielberg"],
+ ["Bohemian Rhapsody", 2018, "Drama", "Queen prepares for Live Aid.", "true-story history clever drama biography music", 134, "tt1727824", 7.9, "Bryan Singer"],
+ ["Rocketman", 2019, "Drama", "Elton John looks back on fame and addiction.", "true-story history clever drama biography music", 121, "tt2066051", 7.3, "Dexter Fletcher"],
+ ["Walk the Line", 2005, "Drama", "Johnny Cash finds his voice and a musical partner.", "true-story history clever drama biography music", 136, "tt0358273", 7.8, "James Mangold"],
+ ["Ray", 2004, "Drama", "Ray Charles takes gospel music in a new direction.", "true-story history clever drama biography music", 152, "tt0350258", 7.7, "Taylor Hackford"],
+ ["Rush", 2013, "Sports", "Rival Formula One drivers push each other to the limit.", "true-story uplifting sports biography drama sport", 123, "tt1979320", 8.1, "Ron Howard"],
+ ["Remember the Titans", 2000, "Sports", "Two high school teams become one in Virginia.", "true-story uplifting sports biography comedy drama", 113, "tt0210945", 7.8, "Boaz Yakin"],
+ ["Miracle", 2004, "Sports", "An American hockey team prepares to face the Soviets.", "true-story uplifting sports biography drama history", 135, "tt0349825", 7.5, "Gavin O'Connor"],
+ ["Rudy", 1993, "Sports", "An undersized football fan dreams of playing for Notre Dame.", "true-story uplifting sports biography drama sport", 114, "tt0108002", 7.5, "David Anspaugh"],
+ ["Coach Carter", 2005, "Sports", "A coach locks his team out until their grades improve.", "true-story uplifting sports biography drama sport", 136, "tt0393162", 7.4, "Thomas Carter"],
+ ["Cinderella Man", 2005, "Sports", "A boxer makes a comeback during the Depression.", "true-story uplifting sports biography drama romance", 144, "tt0352248", 8.0, "Ron Howard"],
+ ["Seabiscuit", 2003, "Sports", "An unlikely racehorse captures a nation’s imagination.", "true-story uplifting sports drama history sport", 140, "tt0329575", 7.3, "Gary Ross"],
+ ["Invictus", 2009, "Sports", "Mandela bets on rugby to bring South Africa together.", "true-story uplifting sports biography drama history", 134, "tt1057500", 7.3, "Clint Eastwood"],
+ ["42", 2013, "Sports", "Jackie Robinson breaks baseball’s color barrier.", "true-story uplifting sports biography drama sport", 128, "tt0453562", 7.5, "Brian Helgeland"],
+ ["The Rookie", 2002, "Sports", "A coach makes a bet that sends him back to the mound.", "true-story uplifting sports drama family sport", 128, "tt0265662", 6.9, "John Lee Hancock"],
+ ["McFarland, USA", 2015, "Sports", "A coach builds a cross-country team in a farming town.", "true-story uplifting sports biography drama sport", 129, "tt2097298", 7.4, "Niki Caro"],
+ ["The Greatest Game Ever Played", 2005, "Sports", "An amateur golfer challenges his childhood hero.", "true-story uplifting sports biography drama sport", 120, "tt0388980", 7.4, "Bill Paxton"],
+ ["Race", 2016, "Sports", "Jesse Owens prepares for the Berlin Olympics.", "true-story uplifting sports biography drama sport", 134, "tt3499096", 7.1, "Stephen Hopkins"],
+ ["Battle of the Sexes", 2017, "Sports", "Billie Jean King takes on Bobby Riggs.", "true-story uplifting sports biography comedy drama", 121, "tt4622512", 6.7, "Jonathan Dayton, Valerie Faris"],
+ ["I, Tonya", 2017, "Sports", "A figure skater tells her side of a notorious scandal.", "true-story uplifting sports biography comedy drama", 119, "tt5580036", 7.5, "Craig Gillespie"],
+ ["Fighting with My Family", 2019, "Sports", "A British wrestler gets a shot at the WWE.", "true-story uplifting sports biography comedy drama", 108, "tt6513120", 7.0, "Stephen Merchant"],
+ ["The World's Fastest Indian", 2005, "Sports", "A New Zealander takes a modified motorcycle to Bonneville.", "true-story uplifting sports biography drama sport", 127, "tt0412080", 7.7, "Roger Donaldson"],
+ ["Rocky", 1976, "Sports", "A club boxer gets one shot at the heavyweight title.", "drama emotional sports sport", 120, "tt0075148", 8.1, "John G. Avildsen"],
+ ["Creed", 2015, "Sports", "Apollo Creed’s son asks Rocky to train him.", "drama emotional sports action sport", 133, "tt3076658", 7.6, "Ryan Coogler"],
+ ["Warrior", 2011, "Sports", "Estranged brothers enter the same MMA tournament.", "drama emotional sports action sport", 140, "tt1291584", 8.1, "Gavin O'Connor"],
+ ["Million Dollar Baby", 2004, "Sports", "A determined boxer persuades a reluctant trainer.", "drama emotional sports sport", 132, "tt0405159", 8.1, "Clint Eastwood"],
+ ["The Wrestler", 2008, "Sports", "An aging performer faces life outside the ring.", "drama emotional sports sport", 109, "tt1125849", 7.9, "Darren Aronofsky"],
+ ["Field of Dreams", 1989, "Sports", "A farmer turns his cornfield into a baseball diamond.", "drama emotional sports family fantasy", 107, "tt0097351", 7.5, "Phil Alden Robinson"],
+ ["A League of Their Own", 1992, "Sports", "Two sisters join a wartime baseball league.", "drama emotional sports comedy sport", 128, "tt0104694", 7.4, "Penny Marshall"],
+ ["The Sandlot", 1993, "Sports", "A lost baseball leads to a neighborhood rescue mission.", "drama emotional sports comedy family", 101, "tt0108037", 7.8, "David Mickey Evans"],
+ ["Any Given Sunday", 1999, "Sports", "A veteran coach struggles to keep his team together.", "drama emotional sports sport", 162, "tt0146838", 6.9, "Oliver Stone"],
+ ["Draft Day", 2014, "Sports", "A general manager gambles on the first draft pick.", "drama emotional sports sport", 110, "tt2223990", 6.8, "Ivan Reitman"],
+ ["Challengers", 2024, "Sports", "Three tennis players bring old rivalries onto the court.", "drama emotional sports comedy romance", 131, "tt16426418", 7.0, "Luca Guadagnino"],
+ ["The Departed", 2006, "Crime", "A police mole and an undercover cop hunt each other.", "suspense clever crime drama thriller", 151, "tt0407887", 8.5, "Martin Scorsese"],
+ ["L.A. Confidential", 1997, "Crime", "Three detectives investigate a massacre in 1950s Los Angeles.", "suspense clever crime drama mystery", 138, "tt0119488", 8.2, "Curtis Hanson"],
+ ["Inside Man", 2006, "Crime", "A negotiator confronts a bank robber with a hidden agenda.", "suspense clever crime drama mystery heist", 129, "tt0454848", 7.6, "Spike Lee"],
+ ["Ocean's Eleven", 2001, "Crime", "A crew plans to rob three Vegas casinos in one night.", "suspense clever crime thriller heist", 116, "tt0240772", 7.7, "Steven Soderbergh"],
+ ["Ocean's Thirteen", 2007, "Crime", "The crew rigs a casino opening to avenge a friend.", "suspense clever crime thriller heist", 122, "tt0496806", 6.9, "Steven Soderbergh"],
+ ["The Italian Job", 2003, "Crime", "A betrayed crew plots a gold heist with Mini Coopers.", "suspense clever crime action thriller heist", 111, "tt0317740", 7.0, "F. Gary Gray"],
+ ["The Thomas Crown Affair", 1999, "Crime", "An insurance investigator pursues an art thief.", "suspense clever crime romance thriller heist", 113, "tt0155267", 6.9, "John McTiernan"],
+ ["The Score", 2001, "Crime", "A safecracker takes one last job in Montreal.", "suspense clever crime drama thriller heist", 124, "tt0227445", 6.8, "Frank Oz"],
+ ["The Bank Job", 2008, "Crime", "A London vault holds more than cash.", "suspense clever crime thriller true-story heist", 111, "tt0200465", 7.2, "Roger Donaldson"],
+ ["Hell or High Water", 2016, "Crime", "Two brothers rob banks to save their ranch.", "suspense clever crime drama thriller heist", 102, "tt2582782", 7.6, "David Mackenzie"],
+ ["The Place Beyond the Pines", 2012, "Crime", "A stunt rider turns to robbery to support his son.", "suspense clever crime drama thriller", 140, "tt1817273", 7.3, "Derek Cianfrance"],
+ ["Mystic River", 2003, "Crime", "A murder reunites three childhood friends.", "suspense clever crime drama mystery", 138, "tt0327056", 7.9, "Clint Eastwood"],
+ ["Gone Baby Gone", 2007, "Crime", "Two private detectives search for a missing Boston girl.", "suspense clever crime drama mystery", 114, "tt0452623", 7.6, "Ben Affleck"],
+ ["Wind River", 2017, "Crime", "A tracker helps an FBI agent investigate a death in Wyoming.", "suspense clever crime drama mystery", 107, "tt5362988", 7.7, "Taylor Sheridan"],
+ ["Nightcrawler", 2014, "Crime", "A freelance cameraman hunts for increasingly shocking footage.", "suspense clever crime drama thriller", 117, "tt2872718", 7.8, "Dan Gilroy"],
+ ["Drive", 2011, "Crime", "A getaway driver tries to protect his neighbor.", "suspense clever crime action drama", 100, "tt0780504", 7.8, "Nicolas Winding Refn"],
+ ["Baby Driver", 2017, "Crime", "A music-loving getaway driver tries to leave crime behind.", "suspense clever crime action drama heist", 113, "tt3890160", 7.5, "Edgar Wright"],
+ ["Collateral", 2004, "Crime", "A cabbie discovers his passenger is a contract killer.", "suspense clever crime action drama", 120, "tt0369339", 7.5, "Michael Mann"],
+ ["Training Day", 2001, "Crime", "A rookie spends a day with a corrupt narcotics officer.", "suspense clever crime drama thriller", 122, "tt0139654", 7.8, "Antoine Fuqua"],
+ ["American Gangster", 2007, "Crime", "A detective tracks a Harlem drug kingpin.", "suspense clever crime biography drama true-story", 157, "tt0765429", 7.8, "Ridley Scott"],
+ ["Donnie Brasco", 1997, "Crime", "An undercover agent befriends a mobster.", "suspense clever crime biography drama true-story", 127, "tt0119008", 7.7, "Mike Newell"],
+ ["Casino", 1995, "Crime", "A casino manager tries to keep Vegas under control.", "suspense clever crime drama true-story", 178, "tt0112641", 8.2, "Martin Scorsese"],
+ ["Carlito's Way", 1993, "Crime", "An ex-con tries to escape his old neighborhood.", "suspense clever crime drama thriller", 144, "tt0106519", 7.9, "Brian De Palma"],
+ ["Scarface", 1983, "Crime", "A Cuban immigrant rises through Miami’s drug trade.", "suspense clever crime drama", 170, "tt0086250", 8.3, "Brian De Palma"],
+ ["The Godfather", 1972, "Crime", "A reluctant son steps into the family business.", "suspense clever crime drama", 175, "tt0068646", 9.2, "Francis Ford Coppola"],
+ ["The Godfather Part II", 1974, "Crime", "Two generations build and defend a crime empire.", "suspense clever crime drama", 202, "tt0071562", 9.0, "Francis Ford Coppola"],
+ ["The Untouchables", 1987, "Crime", "Eliot Ness assembles a team to bring down Al Capone.", "suspense clever crime drama thriller true-story", 119, "tt0094226", 7.8, "Brian De Palma"],
+ ["A History of Violence", 2005, "Crime", "A small-town hero attracts attention from the mob.", "suspense clever crime drama thriller", 96, "tt0399146", 7.4, "David Cronenberg"],
+ ["Eastern Promises", 2007, "Crime", "A midwife traces a diary to a London crime family.", "suspense clever crime drama thriller", 100, "tt0765443", 7.6, "David Cronenberg"],
+ ["Road to Perdition", 2002, "Crime", "A mob enforcer takes his son on the run.", "suspense clever crime drama thriller", 117, "tt0257044", 7.6, "Sam Mendes"],
+ ["A Time to Kill", 1996, "Crime", "A young lawyer defends a father in Mississippi.", "suspense clever crime drama thriller", 149, "tt0117913", 7.5, "Joel Schumacher"],
+ ["Primal Fear", 1996, "Crime", "A defense lawyer takes on a shocking murder case.", "suspense clever crime drama mystery", 129, "tt0117381", 7.7, "Gregory Hoblit"],
+ ["The Firm", 1993, "Crime", "A new lawyer uncovers his employer’s dangerous secret.", "suspense clever crime drama mystery", 154, "tt0106918", 6.9, "Sydney Pollack"],
+ ["Michael Clayton", 2007, "Crime", "A legal fixer confronts a corporate cover-up.", "suspense clever crime drama mystery", 119, "tt0465538", 7.2, "Tony Gilroy"],
+ ["The Client", 1994, "Crime", "A boy overhears a lawyer’s final confession.", "suspense clever crime drama mystery", 119, "tt0109446", 6.7, "Joel Schumacher"],
+ ["Shutter Island", 2010, "Thriller", "Two marshals investigate a disappearance at an island hospital.", "suspense psychological thriller mystery", 138, "tt1130884", 8.2, "Martin Scorsese"],
+ ["The Game", 1997, "Thriller", "A banker’s birthday gift turns his world upside down.", "suspense psychological thriller drama mystery", 129, "tt0119174", 7.7, "David Fincher"],
+ ["Memento", 2000, "Thriller", "A man uses tattoos to reconstruct a crime.", "suspense psychological thriller mystery", 113, "tt0209144", 8.4, "Christopher Nolan"],
+ ["Insomnia", 2002, "Thriller", "An exhausted detective pursues a killer in Alaska.", "suspense psychological thriller drama mystery", 118, "tt0278504", 7.2, "Christopher Nolan"],
+ ["The Girl with the Dragon Tattoo", 2011, "Thriller", "A journalist and a hacker reopen a family mystery.", "suspense psychological thriller crime drama mystery", 158, "tt1568346", 7.8, "David Fincher"],
+ ["The Sixth Sense", 1999, "Thriller", "A child psychologist meets a boy with a secret.", "suspense psychological thriller drama mystery", 107, "tt0167404", 8.2, "M. Night Shyamalan"],
+ ["Get Out", 2017, "Thriller", "A weekend with the in-laws takes a sinister turn.", "suspense psychological thriller horror mystery", 104, "tt5052448", 7.8, "Jordan Peele"],
+ ["The Menu", 2022, "Thriller", "An exclusive island restaurant serves a disturbing tasting menu.", "suspense psychological thriller comedy horror", 107, "tt9764362", 7.1, "Mark Mylod"],
+ ["The Talented Mr. Ripley", 1999, "Thriller", "A young impostor slips into a wealthy American’s life in Italy.", "suspense psychological thriller crime drama", 139, "tt0134119", 7.4, "Anthony Minghella"],
+ ["The Gift", 2015, "Thriller", "A visitor brings a husband’s past to the doorstep.", "suspense psychological thriller drama mystery", 108, "tt4178092", 7.0, "Joel Edgerton"],
+ ["The Machinist", 2004, "Thriller", "An insomniac starts seeing a mysterious coworker.", "suspense psychological thriller drama", 101, "tt0361862", 7.6, "Brad Anderson"],
+ ["Black Swan", 2010, "Thriller", "A ballerina’s pursuit of perfection becomes an obsession.", "suspense psychological thriller drama", 108, "tt0947798", 8.0, "Darren Aronofsky"],
+ ["Misery", 1990, "Thriller", "A novelist wakes up in the care of his biggest fan.", "suspense psychological thriller drama", 107, "tt0100157", 7.8, "Rob Reiner"],
+ ["Panic Room", 2002, "Thriller", "A mother and daughter retreat to a safe room during a break-in.", "suspense psychological thriller crime drama", 112, "tt0258000", 6.9, "David Fincher"],
+ ["Cape Fear", 1991, "Thriller", "A former client stalks a lawyer’s family.", "suspense psychological thriller crime drama", 128, "tt0101540", 7.3, "Martin Scorsese"],
+ ["The Others", 2001, "Thriller", "A mother guards her children in a darkened mansion.", "suspense psychological thriller horror mystery", 104, "tt0230600", 7.6, "Alejandro Amenábar"],
+ ["Glass Onion", 2022, "Mystery", "A detective joins a billionaire’s island murder game.", "clever suspense mystery comedy crime drama", 139, "tt11564570", 7.1, "Rian Johnson"],
+ ["Murder on the Orient Express", 2017, "Mystery", "A snowbound train becomes a crime scene.", "clever suspense mystery comedy crime drama", 114, "tt3402236", 6.5, "Kenneth Branagh"],
+ ["Death on the Nile", 1978, "Mystery", "Poirot investigates a honeymoon gone wrong.", "clever suspense mystery crime drama", 140, "tt0077413", 7.3, "John Guillermin"],
+ ["Searching", 2018, "Mystery", "A father searches his daughter’s laptop for clues.", "clever suspense mystery drama thriller", 102, "tt7668870", 7.6, "Aneesh Chaganty"],
+ ["The Invisible Guest", 2016, "Mystery", "A businessman and his attorney reconstruct a locked-room murder.", "clever suspense mystery crime drama", 106, "tt4857264", 8.0, "Oriol Paulo"],
+ ["The Conversation", 1974, "Mystery", "A surveillance expert fears he has recorded a murder plot.", "clever suspense mystery drama thriller", 113, "tt0071360", 7.7, "Francis Ford Coppola"],
+ ["Rear Window", 1954, "Mystery", "A photographer suspects his neighbor of murder.", "clever suspense mystery drama thriller", 112, "tt0047396", 8.4, "Alfred Hitchcock"],
+ ["Vertigo", 1958, "Mystery", "A retired detective shadows an enigmatic woman.", "clever suspense mystery romance thriller", 128, "tt0052357", 8.2, "Alfred Hitchcock"],
+ ["Chinatown", 1974, "Mystery", "A private eye uncovers a battle over Los Angeles water.", "clever suspense mystery drama thriller", 130, "tt0071315", 8.1, "Roman Polanski"],
+ ["The Illusionist", 2006, "Mystery", "A magician challenges a prince in Vienna.", "clever suspense mystery drama fantasy", 110, "tt0443543", 7.5, "Neil Burger"],
+ ["The Da Vinci Code", 2006, "Mystery", "A professor follows clues hidden in famous paintings.", "clever suspense mystery thriller", 149, "tt0382625", 6.7, "Ron Howard"],
+ ["The Big Lebowski", 1998, "Comedy", "A mistaken identity ruins a bowler’s favorite rug.", "comedy clever crime", 117, "tt0118715", 8.1, "Joel Coen, Ethan Coen"],
+ ["Fargo", 1996, "Comedy", "A desperate car salesman hires two inept kidnappers.", "comedy clever crime drama thriller suspense", 98, "tt0116282", 8.1, "Joel Coen, Ethan Coen"],
+ ["In Bruges", 2008, "Comedy", "Two hitmen lie low in a Belgian tourist town.", "comedy clever crime drama", 107, "tt0780536", 7.9, "Martin McDonagh"],
+ ["Snatch", 2000, "Comedy", "Boxing promoters collide with a diamond heist.", "comedy clever crime", 102, "tt0208092", 8.2, "Guy Ritchie"],
+ ["Lock, Stock and Two Smoking Barrels", 1998, "Comedy", "Four friends try to pay off a gambling debt.", "comedy clever crime", 107, "tt0120735", 8.1, "Guy Ritchie"],
+ ["The Guard", 2011, "Comedy", "An Irish policeman teams up with an FBI agent.", "comedy clever crime thriller suspense", 96, "tt1540133", 7.3, "John Michael McDonagh"],
+ ["Kiss Kiss Bang Bang", 2005, "Comedy", "A thief blunders into a Hollywood murder mystery.", "comedy clever crime mystery", 103, "tt0373469", 7.4, "Shane Black"],
+ ["The Man from U.N.C.L.E.", 2015, "Comedy", "Rival spies reluctantly team up in the 1960s.", "comedy clever action adventure", 116, "tt1638355", 7.2, "Guy Ritchie"],
+ ["The Unbearable Weight of Massive Talent", 2022, "Comedy", "Nicolas Cage gets a dangerous birthday invitation.", "comedy clever action crime", 107, "tt11291274", 7.0, "Tom Gormican"],
+ ["Spy", 2015, "Comedy", "A deskbound analyst goes undercover.", "comedy clever action", 120, "tt3079380", 7.0, "Paul Feig"],
+ ["The Heat", 2013, "Comedy", "An FBI agent and a Boston cop clash over a case.", "comedy clever action crime", 117, "tt2404463", 6.6, "Paul Feig"],
+ ["Hot Fuzz", 2007, "Comedy", "A city cop uncovers trouble in a picture-perfect village.", "comedy clever action mystery", 121, "tt0425112", 7.8, "Edgar Wright"],
+ ["Shaun of the Dead", 2004, "Comedy", "A slacker tries to save his friends from zombies.", "comedy clever horror", 99, "tt0365748", 7.8, "Edgar Wright"],
+ ["What We Do in the Shadows", 2014, "Comedy", "Vampire roommates argue over chores.", "comedy clever horror thriller suspense", 86, "tt3416742", 7.6, "Jemaine Clement, Taika Waititi"],
+ ["Jojo Rabbit", 2019, "Comedy", "A boy discovers his mother is hiding a Jewish teenager.", "comedy clever drama war", 108, "tt2584384", 7.9, "Taika Waititi"],
+ ["Thank You for Smoking", 2005, "Comedy", "A tobacco lobbyist teaches his son the art of spin.", "comedy clever drama", 92, "tt0427944", 7.5, "Jason Reitman"],
+ ["Burn After Reading", 2008, "Comedy", "Gym employees mistake a memoir for military intelligence.", "comedy clever crime drama", 96, "tt0887883", 7.0, "Ethan Coen, Joel Coen"],
+ ["O Brother, Where Art Thou?", 2000, "Comedy", "Escaped prisoners chase buried treasure in Mississippi.", "comedy clever adventure crime", 107, "tt0190590", 7.7, "Joel Coen, Ethan Coen"],
+ ["Best in Show", 2000, "Comedy", "Eccentric owners compete at a dog show.", "comedy clever", 90, "tt0218839", 7.5, "Christopher Guest"],
+ ["The Birdcage", 1996, "Comedy", "A nightclub owner prepares for dinner with conservative in-laws.", "comedy clever", 117, "tt0115685", 7.3, "Mike Nichols"],
+ ["Mrs. Doubtfire", 1993, "Comedy", "A divorced dad disguises himself as a nanny.", "comedy clever drama family", 125, "tt0107614", 7.1, "Chris Columbus"],
+ ["The Mask", 1994, "Comedy", "A shy banker discovers a magical mask.", "comedy clever crime fantasy", 101, "tt0110475", 7.0, "Chuck Russell"],
+ ["Liar Liar", 1997, "Comedy", "A lawyer must tell the truth for an entire day.", "comedy clever fantasy", 86, "tt0119528", 6.9, "Tom Shadyac"],
+ ["Bruce Almighty", 2003, "Comedy", "A disgruntled reporter gets divine powers.", "comedy clever fantasy", 101, "tt0315327", 6.8, "Tom Shadyac"],
+ ["Yes Man", 2008, "Comedy", "A bank employee agrees to every opportunity.", "comedy clever romance", 104, "tt1068680", 6.8, "Peyton Reed"],
+ ["Groundhog Day", 1993, "Comedy", "A weatherman lives the same day over and over.", "comedy clever drama fantasy", 101, "tt0107048", 8.0, "Harold Ramis"],
+ ["We're the Millers", 2013, "Comedy", "A smuggler hires a pretend family for a road trip.", "comedy chaotic crime", 110, "tt1723121", 7.0, "Rawson Marshall Thurber"],
+ ["Forgetting Sarah Marshall", 2008, "Comedy", "A heartbroken musician runs into his ex on vacation.", "comedy chaotic drama romance", 111, "tt0800039", 7.1, "Nicholas Stoller"],
+ ["I Love You, Man", 2009, "Comedy", "A groom goes looking for a best man.", "comedy chaotic romance", 105, "tt1155056", 7.0, "John Hamburg"],
+ ["Role Models", 2008, "Comedy", "Two salesmen are assigned unlikely young mentees.", "comedy chaotic", 99, "tt0430922", 6.8, "David Wain"],
+ ["This Is the End", 2013, "Comedy", "A Hollywood party collides with the apocalypse.", "comedy chaotic fantasy sci-fi", 107, "tt1245492", 6.6, "Evan Goldberg, Seth Rogen"],
+ ["Pineapple Express", 2008, "Comedy", "Two friends flee after witnessing a murder.", "comedy chaotic action crime", 112, "tt0910936", 6.9, "David Gordon Green"],
+ ["Booksmart", 2019, "Comedy", "Two studious friends try to fit four years of fun into one night.", "comedy chaotic", 102, "tt1489887", 7.1, "Olivia Wilde"],
+ ["Easy A", 2010, "Comedy", "A student discovers the power of a well-placed rumor.", "comedy chaotic drama romance", 92, "tt1282140", 7.0, "Will Gluck"],
+ ["Mean Girls", 2004, "Comedy", "A new girl infiltrates the popular crowd.", "comedy chaotic", 97, "tt0377092", 7.1, "Mark Waters"],
+ ["School of Rock", 2003, "Comedy", "A substitute teacher turns his class into a band.", "comedy chaotic music", 109, "tt0332379", 7.2, "Richard Linklater"],
+ ["The Blues Brothers", 1980, "Comedy", "Two brothers reunite their band to save an orphanage.", "comedy chaotic adventure crime", 133, "tt0080455", 7.9, "John Landis"],
+ ["Airplane!", 1980, "Comedy", "A nervous former pilot must land a passenger jet.", "comedy chaotic", 88, "tt0080339", 7.7, "Jim Abrahams, David Zucker, Jerry Zucker"],
+ ["Dumb and Dumber", 1994, "Comedy", "Two friends head to Aspen with a mysterious briefcase.", "comedy chaotic", 107, "tt0109686", 7.3, "Peter Farrelly"],
+ ["There's Something About Mary", 1998, "Comedy", "A man hires a detective to track down his high school crush.", "comedy chaotic romance", 119, "tt0129387", 7.1, "Bobby Farrelly, Peter Farrelly"],
+ ["Zoolander", 2001, "Comedy", "A male model stumbles into an international conspiracy.", "comedy chaotic", 90, "tt0196229", 6.5, "Ben Stiller"],
+ ["Happy Gilmore", 1996, "Comedy", "A hockey player discovers an extraordinary golf swing.", "comedy chaotic sport", 92, "tt0116483", 7.0, "Dennis Dugan"],
+ ["Caddyshack", 1980, "Comedy", "Golfers and groundskeepers clash at a country club.", "comedy chaotic sport", 98, "tt0080487", 7.2, "Harold Ramis"],
+ ["Spaceballs", 1987, "Comedy", "A rescue mission spoofs space adventures.", "comedy chaotic adventure sci-fi", 96, "tt0094012", 7.1, "Mel Brooks"],
+ ["The Princess Bride", 1987, "Comedy", "A grandfather spins a tale of pirates and true love.", "comedy chaotic adventure family", 98, "tt0093779", 8.0, "Rob Reiner"],
+ ["When Harry Met Sally...", 1989, "Romance", "Two friends debate whether friendship can stay platonic.", "warm comedy romance drama", 95, "tt0098635", 7.7, "Rob Reiner"],
+ ["Notting Hill", 1999, "Romance", "A bookseller falls for a movie star.", "warm comedy romance drama", 124, "tt0125439", 7.2, "Roger Michell"],
+ ["Pretty Woman", 1990, "Romance", "An unlikely pair make a weeklong arrangement.", "warm comedy romance", 119, "tt0100405", 7.1, "Garry Marshall"],
+ ["Sleepless in Seattle", 1993, "Romance", "A radio call sparks a cross-country connection.", "warm comedy romance drama", 105, "tt0108160", 6.8, "Nora Ephron"],
+ ["You've Got Mail", 1998, "Romance", "Rival booksellers become anonymous online friends.", "warm comedy romance drama", 119, "tt0128853", 6.8, "Nora Ephron"],
+ ["10 Things I Hate About You", 1999, "Romance", "A dating scheme unravels at a Seattle high school.", "warm comedy romance drama", 97, "tt0147800", 7.4, "Gil Junger"],
+ ["How to Lose a Guy in 10 Days", 2003, "Romance", "A writer and an ad executive make opposing bets.", "warm comedy romance", 116, "tt0251127", 6.6, "Donald Petrie"],
+ ["Crazy Rich Asians", 2018, "Romance", "A professor discovers her boyfriend’s family fortune.", "warm comedy romance drama", 120, "tt3104988", 6.9, "Jon M. Chu"],
+ ["The Wedding Singer", 1998, "Romance", "A wedding performer falls for a bride-to-be.", "warm comedy romance music", 97, "tt0120888", 6.9, "Frank Coraci"],
+ ["50 First Dates", 2004, "Romance", "A man must win over the same woman every morning.", "warm comedy romance drama", 99, "tt0343660", 6.8, "Peter Segal"],
+ ["The Fall Guy", 2024, "Romance", "A stuntman searches for a missing star on his ex’s movie set.", "warm comedy romance action drama", 126, "tt1684562", 6.8, "David Leitch"],
+ ["Good Will Hunting", 1997, "Drama", "A math prodigy finds an unexpected mentor.", "emotional uplifting drama romance", 126, "tt0119217", 8.4, "Gus Van Sant"],
+ ["Dead Poets Society", 1989, "Drama", "A teacher challenges boys to think for themselves.", "emotional uplifting drama comedy", 128, "tt0097165", 8.1, "Peter Weir"],
+ ["The Green Mile", 1999, "Drama", "A prison guard witnesses an extraordinary gift.", "emotional uplifting drama crime fantasy", 189, "tt0120689", 8.6, "Frank Darabont"],
+ ["Rain Man", 1988, "Drama", "A road trip brings estranged brothers together.", "emotional uplifting drama", 133, "tt0095953", 8.0, "Barry Levinson"],
+ ["The Curious Case of Benjamin Button", 2008, "Drama", "A man grows younger as the people he loves age.", "emotional uplifting drama fantasy romance", 166, "tt0421715", 7.8, "David Fincher"],
+ ["Cast Away", 2000, "Drama", "A plane crash strands a courier on an island.", "emotional uplifting drama adventure romance", 143, "tt0162222", 7.8, "Robert Zemeckis"],
+ ["Life of Pi", 2012, "Drama", "A shipwreck survivor shares a lifeboat with a tiger.", "emotional uplifting drama adventure family", 127, "tt0454876", 7.9, "Ang Lee"],
+ ["The Perks of Being a Wallflower", 2012, "Drama", "Two seniors welcome a shy freshman into their circle.", "emotional uplifting drama", 103, "tt1659337", 7.9, "Stephen Chbosky"],
+ ["Little Miss Sunshine", 2006, "Drama", "A family piles into a van for a beauty pageant.", "emotional uplifting drama comedy", 101, "tt0449059", 7.8, "Jonathan Dayton, Valerie Faris"],
+ ["Gifted", 2017, "Drama", "An uncle fights to give a math prodigy a normal childhood.", "emotional uplifting drama", 101, "tt4481414", 7.6, "Marc Webb"],
+ ["Wonder", 2017, "Drama", "A boy with a facial difference starts school.", "emotional uplifting drama family", 113, "tt2543472", 7.9, "Stephen Chbosky"],
+ ["A Man Called Ove", 2015, "Drama", "New neighbors interrupt a widower’s routines.", "emotional uplifting drama comedy romance", 116, "tt4080728", 7.7, "Hannes Holm"],
+ ["CODA", 2021, "Drama", "A young singer balances music with her family’s fishing business.", "emotional uplifting drama comedy music", 111, "tt10366460", 8.0, "Sian Heder"],
+ ["The Fabelmans", 2022, "Drama", "A budding filmmaker turns his camera on his own family.", "emotional uplifting drama biography true-story", 151, "tt14208870", 7.5, "Steven Spielberg"],
+ ["Sing Street", 2016, "Drama", "A Dublin teenager starts a band to impress a girl.", "emotional uplifting drama comedy music", 106, "tt3544112", 7.9, "John Carney"],
+ ["The Breakfast Club", 1985, "Drama", "Five students spend Saturday in detention.", "emotional uplifting drama comedy", 97, "tt0088847", 7.8, "John Hughes"],
+ ["Stand by Me", 1986, "Drama", "Four boys follow the railroad tracks in search of a body.", "emotional uplifting drama adventure", 89, "tt0092005", 8.1, "Rob Reiner"],
+ ["Die Hard", 1988, "Action", "A visiting cop takes on a tower full of hostage takers.", "suspense action thriller", 132, "tt0095016", 8.2, "John McTiernan"],
+ ["Speed", 1994, "Action", "A bus must stay above fifty miles per hour.", "suspense action adventure thriller", 116, "tt0111257", 7.3, "Jan de Bont"],
+ ["Point Break", 1991, "Action", "An undercover agent joins a group of surfers.", "suspense action crime thriller", 122, "tt0102685", 7.3, "Kathryn Bigelow"],
+ ["The Rock", 1996, "Action", "A chemist and a former prisoner infiltrate Alcatraz.", "suspense action adventure thriller", 136, "tt0117500", 7.4, "Michael Bay"],
+ ["Con Air", 1997, "Action", "A parolee boards a prison plane that gets hijacked.", "suspense action crime thriller", 115, "tt0118880", 6.9, "Simon West"],
+ ["Face/Off", 1997, "Action", "An agent and a criminal exchange identities.", "suspense action crime sci-fi", 138, "tt0119094", 7.3, "John Woo"],
+ ["Enemy of the State", 1998, "Action", "A lawyer unwittingly acquires evidence of a political murder.", "suspense action thriller", 132, "tt0120660", 7.3, "Tony Scott"],
+ ["Man on Fire", 2004, "Action", "A bodyguard tracks kidnappers through Mexico City.", "suspense action crime drama", 146, "tt0328107", 7.7, "Tony Scott"],
+ ["The Equalizer", 2014, "Action", "A retired operative defends a young woman.", "suspense action crime thriller", 132, "tt0455944", 7.3, "Antoine Fuqua"],
+ ["John Wick", 2014, "Action", "A retired assassin returns to the underworld.", "suspense action crime thriller", 101, "tt2911666", 7.5, "Chad Stahelski"],
+ ["Nobody", 2021, "Action", "A suburban dad reveals a dangerous past.", "suspense action crime drama", 92, "tt7888964", 7.3, "Ilya Naishuller"],
+ ["The Bourne Supremacy", 2004, "Action", "A framed operative follows clues to Berlin.", "suspense action mystery thriller", 108, "tt0372183", 7.7, "Paul Greengrass"],
+ ["The Bourne Ultimatum", 2007, "Action", "Bourne hunts for the origin of his identity.", "suspense action mystery thriller", 115, "tt0440963", 8.0, "Paul Greengrass"],
+ ["Mission: Impossible", 1996, "Action", "A disavowed spy tries to expose a mole.", "suspense action adventure thriller", 110, "tt0117060", 7.2, "Brian De Palma"],
+ ["Mission: Impossible - Ghost Protocol", 2011, "Action", "A team on the run scales a Dubai skyscraper.", "suspense action adventure thriller", 132, "tt1229238", 7.4, "Brad Bird"],
+ ["Mission: Impossible - Fallout", 2018, "Action", "A botched exchange sends Ethan Hunt after missing plutonium.", "suspense action adventure thriller", 147, "tt4912910", 7.7, "Christopher McQuarrie"],
+ ["The Bourne Legacy", 2012, "Action", "A second secret program comes under threat.", "suspense action adventure thriller", 135, "tt1194173", 6.6, "Tony Gilroy"],
+ ["GoldenEye", 1995, "Action", "Bond pursues a stolen satellite weapon.", "suspense action adventure thriller", 130, "tt0113189", 7.2, "Martin Campbell"],
+ ["No Time to Die", 2021, "Action", "Bond leaves retirement to find a missing scientist.", "suspense action adventure thriller", 163, "tt2382320", 7.3, "Cary Joji Fukunaga"],
+ ["The Batman", 2022, "Action", "A masked killer leaves clues around Gotham.", "suspense action crime mystery", 176, "tt1877830", 7.8, "Matt Reeves"],
+ ["Batman Begins", 2005, "Action", "Bruce Wayne returns to fight corruption in Gotham.", "suspense action crime drama", 140, "tt0372784", 8.2, "Christopher Nolan"],
+ ["Iron Man", 2008, "Action", "A captive engineer builds his own escape route.", "suspense action adventure sci-fi", 125, "tt0371746", 7.9, "Jon Favreau"],
+ ["Captain America: The Winter Soldier", 2014, "Action", "Steve Rogers uncovers a conspiracy inside his own agency.", "suspense action adventure sci-fi", 136, "tt1843866", 7.7, "Anthony Russo, Joe Russo"],
+ ["The Avengers", 2012, "Action", "A divided team must defend New York.", "suspense action sci-fi", 143, "tt0848228", 8.0, "Joss Whedon"],
+ ["Guardians of the Galaxy", 2014, "Action", "An unlikely crew races to sell a mysterious orb.", "suspense action adventure comedy", 121, "tt2015381", 8.0, "James Gunn"],
+ ["Mad Max: Fury Road", 2015, "Action", "A convoy flees a desert tyrant.", "suspense action adventure sci-fi", 120, "tt1392190", 8.1, "George Miller"],
+ ["The Last Samurai", 2003, "Action", "An American soldier enters a changing Japan.", "suspense action drama", 154, "tt0325710", 7.8, "Edward Zwick"],
+ ["The Patriot", 2000, "Action", "A father joins the American Revolution.", "suspense action drama war", 165, "tt0187393", 7.2, "Roland Emmerich"],
+ ["Saving Private Ryan", 1998, "Action", "A squad searches Normandy for a missing paratrooper.", "history suspense action drama war", 169, "tt0120815", 8.6, "Steven Spielberg"],
+ ["1917", 2019, "Action", "Two soldiers cross enemy lines to deliver a warning.", "history suspense action drama war", 119, "tt8579674", 8.2, "Sam Mendes"],
+ ["Dunkirk", 2017, "Action", "Soldiers trapped on a beach await rescue.", "history suspense action drama true-story", 106, "tt5013056", 7.8, "Christopher Nolan"],
+ ["Hacksaw Ridge", 2016, "Action", "A medic heads into battle without a weapon.", "history suspense action biography drama true-story", 139, "tt2119532", 8.1, "Mel Gibson"],
+ ["Black Hawk Down", 2001, "Action", "A mission in Mogadishu becomes a rescue operation.", "history suspense action drama true-story", 144, "tt0265086", 7.7, "Ridley Scott"],
+ ["Lone Survivor", 2013, "Action", "A reconnaissance team faces a deadly choice.", "history suspense action biography drama true-story", 121, "tt1091191", 7.4, "Peter Berg"],
+ ["Zero Dark Thirty", 2012, "Action", "An analyst pursues a lead in the hunt for bin Laden.", "history suspense action drama thriller true-story", 157, "tt1790885", 7.4, "Kathryn Bigelow"],
+ ["The Hurt Locker", 2008, "Action", "A bomb disposal team faces the final days of its tour.", "history suspense action drama thriller war", 131, "tt0887912", 7.5, "Kathryn Bigelow"],
+ ["Fury", 2014, "Action", "A tank crew pushes into Germany near the end of WWII.", "history suspense action drama war", 134, "tt2713180", 7.6, "David Ayer"],
+ ["Inglourious Basterds", 2009, "Action", "Two plots converge at a wartime film premiere.", "history suspense action drama war", 153, "tt0361748", 8.4, "Quentin Tarantino"],
+ ["Master and Commander: The Far Side of the World", 2003, "Action", "A captain chases a French warship around Cape Horn.", "history suspense action adventure drama", 138, "tt0311113", 7.5, "Peter Weir"],
+ ["The Last of the Mohicans", 1992, "Action", "A frontier scout escorts two sisters through a war zone.", "history suspense action adventure drama", 112, "tt0104691", 7.6, "Michael Mann"],
+ ["Arrival", 2016, "Sci-fi", "A linguist races to decode an alien language.", "clever suspense sci-fi drama mystery", 116, "tt2543164", 7.9, "Denis Villeneuve"],
+ ["The Matrix", 1999, "Sci-fi", "A computer programmer discovers the truth about his world.", "clever suspense sci-fi action", 136, "tt0133093", 8.7, "Lana Wachowski, Lilly Wachowski"],
+ ["Minority Report", 2002, "Sci-fi", "An officer is accused of a murder that hasn’t happened yet.", "clever suspense sci-fi action crime mystery", 145, "tt0181689", 7.6, "Steven Spielberg"],
+ ["Edge of Tomorrow", 2014, "Sci-fi", "A soldier relives the same battle until he can win.", "clever suspense sci-fi action adventure", 113, "tt1631867", 7.9, "Doug Liman"],
+ ["Source Code", 2011, "Sci-fi", "A man has eight minutes to identify a bomber.", "clever suspense sci-fi action drama mystery", 93, "tt0945513", 7.5, "Duncan Jones"],
+ ["Looper", 2012, "Sci-fi", "An assassin comes face to face with his future self.", "clever suspense sci-fi action drama", 119, "tt1276104", 7.4, "Rian Johnson"],
+ ["Ex Machina", 2014, "Sci-fi", "A programmer tests an artificial intelligence at a remote estate.", "clever suspense sci-fi drama thriller", 108, "tt0470752", 7.7, "Alex Garland"],
+ ["Blade Runner 2049", 2017, "Sci-fi", "An officer uncovers a secret that could change his society.", "clever suspense sci-fi action drama mystery", 164, "tt1856101", 8.0, "Denis Villeneuve"],
+ ["Dune", 2021, "Sci-fi", "A young heir enters a battle over a desert planet.", "clever suspense sci-fi action adventure drama", 155, "tt1160419", 8.0, "Denis Villeneuve"],
+ ["Dune: Part Two", 2024, "Sci-fi", "Paul faces a choice between revenge and a dangerous prophecy.", "clever suspense sci-fi action adventure drama", 166, "tt15239678", 8.4, "Denis Villeneuve"],
+ ["Gravity", 2013, "Sci-fi", "An astronaut fights to get home after an orbital disaster.", "clever suspense sci-fi drama thriller", 91, "tt1454468", 7.6, "Alfonso Cuarón"],
+ ["The Terminator", 1984, "Sci-fi", "A machine travels through time to hunt a waitress.", "clever suspense sci-fi action adventure", 107, "tt0088247", 8.1, "James Cameron"],
+ ["Terminator 2: Judgment Day", 1991, "Sci-fi", "A reprogrammed machine protects a future resistance leader.", "clever suspense sci-fi action adventure", 137, "tt0103064", 8.6, "James Cameron"],
+ ["Jurassic Park", 1993, "Sci-fi", "A theme park’s prehistoric attractions escape containment.", "clever suspense sci-fi adventure", 127, "tt0107290", 8.2, "Steven Spielberg"],
+ ["The Fifth Element", 1997, "Sci-fi", "A cab driver gets caught up in a cosmic rescue mission.", "clever suspense sci-fi action adventure", 126, "tt0119116", 7.6, "Luc Besson"],
+ ["District 9", 2009, "Sci-fi", "An official overseeing an alien settlement undergoes a transformation.", "clever suspense sci-fi action thriller", 112, "tt1136608", 7.9, "Neill Blomkamp"],
+ ["Tenet", 2020, "Sci-fi", "A secret agent encounters objects moving backward through time.", "clever suspense sci-fi action thriller", 150, "tt6723592", 7.3, "Christopher Nolan"],
+ ["The Adjustment Bureau", 2011, "Sci-fi", "A politician tries to outrun his assigned fate.", "clever suspense sci-fi crime drama mystery", 106, "tt1385826", 7.0, "George Nolfi"],
+ ["Limitless", 2011, "Sci-fi", "A struggling writer discovers a pill that boosts his mind.", "clever suspense sci-fi thriller", 105, "tt1219289", 7.4, "Neil Burger"],
+ ["The Butterfly Effect", 2004, "Sci-fi", "A man revisits his past with unintended consequences.", "clever suspense sci-fi drama thriller", 113, "tt0289879", 7.6, "Eric Bress, J. Mackye Gruber"],
+ ["Killers of the Flower Moon", 2023, "Drama", "A string of murders strikes the Osage Nation.", "true-story drama crime history", 206, "tt5537002", 7.5, "Martin Scorsese"],
+ ["The Apprentice", 2024, "Drama", "A young developer studies a ruthless lawyer’s methods.", "true-story drama biography history", 122, "tt8368368", 7.1, "Ali Abbasi"],
+ ["The Mauritanian", 2021, "Drama", "A defense attorney takes up a detainee’s case.", "true-story drama biography thriller suspense", 129, "tt4761112", 7.5, "Kevin Macdonald"],
+ ["The Banshees of Inisherin", 2022, "Drama", "Two island friends fall out without warning.", "emotional drama comedy", 114, "tt11813216", 7.6, "Martin McDonagh"],
+ ["Past Lives", 2023, "Drama", "Childhood friends reconnect in New York decades later.", "emotional drama romance", 105, "tt13238346", 7.8, "Celine Song"],
+ ["Anatomy of a Fall", 2023, "Drama", "A novelist stands trial after her husband’s death.", "emotional drama crime mystery", 151, "tt17009710", 7.6, "Justine Triet"],
+ ["The Zone of Interest", 2023, "Drama", "A family builds a home beside Auschwitz.", "emotional drama history war", 105, "tt7160372", 7.3, "Jonathan Glazer"],
+ ["The Whale", 2022, "Drama", "A teacher tries to reconnect with his daughter.", "emotional drama", 117, "tt13833688", 7.6, "Darren Aronofsky"],
+ ["A Real Pain", 2024, "Drama", "Two cousins retrace their grandmother’s life in Poland.", "emotional drama comedy", 90, "tt21823606", 7.0, "Jesse Eisenberg"],
+ ["The Brutalist", 2024, "Drama", "An immigrant architect accepts a wealthy patron’s commission.", "emotional drama", 216, "tt8999762", 7.2, "Brady Corbet"],
+ ["Anora", 2024, "Drama", "A whirlwind wedding collides with a powerful family.", "emotional drama comedy romance", 139, "tt28607951", 7.4, "Sean Baker"],
+ ["Hamnet", 2025, "Drama", "A family grapples with loss in Shakespeare’s England.", "emotional drama biography history true-story", 125, "tt14905854", 7.8, "Chloé Zhao"],
+ ["Train Dreams", 2025, "Drama", "A logger watches the American West change over decades.", "emotional drama", 102, "tt29768334", 7.5, "Clint Bentley"],
+ ["Sentimental Value", 2025, "Drama", "A filmmaker offers his estranged daughter a role.", "emotional drama", 135, "tt27714581", 7.7, "Joachim Trier"],
+ ["Rental Family", 2025, "Drama", "An actor in Tokyo plays relatives for hire.", "emotional drama comedy", 109, "tt14142060", 7.5, "Hikari"],
+ ["Civil War", 2024, "Thriller", "Journalists cross a divided America to reach Washington.", "suspense thriller action war", 109, "tt17279496", 7.0, "Alex Garland"],
+ ["Rebel Ridge", 2024, "Thriller", "A former Marine confronts corruption in a small town.", "suspense thriller action crime drama", 131, "tt11301886", 6.8, "Jeremy Saulnier"],
+ ["Carry-On", 2024, "Thriller", "An airport security officer is blackmailed on Christmas Eve.", "suspense thriller action crime", 119, "tt21382296", 6.5, "Jaume Collet-Serra"],
+ ["Companion", 2025, "Thriller", "A weekend getaway exposes a relationship’s hidden rules.", "suspense thriller sci-fi", 97, "tt26584495", 6.9, "Drew Hancock"],
+ ["Sinners", 2025, "Thriller", "Twin brothers open a Mississippi juke joint with unexpected guests.", "suspense thriller horror", 137, "tt31193180", 7.5, "Ryan Coogler"],
+ ["Weapons", 2025, "Thriller", "A class of children vanishes on the same night.", "suspense thriller horror mystery", 128, "tt26581740", 7.4, "Zach Cregger"],
+ ["One Battle After Another", 2025, "Thriller", "A former revolutionary races to find his daughter.", "suspense thriller crime", 161, "tt30144839", 7.6, "Paul Thomas Anderson"],
+ ["Bugonia", 2025, "Thriller", "Two conspiracy theorists kidnap a company executive.", "suspense thriller comedy crime sci-fi", 118, "tt12300742", 7.4, "Yorgos Lanthimos"],
+ ["The Rip", 2026, "Thriller", "An unexpected cash discovery divides a Miami police team.", "suspense thriller action crime drama", 113, "tt32642706", 6.7, "Joe Carnahan"],
+ ["Crime 101", 2026, "Thriller", "A detective tracks a jewel thief along the California coast.", "suspense thriller crime drama", 140, "tt32430579", 6.8, "Bart Layton"],
+ ["Barbie", 2023, "Comedy", "A crisis sends Barbie into the human world.", "comedy clever adventure fantasy", 114, "tt1517268", 6.7, "Greta Gerwig"],
+ ["The Ballad of Wallis Island", 2025, "Comedy", "An eccentric fan stages a private reunion concert.", "comedy clever drama music", 99, "tt27674982", 7.4, "James Griffiths"],
+ ["The Sheep Detectives", 2026, "Comedy", "A flock investigates the death of its shepherd.", "comedy clever animation family", 109, "tt32565993", 7.3, "Kyle Balda"],
+ ["Project Hail Mary", 2026, "Sci-fi", "A science teacher wakes up alone on a mission to save Earth.", "clever uplifting sci-fi adventure comedy", 156, "tt12042730", 8.2, "Phil Lord, Christopher Miller"],
+ ["Marty Supreme", 2025, "Sports", "A table tennis player pursues greatness at any cost.", "drama sports comedy sport", 149, "tt32916440", 7.5, "Josh Safdie"],
+ ["Inside Out", 2015, "Animation", "An uprooted girl’s emotions try to restore order.", "warm uplifting animation adventure comedy", 95, "tt2096673", 8.1, "Pete Docter, Ronnie Del Carmen"],
+ ["Inside Out 2", 2024, "Animation", "New emotions arrive just in time for hockey camp.", "warm uplifting animation adventure comedy", 96, "tt22022452", 7.5, "Kelsey Mann"],
+ ["Coco", 2017, "Animation", "An aspiring guitarist uncovers his family history.", "warm uplifting animation adventure drama", 105, "tt2380307", 8.4, "Lee Unkrich, Adrian Molina"],
+ ["The Incredibles", 2004, "Animation", "A family of superheroes comes out of hiding.", "warm uplifting animation action adventure", 115, "tt0317705", 8.0, "Brad Bird"],
+ ["Zootopia", 2016, "Animation", "A rookie officer teams up with a fox.", "warm uplifting animation action adventure", 108, "tt2948356", 8.0, "Byron Howard, Rich Moore, Jared Bush"],
+ ["Zootopia 2", 2025, "Animation", "Two partners follow a reptile through the city.", "warm uplifting animation adventure comedy", 108, "tt26443597", 7.3, "Jared Bush, Byron Howard"],
+ ["Spider-Man: Into the Spider-Verse", 2018, "Animation", "Miles Morales meets heroes from parallel worlds.", "warm uplifting animation action adventure", 117, "tt4633694", 8.4, "Bob Persichetti, Peter Ramsey, Rodney Rothman"],
+ ["The Wild Robot", 2024, "Animation", "A stranded robot raises a gosling.", "warm uplifting animation adventure family", 102, "tt29623480", 8.1, "Chris Sanders"],
+ ["Hoppers", 2026, "Animation", "A student explores the animal world as a robotic beaver.", "warm uplifting animation adventure comedy", 104, "tt26443616", 7.2, "Daniel Chong"],
+ ["Free Solo", 2018, "Documentary", "Alex Honnold prepares to climb El Capitan without a rope.", "true-story documentary adventure sport", 100, "tt7775622", 8.1, "Jimmy Chin, Elizabeth Chai Vasarhelyi"],
+ ["Icarus", 2017, "Documentary", "A cycling experiment uncovers an international doping scandal.", "true-story documentary sport", 120, "tt6333060", 7.8, "Bryan Fogel"],
+ ["Senna", 2010, "Documentary", "A Brazilian driver chases Formula One glory.", "true-story documentary biography sport", 106, "tt1424432", 8.4, "Asif Kapadia"],
+ ["Man on Wire", 2008, "Documentary", "A high-wire artist plans a secret walk between skyscrapers.", "true-story documentary biography crime", 94, "tt1155592", 7.7, "James Marsh"],
+ ["Won't You Be My Neighbor?", 2018, "Documentary", "A look at how Fred Rogers spoke to children about hard things.", "true-story documentary biography history", 95, "tt7681902", 8.3, "Morgan Neville"],
+ ["Jiro Dreams of Sushi", 2011, "Documentary", "A master chef prepares his son to carry on the restaurant.", "true-story documentary", 81, "tt1772925", 7.8, "David Gelb"],
+ ["The King of Kong: A Fistful of Quarters", 2007, "Documentary", "Two gamers chase an arcade record.", "true-story documentary biography sport", 79, "tt0923752", 8.0, "Seth Gordon"],
+ ["Searching for Sugar Man", 2012, "Documentary", "Two fans investigate the fate of a mysterious musician.", "true-story documentary biography music", 86, "tt2125608", 8.2, "Malik Bendjelloul"],
+ ["Blackfish", 2013, "Documentary", "Trainers revisit the risks of keeping orcas in captivity.", "true-story documentary drama thriller suspense", 83, "tt2545118", 8.1, "Gabriela Cowperthwaite"],
+ ["Inside Job", 2010, "Documentary", "Economists and officials examine the financial crisis.", "true-story documentary crime", 109, "tt1645089", 8.2, "Charles Ferguson"],
+ ["The Cove", 2009, "Documentary", "Activists document a hidden dolphin hunt.", "true-story documentary biography crime", 92, "tt1313104", 8.4, "Louie Psihoyos"],
+ ["The Last Emperor", 1987, "Drama", "China’s final emperor remembers life behind palace walls.", "true-story history drama biography", 163, "tt0093389", 7.7, "Bernardo Bertolucci"],
+ ["The Elephant Man", 1980, "Drama", "A London surgeon befriends a man exhibited as a curiosity.", "true-story history drama biography", 124, "tt0080678", 8.2, "David Lynch"],
+ ["The Two Popes", 2019, "Drama", "Two church leaders debate the future of the papacy.", "true-story history drama biography", 125, "tt8404614", 7.6, "Fernando Meirelles"],
+ ["The Damned United", 2009, "Drama", "Brian Clough takes on a team that resents him.", "true-story history drama biography sport", 98, "tt1226271", 7.5, "Tom Hooper"],
+ ["The Hurricane", 1999, "Drama", "A boxer fights a wrongful conviction.", "true-story history drama biography sport", 146, "tt0174856", 7.6, "Norman Jewison"],
+ ["Just Mercy", 2019, "Drama", "A lawyer revisits a death row conviction in Alabama.", "true-story history drama biography crime", 137, "tt4916630", 7.6, "Destin Daniel Cretton"],
+ ["Thirteen Days", 2000, "Drama", "Presidential advisers debate their options during the Cuban missile crisis.", "true-story history drama thriller suspense", 145, "tt0146309", 7.3, "Roger Donaldson"],
+ ["The Queen", 2006, "Drama", "Queen Elizabeth faces public pressure after Diana’s death.", "true-story history drama biography", 103, "tt0436697", 7.3, "Stephen Frears"],
+ ["The Impossible", 2012, "Drama", "A family tries to reunite after a tsunami.", "true-story history drama thriller suspense", 114, "tt1649419", 7.5, "J.A. Bayona"],
+ ["Lion", 2016, "Drama", "A young man uses satellite maps to find his hometown.", "true-story history drama biography", 118, "tt3741834", 8.0, "Garth Davis"],
+ ["The Hunt for Red October", 1990, "Thriller", "A CIA analyst tries to predict a submarine captain’s next move.", "suspense clever thriller action adventure drama", 135, "tt0099810", 7.5, "John McTiernan"],
+ ["Crimson Tide", 1995, "Thriller", "Two officers disagree over a nuclear launch order.", "suspense clever thriller action drama", 116, "tt0112740", 7.4, "Tony Scott"],
+ ["A Simple Plan", 1998, "Thriller", "Three men discover cash in a downed plane.", "suspense clever thriller crime drama", 121, "tt0120324", 7.5, "Sam Raimi"],
+ ["The Negotiator", 1998, "Thriller", "A hostage negotiator turns the tables to clear his name.", "suspense clever thriller action crime drama", 140, "tt0120768", 7.3, "F. Gary Gray"],
+ ["Arlington Road", 1999, "Thriller", "A professor grows suspicious of his neighbors.", "suspense clever thriller action crime drama", 117, "tt0137363", 7.2, "Mark Pellington"],
+ ["The Day of the Jackal", 1973, "Thriller", "A hired assassin sets his sights on Charles de Gaulle.", "suspense clever thriller crime drama", 143, "tt0069947", 7.8, "Fred Zinnemann"],
+ ["North by Northwest", 1959, "Thriller", "An ad executive mistaken for a spy runs for his life.", "suspense clever thriller action adventure drama", 136, "tt0053125", 8.2, "Alfred Hitchcock"],
+ ["The Pelican Brief", 1993, "Thriller", "A law student’s theory about two murders puts her in danger.", "suspense clever thriller crime drama mystery", 141, "tt0107798", 6.7, "Alan J. Pakula"],
+ ["The Ghost Writer", 2010, "Thriller", "An author stumbles on a secret in a politician’s memoirs.", "suspense clever thriller crime drama mystery", 128, "tt1139328", 7.2, "Roman Polanski"],
+ ["Midnight in Paris", 2011, "Comedy", "A screenwriter meets his literary heroes after midnight.", "comedy warm fantasy romance", 94, "tt1605783", 7.6, "Woody Allen"],
+ ["About a Boy", 2002, "Comedy", "A bachelor and an awkward schoolboy become unlikely friends.", "comedy warm drama romance", 101, "tt0276751", 7.1, "Chris Weitz, Paul Weitz"],
+ ["The Station Agent", 2003, "Comedy", "A man seeking solitude inherits a train depot.", "comedy warm drama", 89, "tt0340377", 7.6, "Tom McCarthy"],
+ ["The Full Monty", 1997, "Comedy", "Unemployed steelworkers put together an unusual stage show.", "comedy warm drama", 91, "tt0119164", 7.2, "Peter Cattaneo"],
+ ["The Way Way Back", 2013, "Comedy", "A shy teenager finds his place at a water park.", "comedy warm drama", 103, "tt1727388", 7.4, "Nat Faxon, Jim Rash"],
+ ["Hunt for the Wilderpeople", 2016, "Comedy", "A foster child and his reluctant guardian go on the run.", "comedy warm adventure drama", 101, "tt4698684", 7.8, "Taika Waititi"],
+ ["The Fundamentals of Caring", 2016, "Comedy", "A caregiver and a teenager take a road trip.", "comedy warm drama", 97, "tt2452386", 7.3, "Rob Burnett"],
+ ["The Best Exotic Marigold Hotel", 2011, "Comedy", "British retirees move into a crumbling hotel in India.", "comedy warm drama romance", 124, "tt1412386", 7.2, "John Madden"],
+ ["Paddington 2", 2017, "Comedy", "A bear takes odd jobs to buy a birthday present.", "comedy warm adventure family", 104, "tt4468740", 7.8, "Paul King"],
+];
 const CANDIDATES = [
+ ['Behemoth!',2026,'Drama','A musician returns to Los Angeles to work on a film score and confronts his past.','drama music emotional ambitious',0],
+ ['The Social Reckoning',2026,'Drama','A Facebook whistleblower and a journalist investigate the impact of social media.','drama investigative true-story dialogue business political',0],
+ ['Focker In-Law',2026,'Comedy','Greg Focker faces a familiar family test when his son brings home his girlfriend.','comedy family awkward romance',0],
+ ['Eternal Sunshine of the Spotless Mind',2004,'Romance','As memories of his ex disappear, a man tries to hold on to their time together.','romance drama sci-fi concept emotional psychological',108],
+ ['Mr. Irrelevant',2026,'Sports','John Tuggle fights for a spot on the New York Giants after being picked last in the NFL draft.','sports true-story drama emotional uplifting',0],
  ['Ford v Ferrari',2019,'Sports','Two outsiders help Ford challenge Ferrari in the legendary 1966 Le Mans race.','sports true-story uplifting ambitious friendship drama action',153],
  ['Green Book',2018,'Drama','An unlikely friendship unfolds on a concert tour through the American South.','history true-story warm comedy uplifting emotional friendship',130],
  ['The Nice Guys',2016,'Comedy','Two mismatched investigators collide in 1970s Los Angeles.','crime comedy mystery buddy clever irreverent',116],
@@ -315,7 +798,7 @@ const CANDIDATES = [
  ['The Grand Budapest Hotel',2014,'Comedy','An eccentric concierge is caught in a caper across old Europe.','comedy whimsical clever crime satire',100],
  ['Gladiator',2000,'Action','A betrayed Roman general fights for justice in the arena.','action history suspense emotional spectacle',155],
  ['The Pursuit of Happyness',2006,'Drama','A single father struggles to build a new life for his son.','true-story uplifting emotional warm ambitious drama',117],
- ['Prisoners',2013,'Thriller','A father searches for his missing daughter takes a dark turn.','crime mystery suspense dark psychological tense',153],
+ ['Prisoners',2013,'Thriller','A father takes matters into his own hands when his daughter goes missing.','crime mystery suspense dark psychological tense',153],
  ['The Prestige',2006,'Mystery','Two rival magicians push obsession and deception to extremes.','mystery clever cerebral dark drama',130],
  ['The Holiday',2006,'Romance','Two women swap homes for Christmas and find unexpected relationships.','romance comedy warm uplifting',136],
  ['About Time',2013,'Romance','A young man discovers how time and love change a family.','romance fantasy comedy warm emotional',123],
@@ -352,177 +835,193 @@ const CANDIDATES = [
    Unknown ratings are omitted. Poster images are loaded from external media hosts;
    client also attempts iTunes movie art for missing posters. */
 const MEDIA_META = {
- 'Argo':{year:2012,id:'tt1024648'},
- 'The Town':{year:2010,id:'tt0840361'},
- 'Blood Diamond':{year:2006,id:'tt0450259'},
- 'Moneyball':{year:2011,id:'tt1210166'},
- 'Spotlight':{year:2015,id:'tt1895587'},
- 'Goodfellas':{year:1990,id:'tt0099685'},
- 'The Shawshank Redemption':{year:1994,id:'tt0111161'},
- 'The Blind Side':{year:2009,id:'tt0878804'},
- 'The Hangover':{year:2009,id:'tt1119646'},
- 'Step Brothers':{year:2008,id:'tt0838283'},
- 'The Other Guys':{year:2010,id:'tt1386588'},
- 'Game Night':{year:2018,id:'tt2704998'},
- 'Wedding Crashers':{year:2005,id:'tt0396269'},
- 'Crazy, Stupid, Love':{year:2011,id:'tt1570728'},
- 'Forrest Gump':{year:1994,id:'tt0109830'},
- 'A Beautiful Mind':{year:2001,id:'tt0268978'},
- 'The Wolf of Wall Street':{year:2013,id:'tt0993846'},
- 'The Big Short':{year:2015,id:'tt1596363'},
- 'American Made':{year:2017,id:'tt3532216'},
- 'Catch Me If You Can':{year:2002,id:'tt0264464'},
- 'The Social Network':{year:2010,id:'tt1285016'},
- "Molly's Game":{year:2017,id:'tt4209788'},
- 'Sicario':{year:2015,id:'tt3397884'},
- 'The Accountant':{year:2016,id:'tt2140479'},
- 'Knives Out':{year:2019,id:'tt8946378'},
- 'The Dark Knight':{year:2008,id:'tt0468569'},
- 'Oppenheimer':{year:2023,id:'tt15398776'},
- 'War Dogs':{year:2016,id:'tt2005151'},
- 'Superbad':{year:2007,id:'tt0829482'},
- '21 Jump Street':{year:2012,id:'tt1232829'},
- 'Bridesmaids':{year:2011,id:'tt1478338'},
- 'The Fugitive':{year:1993,id:'tt0106977'},
- 'The Usual Suspects':{year:1995,id:'tt0114814'},
- 'Inception':{year:2010,id:'tt1375666'},
- 'Interstellar':{year:2014,id:'tt0816692'},
- 'Top Gun: Maverick':{year:2022,id:'tt1745960'},
- 'Whiplash':{year:2014,id:'tt2582802'},
- 'Parasite':{year:2019,id:'tt6751668'},
- 'Anchorman':{year:2004,id:'tt0357413'},
- 'Talladega Nights':{year:2006,id:'tt0415306'},
- 'Borat':{year:2006,id:'tt0443453'},
- 'The 40-Year-Old Virgin':{year:2005,id:'tt0405422'},
- 'The Revenant':{year:2015,id:'tt1663202'},
- 'The Bourne Identity':{year:2002,id:'tt0258463'},
- 'Love Actually':{year:2003,id:'tt0314331'},
- 'The Devil Wears Prada':{year:2006,id:'tt0458352'},
- 'Trading Places':{year:1983,id:'tt0086465'},
- 'Dodgeball: A True Underdog Story':{year:2004,id:'tt0364725'},
- 'Old School':{year:2003,id:'tt0302886'},
- 'Meet the Parents':{year:2000,id:'tt0212338'},
- 'Ted':{year:2012,id:'tt1637725'},
- 'Jerry Maguire':{year:1996,id:'tt0116695'},
- 'The Dark Knight Rises':{year:2012,id:'tt1345836'},
- 'Top Gun':{year:1986,id:'tt0092099'},
- "The King's Speech":{year:2010,id:'tt1504320'},
- 'The Help':{year:2011,id:'tt1454029'},
- 'Slumdog Millionaire':{year:2008,id:'tt1010048'},
- 'Pulp Fiction':{year:1994,id:'tt0110912'},
- 'Horrible Bosses':{year:2011,id:'tt1499658'},
- 'Air':{year:2023,id:'tt16419074'},
- 'The Imitation Game':{year:2014,id:'tt2084970'},
- 'The Intern':{year:2015,id:'tt2361509'},
- 'The Sting':{year:1973,id:'tt0070735'},
- 'My Cousin Vinny':{year:1992,id:'tt0104952'},
- 'The Irishman':{year:2019,id:'tt1302006'},
- 'Manchester by the Sea':{year:2016,id:'tt4034228'},
- 'Skyfall':{year:2012,id:'tt1074638'},
- 'The Proposal':{year:2009,id:'tt1041829'},
- 'No Country for Old Men':{year:2007,id:'tt0477348'},
- 'Uncut Gems':{year:2019,id:'tt5727208'},
- 'Gone Girl':{year:2014,id:'tt2267998'},
- 'Planes, Trains and Automobiles':{year:1987,id:'tt0093748'},
- 'Casino Royale':{year:2006,id:'tt0381061'},
- 'Taken':{year:2008,id:'tt0936501'},
- 'Everything Everywhere All at Once':{year:2022,id:'tt6710474'},
- 'The Founder':{year:2016,id:'tt4276820'},
- 'The Lincoln Lawyer':{year:2011,id:'tt1189340'},
- 'Tropic Thunder':{year:2008,id:'tt0942385'},
- 'There Will Be Blood':{year:2007,id:'tt0469494'},
- 'Avatar':{year:2009,id:'tt0499549'},
- 'Back to the Future':{year:1985,id:'tt0088763'},
- "Ferris Bueller's Day Off":{year:1986,id:'tt0091042'},
- "National Lampoon's Christmas Vacation":{year:1989,id:'tt0097958'},
- 'The Silence of the Lambs':{year:1991,id:'tt0102926'},
- 'Office Space':{year:1999,id:'tt0151804'},
- 'Toy Story':{year:1995,id:'tt0114709'},
- 'Shrek':{year:2001,id:'tt0126029'},
- 'Ratatouille':{year:2007,id:'tt0382932'},
- 'The Disaster Artist':{year:2017,id:'tt3521126'},
- 'The Hundred-Foot Journey':{year:2014,id:'tt2980648'},
- 'The Death of Stalin':{year:2017,id:'tt4686844'},
- 'The Last Duel':{year:2021,id:'tt4244994'},
- 'The Good Nurse':{year:2022,id:'tt4273800'},
+ 'Eternal Sunshine of the Spotless Mind':{year:2004,id:'tt0338013',director:'Michel Gondry'},
+ 'Behemoth!':{year:2026,director:'Tony Gilroy'},
+ 'The Social Reckoning':{year:2026,director:'Aaron Sorkin'},
+ 'Focker In-Law':{year:2026,director:'John Hamburg'},
+ 'Argo':{year:2012,id:'tt1024648',director:"Ben Affleck"},
+ 'The Town':{year:2010,id:'tt0840361',director:"Ben Affleck"},
+ 'Blood Diamond':{year:2006,id:'tt0450259',director:"Edward Zwick"},
+ 'Moneyball':{year:2011,id:'tt1210166',director:"Bennett Miller"},
+ 'Spotlight':{year:2015,id:'tt1895587',director:"Tom McCarthy"},
+ 'Goodfellas':{year:1990,id:'tt0099685',director:"Martin Scorsese"},
+ 'The Shawshank Redemption':{year:1994,id:'tt0111161',director:"Frank Darabont"},
+ 'The Blind Side':{year:2009,id:'tt0878804',director:"John Lee Hancock"},
+ 'The Hangover':{year:2009,id:'tt1119646',director:"Todd Phillips"},
+ 'Step Brothers':{year:2008,id:'tt0838283',director:"Adam McKay"},
+ 'The Other Guys':{year:2010,id:'tt1386588',director:"Adam McKay"},
+ 'Game Night':{year:2018,id:'tt2704998',director:"John Francis Daley, Jonathan Goldstein"},
+ 'Wedding Crashers':{year:2005,id:'tt0396269',director:"David Dobkin"},
+ 'Crazy, Stupid, Love':{year:2011,id:'tt1570728',director:"Glenn Ficarra, John Requa"},
+ 'Forrest Gump':{year:1994,id:'tt0109830',director:"Robert Zemeckis"},
+ 'A Beautiful Mind':{year:2001,id:'tt0268978',director:"Ron Howard"},
+ 'The Wolf of Wall Street':{year:2013,id:'tt0993846',director:"Martin Scorsese"},
+ 'The Big Short':{year:2015,id:'tt1596363',director:"Adam McKay"},
+ 'American Made':{year:2017,id:'tt3532216',director:"Doug Liman"},
+ 'Catch Me If You Can':{year:2002,id:'tt0264464',director:"Steven Spielberg"},
+ 'The Social Network':{year:2010,id:'tt1285016',director:"David Fincher"},
+ "Molly's Game":{year:2017,id:'tt4209788',director:"Aaron Sorkin"},
+ 'Sicario':{year:2015,id:'tt3397884',director:"Denis Villeneuve"},
+ 'The Accountant':{year:2016,id:'tt2140479',director:"Gavin O'Connor"},
+ 'Knives Out':{year:2019,id:'tt8946378',director:"Rian Johnson"},
+ 'The Dark Knight':{year:2008,id:'tt0468569',director:"Christopher Nolan"},
+ 'Oppenheimer':{year:2023,id:'tt15398776',director:"Christopher Nolan"},
+ 'War Dogs':{year:2016,id:'tt2005151',director:"Todd Phillips"},
+ 'Superbad':{year:2007,id:'tt0829482',director:"Greg Mottola"},
+ '21 Jump Street':{year:2012,id:'tt1232829',director:"Phil Lord, Christopher Miller"},
+ 'Bridesmaids':{year:2011,id:'tt1478338',director:"Paul Feig"},
+ 'The Fugitive':{year:1993,id:'tt0106977',director:"Andrew Davis"},
+ 'The Usual Suspects':{year:1995,id:'tt0114814',director:"Bryan Singer"},
+ 'Inception':{year:2010,id:'tt1375666',director:"Christopher Nolan"},
+ 'Interstellar':{year:2014,id:'tt0816692',director:"Christopher Nolan"},
+ 'Top Gun: Maverick':{year:2022,id:'tt1745960',director:"Joseph Kosinski"},
+ 'Whiplash':{year:2014,id:'tt2582802',director:"Damien Chazelle"},
+ 'Parasite':{year:2019,id:'tt6751668',director:"Bong Joon Ho"},
+ 'Anchorman':{year:2004,id:'tt0357413',director:"Adam McKay"},
+ 'Talladega Nights':{year:2006,id:'tt0415306',director:"Adam McKay"},
+ 'Borat':{year:2006,id:'tt0443453',director:"Larry Charles"},
+ 'The 40-Year-Old Virgin':{year:2005,id:'tt0405422',director:"Judd Apatow"},
+ 'The Revenant':{year:2015,id:'tt1663202',director:"Alejandro G. Iñárritu"},
+ 'The Bourne Identity':{year:2002,id:'tt0258463',director:"Doug Liman"},
+ 'Love Actually':{year:2003,id:'tt0314331',director:"Richard Curtis"},
+ 'The Devil Wears Prada':{year:2006,id:'tt0458352',director:"David Frankel"},
+ 'Trading Places':{year:1983,id:'tt0086465',director:"John Landis"},
+ 'Dodgeball: A True Underdog Story':{year:2004,id:'tt0364725',director:"Rawson Marshall Thurber"},
+ 'Old School':{year:2003,id:'tt0302886',director:"Todd Phillips"},
+ 'Meet the Parents':{year:2000,id:'tt0212338',director:"Jay Roach"},
+ 'Ted':{year:2012,id:'tt1637725',director:"Seth MacFarlane"},
+ 'Jerry Maguire':{year:1996,id:'tt0116695',director:"Cameron Crowe"},
+ 'The Dark Knight Rises':{year:2012,id:'tt1345836',director:"Christopher Nolan"},
+ 'Top Gun':{year:1986,id:'tt0092099',director:"Tony Scott"},
+ "The King's Speech":{year:2010,id:'tt1504320',director:"Tom Hooper"},
+ 'The Help':{year:2011,id:'tt1454029',director:"Tate Taylor"},
+ 'Slumdog Millionaire':{year:2008,id:'tt1010048',director:"Danny Boyle, Loveleen Tandan"},
+ 'Pulp Fiction':{year:1994,id:'tt0110912',director:"Quentin Tarantino"},
+ 'Horrible Bosses':{year:2011,id:'tt1499658',director:"Seth Gordon"},
+ 'Air':{year:2023,id:'tt16419074',director:"Ben Affleck"},
+ 'The Imitation Game':{year:2014,id:'tt2084970',director:"Morten Tyldum"},
+ 'The Internship':{year:2013,id:'tt2234155'},
+ 'Four Christmases':{year:2008,id:'tt0369436'},
+ 'Fast Times at Ridgemont High':{year:1982,id:'tt0083929'},
+ 'Official Secrets':{year:2019,id:'tt5431890'},
+ 'Office Christmas Party':{year:2016,id:'tt1711525'},
+ "Don't Look Up":{year:2021,id:'tt11286314'},
+ 'The Intern':{year:2015,id:'tt2361509',director:"Nancy Meyers"},
+ 'The Sting':{year:1973,id:'tt0070735',director:"George Roy Hill"},
+ 'My Cousin Vinny':{year:1992,id:'tt0104952',director:"Jonathan Lynn"},
+ 'The Irishman':{year:2019,id:'tt1302006',director:"Martin Scorsese"},
+ 'Manchester by the Sea':{year:2016,id:'tt4034228',director:"Kenneth Lonergan"},
+ 'Skyfall':{year:2012,id:'tt1074638',director:"Sam Mendes"},
+ 'The Proposal':{year:2009,id:'tt1041829',director:"Anne Fletcher"},
+ 'No Country for Old Men':{year:2007,id:'tt0477348',director:"Ethan Coen, Joel Coen"},
+ 'Uncut Gems':{year:2019,id:'tt5727208',director:"Benny Safdie, Josh Safdie"},
+ 'Gone Girl':{year:2014,id:'tt2267998',director:"David Fincher"},
+ 'Planes, Trains and Automobiles':{year:1987,id:'tt0093748',director:"John Hughes"},
+ 'Casino Royale':{year:2006,id:'tt0381061',director:"Martin Campbell"},
+ 'Taken':{year:2008,id:'tt0936501',director:"Pierre Morel"},
+ 'Everything Everywhere All at Once':{year:2022,id:'tt6710474',director:"Daniel Kwan, Daniel Scheinert"},
+ 'The Founder':{year:2016,id:'tt4276820',director:"John Lee Hancock"},
+ 'The Lincoln Lawyer':{year:2011,id:'tt1189340',director:"Brad Furman"},
+ 'Tropic Thunder':{year:2008,id:'tt0942385',director:"Ben Stiller"},
+ 'There Will Be Blood':{year:2007,id:'tt0469494',director:"Paul Thomas Anderson"},
+ 'Avatar':{year:2009,id:'tt0499549',director:"James Cameron"},
+ 'Back to the Future':{year:1985,id:'tt0088763',director:"Robert Zemeckis"},
+ "Ferris Bueller's Day Off":{year:1986,id:'tt0091042',director:"John Hughes"},
+ "National Lampoon's Christmas Vacation":{year:1989,id:'tt0097958',director:"Jeremiah S. Chechik"},
+ 'The Silence of the Lambs':{year:1991,id:'tt0102926',director:"Jonathan Demme"},
+ 'Office Space':{year:1999,id:'tt0151804',director:"Mike Judge"},
+ 'Toy Story':{year:1995,id:'tt0114709',director:"John Lasseter"},
+ 'Shrek':{year:2001,id:'tt0126029',director:"Andrew Adamson, Vicky Jenson"},
+ 'Ratatouille':{year:2007,id:'tt0382932',director:"Brad Bird, Jan Pinkava"},
+ 'The Disaster Artist':{year:2017,id:'tt3521126',director:"James Franco"},
+ 'The Hundred-Foot Journey':{year:2014,id:'tt2980648',director:"Lasse Hallström"},
+ 'The Death of Stalin':{year:2017,id:'tt4686844',director:"Armando Iannucci"},
+ 'The Last Duel':{year:2021,id:'tt4244994',director:"Ridley Scott"},
+ 'The Good Nurse':{year:2022,id:'tt4273800',director:"Tobias Lindholm"},
  'Brittany Runs a Marathon':{year:2019,id:'tt7671064'},
- 'The Iron Claw':{year:2023,id:'tt21064584'},
- 'The Bikeriders':{year:2023,id:'tt21454134'},
- 'The Greatest Showman':{year:2017,id:'tt1485796'},
- 'The Swimmers':{year:2022,id:'tt8745676'},
+ 'The Iron Claw':{year:2023,id:'tt21064584',director:"Sean Durkin"},
+ 'The Bikeriders':{year:2023,id:'tt21454134',director:"Jeff Nichols"},
+ 'The Greatest Showman':{year:2017,id:'tt1485796',director:"Michael Gracey"},
+ 'The Swimmers':{year:2022,id:'tt8745676',director:"Sally El Hosaini"},
  'The Bank of Dave':{year:2023,id:'tt14308636'},
- 'The Social Dilemma':{year:2020,id:'tt11464826'},
- 'A Few Good Men':{year:1992,id:'tt0104257'},
- 'The Secret Life of Walter Mitty':{year:2013,id:'tt0359950'},
- 'Nuremberg':{year:2025,id:'tt29567915'},
- 'Ford v Ferrari':{year:2019,id:'tt1950186',imdb:8.1,rt:92,poster:'https://images.squarespace-cdn.com/content/v1/591fbe656b8f5be8285fc752/1571184074019-2RJQWHQMNE3PFFJAXT9P/FordVFerrari_OneSheet_2.jpg'},
- 'Green Book':{year:2018,id:'tt6966692',imdb:8.2,rt:77,poster:'https://m.media-amazon.com/images/M/MV5BYTMxMzNlMDYtYzhlMS00ODMxLWFlM2MtY2U4NzJmOGM3ZTljXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg'},
- 'The Nice Guys':{year:2016,id:'tt3799694',imdb:7.4,rt:91,poster:'https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/0812a2d8-6e09-4723-a60d-497aae20e78f/1920x'},
- 'F1':{year:2025,id:'tt16311594',imdb:7.6,rt:82,poster:'https://bhpcollectibles.com/wp-content/uploads/2025/07/IMG_2855-scaled.jpg'},
- 'Captain Phillips':{year:2013,id:'tt1535109',imdb:7.8,rt:94,poster:'https://www.aceshowbiz.com/images/still/captain-phillips-poster03.jpg'},
- 'The Fighter':{year:2010,id:'tt0964517',imdb:7.8,rt:91},
- 'The Martian':{year:2015,id:'tt3659388',imdb:8.0,rt:91,poster:'https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/1440698539460-JWTK5J1BM332E4QWKD9T/new-tv-spot-images-and-poster-for-ridley-scotts-the-martian-im-alive'},
- 'The Gentlemen':{year:2019,id:'tt8367814',imdb:7.8,rt:75,poster:'https://m.media-amazon.com/images/M/MV5BMWZkZGIyMTQtNTI3Mi00ODhkLTk3OTctNWI4MTU1NTcyNGUxXkEyXkFqcGc%40._V1_.jpg'},
- 'Silver Linings Playbook':{year:2012,id:'tt1045658',imdb:7.7,rt:92,poster:'https://a.allegroimg.com/original/118dcc/1a4948d346229d84b38d53e2a08f/Plakat-Silver-Linings-2012-Poradnik-pozytywnego-myslenia-50x70-cm-681'},
- "Guy Ritchie's The Covenant":{year:2023,id:'tt4873118',imdb:7.5,rt:82,poster:'https://www.kino-teatr.ru/movie/poster/159108/154309.jpg'},
- 'Hustle':{year:2022,id:'tt8009428',imdb:7.3,rt:94,poster:'https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQUfaCAOhGD1kkdpICDaxNGRo0IZRCqPVa8ZxXZtnSlz8M6-LBVUA_Q3r_0S5mmfWR0U6go1PgHe8-FBjecgmgS6nsY2AQHTByA_s8yoJ44YQV7jy72_hRxZ2yVU6kQ83lfJBbCsq1lpqd5XVleRdOlX2.jpg?r=81a'},
- 'Thirteen Lives':{year:2022,id:'tt12262116',imdb:7.8,rt:85},
- 'The Burial':{year:2023,id:'tt5648882',imdb:7.1,rt:92,poster:'https://m.media-amazon.com/images/M/MV5BNDNjZDY4OTMtZjM1Ni00OGYwLWE2NDItYzk1ZWYzYTgyYWNiXkEyXkFqcGc%40._V1_.jpg'},
- 'The Courier':{year:2020,id:'tt8368512',imdb:7.2,rt:85},
- 'Dumb Money':{year:2023,id:'tt13957560',imdb:6.8,rt:84},
+ 'The Social Dilemma':{year:2020,id:'tt11464826',director:"Jeff Orlowski-Yang"},
+ 'A Few Good Men':{year:1992,id:'tt0104257',director:"Rob Reiner"},
+ 'The Secret Life of Walter Mitty':{year:2013,id:'tt0359950',director:"Ben Stiller"},
+ 'Nuremberg':{year:2025,id:'tt29567915',director:"James Vanderbilt"},
+ 'Ford v Ferrari':{year:2019,id:'tt1950186',director:"James Mangold",imdb:8.1,rt:92,poster:'https://images.squarespace-cdn.com/content/v1/591fbe656b8f5be8285fc752/1571184074019-2RJQWHQMNE3PFFJAXT9P/FordVFerrari_OneSheet_2.jpg'},
+ 'Green Book':{year:2018,id:'tt6966692',director:"Peter Farrelly",imdb:8.2,rt:77,poster:'https://m.media-amazon.com/images/M/MV5BYTMxMzNlMDYtYzhlMS00ODMxLWFlM2MtY2U4NzJmOGM3ZTljXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg'},
+ 'The Nice Guys':{year:2016,id:'tt3799694',director:"Shane Black",imdb:7.4,rt:91,poster:'https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/0812a2d8-6e09-4723-a60d-497aae20e78f/1920x'},
+ 'F1':{year:2025,id:'tt16311594',director:"Joseph Kosinski",imdb:7.6,rt:82,poster:'https://bhpcollectibles.com/wp-content/uploads/2025/07/IMG_2855-scaled.jpg'},
+ 'Captain Phillips':{year:2013,id:'tt1535109',director:"Paul Greengrass",imdb:7.8,rt:94,poster:'https://www.aceshowbiz.com/images/still/captain-phillips-poster03.jpg'},
+ 'The Fighter':{year:2010,id:'tt0964517',director:"David O. Russell",imdb:7.8,rt:91},
+ 'The Martian':{year:2015,id:'tt3659388',director:"Ridley Scott",imdb:8.0,rt:91,poster:'https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/1440698539460-JWTK5J1BM332E4QWKD9T/new-tv-spot-images-and-poster-for-ridley-scotts-the-martian-im-alive'},
+ 'The Gentlemen':{year:2019,id:'tt8367814',director:"Guy Ritchie",imdb:7.8,rt:75,poster:'https://m.media-amazon.com/images/M/MV5BMWZkZGIyMTQtNTI3Mi00ODhkLTk3OTctNWI4MTU1NTcyNGUxXkEyXkFqcGc%40._V1_.jpg'},
+ 'Silver Linings Playbook':{year:2012,id:'tt1045658',director:"David O. Russell",imdb:7.7,rt:92,poster:'https://a.allegroimg.com/original/118dcc/1a4948d346229d84b38d53e2a08f/Plakat-Silver-Linings-2012-Poradnik-pozytywnego-myslenia-50x70-cm-681'},
+ "Guy Ritchie's The Covenant":{year:2023,id:'tt4873118',director:"Guy Ritchie",imdb:7.5,rt:82,poster:'https://www.kino-teatr.ru/movie/poster/159108/154309.jpg'},
+ 'Hustle':{year:2022,id:'tt8009428',director:"Jeremiah Zagar",imdb:7.3,rt:94,poster:'https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQUfaCAOhGD1kkdpICDaxNGRo0IZRCqPVa8ZxXZtnSlz8M6-LBVUA_Q3r_0S5mmfWR0U6go1PgHe8-FBjecgmgS6nsY2AQHTByA_s8yoJ44YQV7jy72_hRxZ2yVU6kQ83lfJBbCsq1lpqd5XVleRdOlX2.jpg?r=81a'},
+ 'Thirteen Lives':{year:2022,id:'tt12262116',director:"Ron Howard",imdb:7.8,rt:85},
+ 'The Burial':{year:2023,id:'tt5648882',director:"Maggie Betts",imdb:7.1,rt:92,poster:'https://m.media-amazon.com/images/M/MV5BNDNjZDY4OTMtZjM1Ni00OGYwLWE2NDItYzk1ZWYzYTgyYWNiXkEyXkFqcGc%40._V1_.jpg'},
+ 'The Courier':{year:2020,id:'tt8368512',director:"Dominic Cooke",imdb:7.2,rt:85},
+ 'Dumb Money':{year:2023,id:'tt13957560',director:"Craig Gillespie",imdb:6.8,rt:84},
  'The Greatest Night in Pop':{year:2024,id:'tt30796448',imdb:7.9,rt:98},
- '22 Jump Street':{year:2014,id:'tt2294449',imdb:7.0,rt:84},
- 'Tetris':{year:2023,id:'tt12758060',imdb:7.4,rt:81},
- 'King Richard':{year:2021,id:'tt9620288',imdb:7.5,rt:90},
+ '22 Jump Street':{year:2014,id:'tt2294449',director:"Phil Lord, Christopher Miller",imdb:7.0,rt:84},
+ 'Tetris':{year:2023,id:'tt12758060',director:"Jon S. Baird",imdb:7.4,rt:81},
+ 'King Richard':{year:2021,id:'tt9620288',director:"Reinaldo Marcus Green",imdb:7.5,rt:90},
  'The Outfit':{year:2022,id:'tt14114886',imdb:7.2,rt:86},
- 'The Holdovers':{year:2023,id:'tt14849194',imdb:7.9,rt:97},
- 'Logan Lucky':{year:2017,id:'tt5439796',imdb:7.0,rt:92},
- 'The Big Sick':{year:2017,id:'tt5462602',imdb:7.5,rt:98},
- 'Black Bag':{year:2025,id:'tt30988739',imdb:6.7,rt:96},
- 'American Fiction':{year:2023,id:'tt23561236',imdb:7.5,rt:93},
- 'The Order':{year:2024,id:'tt26625693',imdb:6.9,rt:93},
- 'Thelma':{year:2024,id:'tt23778968',imdb:6.9,rt:98},
- 'Richard Jewell':{year:2019,id:'tt3513548',imdb:7.5,rt:77},
- 'A Complete Unknown':{year:2024,id:'tt11563598',imdb:7.3,rt:81},
- 'A Bronx Tale':{year:1993,id:'tt0106489',imdb:7.8,rt:97},
- 'The Terminal':{year:2004,id:'tt0362227',imdb:7.4,rt:61},
- 'The Peanut Butter Falcon':{year:2019,id:'tt4364194',imdb:7.6,rt:95},
- 'Hit Man':{year:2023,id:'tt20215968',imdb:6.8,rt:95},
+ 'The Holdovers':{year:2023,id:'tt14849194',director:"Alexander Payne",imdb:7.9,rt:97},
+ 'Logan Lucky':{year:2017,id:'tt5439796',director:"Steven Soderbergh",imdb:7.0,rt:92},
+ 'The Big Sick':{year:2017,id:'tt5462602',director:"Michael Showalter",imdb:7.5,rt:98},
+ 'Black Bag':{year:2025,id:'tt30988739',director:"Steven Soderbergh",imdb:6.7,rt:96},
+ 'American Fiction':{year:2023,id:'tt23561236',director:"Cord Jefferson",imdb:7.5,rt:93},
+ 'The Order':{year:2024,id:'tt26625693',director:"Justin Kurzel",imdb:6.9,rt:93},
+ 'Thelma':{year:2024,id:'tt23778968',director:"Josh Margolin",imdb:6.9,rt:98},
+ 'Richard Jewell':{year:2019,id:'tt3513548',director:"Clint Eastwood",imdb:7.5,rt:77},
+ 'A Complete Unknown':{year:2024,id:'tt11563598',director:"James Mangold",imdb:7.3,rt:81},
+ 'A Bronx Tale':{year:1993,id:'tt0106489',director:"Robert De Niro",imdb:7.8,rt:97},
+ 'The Terminal':{year:2004,id:'tt0362227',director:"Steven Spielberg",imdb:7.4,rt:61},
+ 'The Peanut Butter Falcon':{year:2019,id:'tt4364194',director:"Tyler Nilson, Michael Schwartz",imdb:7.6,rt:95},
+ 'Hit Man':{year:2023,id:'tt20215968',director:"Richard Linklater",imdb:6.8,rt:95},
  'The Best of Enemies':{year:2019,id:'tt4807408',imdb:7.3,rt:53},
- 'Lord of War':{year:2005,id:'tt0399295',imdb:7.6,rt:62},
- 'The Trial of the Chicago 7':{year:2020,id:'tt1070874',imdb:7.7,rt:89},
- 'A Man Called Otto':{year:2022,id:'tt7405458',imdb:7.5,rt:70},
- 'Saturday Night':{year:2024,id:'tt27657135',imdb:6.8,rt:77},
+ 'Lord of War':{year:2005,id:'tt0399295',director:"Andrew Niccol",imdb:7.6,rt:62},
+ 'The Trial of the Chicago 7':{year:2020,id:'tt1070874',director:"Aaron Sorkin",imdb:7.7,rt:89},
+ 'A Man Called Otto':{year:2022,id:'tt7405458',director:"Marc Forster",imdb:7.5,rt:70},
+ 'Saturday Night':{year:2024,id:'tt27657135',director:"Jason Reitman",imdb:6.8,rt:77},
  'One of Them Days':{year:2025,id:'tt32238968',imdb:6.6,rt:94},
- 'Conclave':{year:2024,id:'tt20215234',imdb:7.4,rt:93},
- 'Eddie the Eagle':{year:2016,id:'tt1083452',imdb:7.3,rt:82},
- 'The Ministry of Ungentlemanly Warfare':{year:2024,id:'tt5177120',imdb:6.8,rt:68},
+ 'Conclave':{year:2024,id:'tt20215234',director:"Edward Berger",imdb:7.4,rt:93},
+ 'Eddie the Eagle':{year:2016,id:'tt1083452',director:"Dexter Fletcher",imdb:7.3,rt:82},
+ 'The Ministry of Ungentlemanly Warfare':{year:2024,id:'tt5177120',director:"Guy Ritchie",imdb:6.8,rt:68},
  'The Phantom of the Open':{year:2021,id:'tt13204490',imdb:7.0,rt:86},
- 'Wake Up Dead Man':{year:2025,id:'tt14364480',imdb:7.3,rt:93},
- 'The Grand Budapest Hotel':{year:2014,id:'tt2278388',imdb:8.1,rt:92},
- 'Gladiator':{year:2000,id:'tt0172495',imdb:8.5,rt:80},
- 'The Pursuit of Happyness':{year:2006,id:'tt0454921',imdb:8.0,rt:67},
- 'Prisoners':{year:2013,id:'tt1392214',imdb:8.2,rt:81},
- 'The Prestige':{year:2006,id:'tt0482571',imdb:8.5,rt:76},
- 'The Holiday':{year:2006,id:'tt0457939',imdb:7.0,rt:50},
- 'About Time':{year:2013,id:'tt2194499',imdb:7.8,rt:71},
- 'The Intouchables':{year:2011,id:'tt1675434',imdb:8.5,rt:75},
- 'Heat':{year:1995,id:'tt0113277',imdb:8.3,rt:83},
- 'Zodiac':{year:2007,id:'tt0443706',imdb:7.7,rt:90},
- 'The Truman Show':{year:1998,id:'tt0120382',imdb:8.2,rt:94},
- 'Jerry & Marge Go Large':{year:2022,id:'tt8323668',imdb:6.9,rt:67},
- 'The Boys in the Boat':{year:2023,id:'tt1856080',imdb:7.0,rt:57},
- 'Tag':{year:2018,id:'tt2854926',imdb:6.5,rt:56},
+ 'Wake Up Dead Man':{year:2025,id:'tt14364480',director:"Rian Johnson",imdb:7.3,rt:93},
+ 'The Grand Budapest Hotel':{year:2014,id:'tt2278388',director:"Wes Anderson",imdb:8.1,rt:92},
+ 'Gladiator':{year:2000,id:'tt0172495',director:"Ridley Scott",imdb:8.5,rt:80},
+ 'The Pursuit of Happyness':{year:2006,id:'tt0454921',director:"Gabriele Muccino",imdb:8.0,rt:67},
+ 'Prisoners':{year:2013,id:'tt1392214',director:"Denis Villeneuve",imdb:8.2,rt:81},
+ 'The Prestige':{year:2006,id:'tt0482571',director:"Christopher Nolan",imdb:8.5,rt:76},
+ 'The Holiday':{year:2006,id:'tt0457939',director:"Nancy Meyers",imdb:7.0,rt:50},
+ 'About Time':{year:2013,id:'tt2194499',director:"Richard Curtis",imdb:7.8,rt:71},
+ 'The Intouchables':{year:2011,id:'tt1675434',director:"Olivier Nakache, Éric Toledano",imdb:8.5,rt:75},
+ 'Heat':{year:1995,id:'tt0113277',director:"Michael Mann",imdb:8.3,rt:83},
+ 'Zodiac':{year:2007,id:'tt0443706',director:"David Fincher",imdb:7.7,rt:90},
+ 'The Truman Show':{year:1998,id:'tt0120382',director:"Peter Weir",imdb:8.2,rt:94},
+ 'Jerry & Marge Go Large':{year:2022,id:'tt8323668',director:"David Frankel",imdb:6.9,rt:67},
+ 'The Boys in the Boat':{year:2023,id:'tt1856080',director:"George Clooney",imdb:7.0,rt:57},
+ 'Tag':{year:2018,id:'tt2854926',director:"Jeff Tomsic",imdb:6.5,rt:56},
  'The Lost City':{year:2022,id:'tt13320622',imdb:6.1,rt:79},
- 'Palm Springs':{year:2020,id:'tt9484998',imdb:7.4,rt:94},
- 'Chef':{year:2014,id:'tt2883512',imdb:7.3,rt:87}
+ 'Palm Springs':{year:2020,id:'tt9484998',director:"Max Barbakow",imdb:7.4,rt:94},
+ 'Chef':{year:2014,id:'tt2883512',director:"Jon Favreau",imdb:7.3,rt:87}
 };
 
 </script><script>
 (() => {
 'use strict';
 const STORE_KEY='family_film_club_prototype_v1';
-const BASE_NAMES=['Parent 1','Parent 2','Son 1','Son 2','Son 3'];
+const BASE_NAMES=['Aidan','Owen','Matt','Evan','Abby'];
+const OLD_NAMES=['Parent 1','Parent 2','Son 1','Son 2','Son 3'];
+// Preserve custom labels and the numeric profile slots used by existing ratings.
+const profileNames=names=>BASE_NAMES.map((name,i)=>{
+ const saved=names?.[i];
+ return typeof saved==='string' && saved.trim() && saved!==OLD_NAMES[i] ? saved : name;
+});
 const $=id=>document.getElementById(id);
 const escapeHTML=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=(title,year)=>`${title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}-${year}`;
@@ -530,14 +1029,14 @@ const tokens=str=>Array.from(new Set(String(str||'').toLowerCase().split(/\s+/).
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const mean=a=>a.length?a.reduce((s,v)=>s+v,0)/a.length:0;
 const round=n=>Math.round(n*10)/10;
-const historical=HISTORICAL.map(([title,year,rating,genre,tagStr])=>({id:slug(title,year),title,year,rating,genre,tags:tokens(tagStr),summary:'Previously rated by your family.',runtime:0,source:'historical'}));
+const historical=HISTORICAL.map(([title,year,rating,genre,tagStr])=>({id:slug(title,year),title,year,rating,genre,tags:tokens(tagStr),summary:'Previously watched.',runtime:0,source:'historical'}));
 const seenIds=new Set(historical.map(m=>m.id));
-const candidates=CANDIDATES.map(([title,year,genre,summary,tags,runtime],i)=>({id:slug(title,year),title,year,genre,summary,tags:tokens(tags),runtime,source:'candidate',editorial:i})).filter(m=>{if(seenIds.has(m.id))return false;seenIds.add(m.id);return true;});
+const candidates=CANDIDATES.concat(MORE_MOVIES).map(([title,year,genre,summary,tags,runtime],i)=>({id:slug(title,year),title,year,genre,summary,tags:tokens(tags),runtime,source:'candidate',editorial:i})).filter(m=>{if(seenIds.has(m.id))return false;seenIds.add(m.id);return true;});
 const defaultState=()=>({names:[...BASE_NAMES],ratings:{},seen:{},watchlist:[],custom:[],groupRatings:{},groupSeen:[]});
 let state=defaultState();
 try{const saved=JSON.parse(localStorage.getItem(STORE_KEY));if(saved&&typeof saved==='object'){
  state={...defaultState(),...saved};
- state.names=Array.isArray(saved.names)&&saved.names.length===5?saved.names:BASE_NAMES.slice();
+ state.names=profileNames(saved.names);
  state.ratings=saved.ratings&&typeof saved.ratings==='object'?saved.ratings:{};
  state.seen=saved.seen&&typeof saved.seen==='object'?saved.seen:{};
  state.custom=Array.isArray(saved.custom)?saved.custom:[];
@@ -550,52 +1049,323 @@ buildCatalog();
 const byId=id=>allMovies.find(m=>m.id===id);
 const validRating=v=>Number(v)>=1&&Number(v)<=5;
 const groupRating=id=>validRating(state.groupRatings[id])?Number(state.groupRatings[id]):0;
-const individualRating=(id,i)=>validRating(state.ratings[id]?.[i])?Number(state.ratings[id][i]):0;
+// Profile IDs stay fixed when display names change. Keep imported scores out of sync writes.
+const AIDAN=0;
+const imported=new Map(historical.map(m=>[m.id,m.rating]));
+const individualRating=(id,i)=>validRating(state.ratings[id]?.[i])?Number(state.ratings[id][i]):
+  (i===AIDAN ? imported.get(id)||0 : 0);
+const fallbackRating=id=>groupRating(id)||(imported.has(id)?individualRating(id,AIDAN):0);
 const hasRating=id=>Boolean(groupRating(id))||BASE_NAMES.some((_,i)=>individualRating(id,i)>0);
 const isGroupSeen=id=>state.groupSeen.includes(id)||Boolean(groupRating(id));
 const memberSeen=(id,i)=>isGroupSeen(id)||(state.seen[id]||[]).includes(String(i))||Boolean(individualRating(id,i));
 const countSeen=id=>BASE_NAMES.reduce((sum,_,i)=>sum+(memberSeen(id,i)?1:0),0);
+// Keep the existing local library separate from the authenticated session.
+const localLibrary=state;
+let shared=false, busy=false, revision=0, lastSnapshot='';
+let lastContact=0, readingNow=false;
+const refreshAfter=5*60*1000;
+const sessionFlag='filmclub-connected';
+const profileKey='filmclub-profile';
+function redraw(){
+ buildCatalog();
+ rebuildModel();
+ renderList();
+ if($('ratingDialog').open)renderDialog();
+}
+function profiles(){
+ const previous=$('profile').value;
+ $('profile').innerHTML='<option value="family">Whole family</option>'+state.names.map((name,i)=>
+   `<option value="${i}">${escapeHTML(name)}</option>`).join('');
+ $('profile').value=previous||'family';
+}
+function setConnection(active){
+ $('quickPerson').value='';
+ $('pendingOnly').checked=false;
+ shared=active;
+ $('profileLabel').hidden=!active;
+ $('signInForm').hidden=active;
+ $('connectedOptions').hidden=!active;
+ $('manageFamily').textContent=active?'Family settings':'Family sign-in';
+ $('familyOptions').hidden=true;
+ try{localStorage.setItem(sessionFlag,active?'yes':'no');}catch{}
+ if(!active){
+   document.querySelectorAll('dialog[open]').forEach(d=>d.close());
+   state=localLibrary;
+   lastSnapshot='';
+   $('profile').replaceChildren();
+   $('memberPicker').replaceChildren();
+   $('ratedList').replaceChildren();
+   $('pickResult').replaceChildren();
+   $('modalTitle').textContent='';
+   $('individualStars').replaceChildren();
+   $('ratedSearch').value='';
+   $('discoverSearch').value='';
+   redraw();
+   $('syncStatus').textContent='';
+ }
+}
+async function sync(action,fields={}){
+ const reading=action==='read' && shared;
+ if(busy || (reading && readingNow))return false;
+ if(reading){
+   readingNow=true;
+   $('refreshFamily').disabled=true;
+ }
+ lastContact=Date.now();
+ const ticket=++revision;
+ if(!reading){
+   busy=true;
+   document.querySelectorAll('main, dialog').forEach(el=>el.inert=true);
+   $('syncStatus').textContent='Connecting…';
+ }
+ try{
+   const response=await fetch('/.netlify/functions/family',{
+     method:'POST',headers:{'Content-Type':'application/json'},
+     body:JSON.stringify({action,...fields}),signal:AbortSignal.timeout(10000)
+   });
+   if(ticket!==revision)return false;
+   if(response.status===401){
+     setConnection(false);
+     $('syncStatus').textContent=action==='login'?'Incorrect family password.':'Sign in again. Using local ratings.';
+     $('familyOptions').hidden=false;
+     return false;
+   }
+   if(!response.ok)throw Error(String(response.status));
+   const data=await response.json();
+   if(ticket!==revision)return false;
+   if(action==='logout'){setConnection(false);return true;}
+   const snapshot=JSON.stringify(data);
+   if(!shared){
+     document.querySelectorAll('dialog[open]').forEach(d=>d.close());
+     setConnection(true);
+   }
+   if(snapshot!==lastSnapshot){
+     state={...defaultState(),...data,names:profileNames(data.names)};
+     lastSnapshot=snapshot;
+     profiles();
+     redraw();
+   }
+   $('syncStatus').textContent=action==='import'?'Import complete · Family synced':'Family synced';
+   return true;
+ }catch(error){
+   if(ticket!==revision)return false;
+   const message=['503','404'].includes(error.message)?'Family sync is not configured.':
+     reading?'Sync unavailable. Check your connection.':'Could not confirm changes. Please retry.';
+   $('syncStatus').textContent=message;
+   if(!reading && document.querySelector('dialog[open]'))alert(message);
+   return false;
+ }finally{
+   if(reading){
+     readingNow=false;
+     $('refreshFamily').disabled=false;
+   }
+   if(!reading){
+     busy=false;
+     document.querySelectorAll('main, dialog').forEach(el=>el.inert=false);
+   }
+ }
+}
+function importLibrary(){
+ const changes=[];
+ const mapping=localLibrary.names.map((name,i)=>name+' → '+state.names[i]);
+
+ for(const m of localLibrary.custom)changes.push({kind:'movie',id:m.id,value:m});
+ localLibrary.names.forEach((value,person)=>{
+   if(value!==BASE_NAMES[person])changes.push({kind:'name',person,value});
+ });
+ for(const [id,value] of Object.entries(localLibrary.groupRatings))
+   changes.push({kind:'score',id,person:'family',value});
+ for(const [id,scores] of Object.entries(localLibrary.ratings)){
+   for(const [index,value] of Object.entries(scores))
+     changes.push({kind:'score',id,person:Number(index),value});
+ }
+ if(!changes.length){
+   $('syncStatus').textContent='No local changes to import.';
+   return;
+ }
+ if(confirm('Check the profile order before importing. Existing shared ratings will be kept.\n\n'+mapping.join('\n')))
+   return sync('import',{changes});
+}
+const staticSite=location.hostname.endsWith('.github.io')||location.protocol==='file:';
+$('sharing').hidden=staticSite;
+if(staticSite)$('sharingHint').textContent='Ratings are saved on this device.';
+$('manageFamily').onclick=()=>$('familyOptions').hidden=!$('familyOptions').hidden;
+$('signInForm').onsubmit=async e=>{
+ e.preventDefault();
+ const password=$('familyPassword').value;
+ e.target.reset();
+ if(await sync('login',{password}))$('familyOptions').hidden=false;
+};
+$('importLocal').onclick=importLibrary;
+$('refreshFamily').onclick=()=>sync('read');
+$('signOut').onclick=()=>sync('logout');
+$('profile').onchange=()=>{try{localStorage.setItem(profileKey,$('profile').value);}catch{}};
+// Only refresh stale data on return. An open tab never polls the function.
+document.addEventListener('visibilitychange',()=>{
+ if(shared && !document.hidden && Date.now()-lastContact>=refreshAfter &&
+    !document.querySelector('dialog[open]'))sync('read');
+});
+window.addEventListener('storage',e=>{
+ if(e.key===sessionFlag && e.newValue==='no' && shared){
+   revision++;
+   setConnection(false);
+ }
+});
+async function restoreSession(){
+ try{if(localStorage.getItem(sessionFlag)!=='yes')return;}catch{return;}
+ if(await sync('read')){
+   try{
+     const selected=localStorage.getItem(profileKey);
+     if(selected && /^[0-4]$/.test(selected))$('profile').value=selected;
+   }catch{}
+ }
+}
 function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify(state));}catch(e){toast('Changes saved for this page; browser storage is unavailable.');}}
 const weights={comedy:1.15,crime:1,drama:.7,'true-story':1.12,history:1,romance:.85,action:.7,sports:1.1,animation:1.6,fantasy:1.25,slow:1.15,bleak:1.2,suspense:1.05,clever:1,emotional:1,uplifting:1.05,warm:1,psychological:1.2,satire:1,concept:.95};
 function similarity(a,b){const A=new Set(a.tags||[]),B=new Set(b.tags||[]),U=new Set([...A,...B]);let int=0,total=0;for(const t of U){let w=weights[t]||.8;total+=w;if(A.has(t)&&B.has(t))int+=w;}return clamp((total?int/total:0)+(a.genre===b.genre?.13:0),0,1);}
-let observations=[],avg=3.8,tagEffects=new Map(),modelCache=new Map();
-function rebuildModel(){modelCache.clear();observations=[];
- for(const m of historical){if(!groupRating(m.id))observations.push({movie:m,rating:m.rating,weight:1});}
- for(const m of allMovies){const group=groupRating(m.id);const r=Object.values(state.ratings[m.id]||{}).map(Number).filter(validRating);
-  if(group){const blended=r.length?mean([group,...r]):group;observations.push({movie:m,rating:blended,weight:1.1});}
-  else if(r.length){observations.push({movie:m,rating:mean(r),weight:clamp(r.length/5,.18,1)});}
- }
- const tot=observations.reduce((s,o)=>s+o.weight,0);avg=tot?observations.reduce((s,o)=>s+o.rating*o.weight,0)/tot:3.8;
- const tags=new Set(observations.flatMap(o=>o.movie.tags));tagEffects=new Map();
- for(const tag of tags){let n=0,sum=0;for(const o of observations){if(o.movie.tags.includes(tag)){sum+=o.rating*o.weight;n+=o.weight;}}let rating=n?sum/n:avg;tagEffects.set(tag,clamp((rating-avg)*(n/(n+4)),-1.3,.9));}
-}
-function groupFit(movie){if(modelCache.has(movie.id))return modelCache.get(movie.id);
- const near=observations.filter(o=>o.movie.id!==movie.id).map(o=>({...o,sim:similarity(movie,o.movie)})).filter(o=>o.sim>.05).sort((a,b)=>b.sim-a.sim).slice(0,16);
- const w=near.reduce((s,o)=>s+Math.pow(o.sim,2.3)*o.weight,0);
- const nearScore=w?near.reduce((s,o)=>s+o.rating*Math.pow(o.sim,2.3)*o.weight,0)/w:avg;
- const effects=movie.tags.map(t=>tagEffects.get(t)||0);
- const feature=clamp(avg+(effects.reduce((s,x)=>s+x,0)/Math.sqrt(Math.max(3,effects.length)))*.86,1,5);
- const prior=movie.source==='candidate'?Math.max(0,.16-(movie.editorial||0)*.003):0;
- const value=clamp(nearScore*.56+feature*.44+prior,1,5);modelCache.set(movie.id,value);return value;
-}
-function memberFeedback(i){return allMovies.flatMap(m=>{
- const individual=individualRating(m.id,i);const group=groupRating(m.id);
- return individual?[{movie:m,rating:individual,weight:1}]:group?[{movie:m,rating:group,weight:.75}]:[];
-});}
-function scoreMovie(movie){const base=groupFit(movie);
- const people=BASE_NAMES.map((_,i)=>{
-  const personal=individualRating(movie.id,i),collective=groupRating(movie.id),feedback=memberFeedback(i);
-  if(personal)return {value:personal,n:feedback.length,actual:true};
-  if(collective)return {value:collective,n:feedback.length,actual:true};
-  if(!feedback.length)return {value:base,n:0};
-  let deviation=0,w=0;for(const o of feedback){if(o.movie.id===movie.id)continue;const sim=similarity(movie,o.movie);if(sim<.06)continue;const strength=Math.pow(sim,2.1)*o.weight;deviation+=strength*(o.rating-groupFit(o.movie));w+=strength;}
-  const adjustment=w>.01?clamp(deviation/w,-2.5,2.5)*(feedback.length/(feedback.length+2.2)):0;
-  return {value:clamp(base+adjustment,1,5),n:feedback.length};
+// Each viewer uses at most one score per film.
+const audience=new Set(BASE_NAMES.map((_,i)=>i));
+const scoreCache=new Map();
+const modelCache=new Map();
+let models=[];
+function rebuildModel(){
+ scoreCache.clear();
+ modelCache.clear();
+ models=BASE_NAMES.map((_,i)=>{
+   const observations=[],personal=[];
+   for(const movie of allMovies){
+     const own=individualRating(movie.id,i);
+     // Imported scores train the baseline once, including for their owner.
+     if(i===AIDAN && imported.has(movie.id)){
+       observations.push({movie,rating:own,owner:state.names[AIDAN]});
+     }else if(own){
+       personal.push({movie,rating:own,owner:state.names[i]});
+     }else{
+       const rating=fallbackRating(movie.id);
+       if(rating)observations.push({movie,rating,owner:groupRating(movie.id)?'Family':state.names[AIDAN]});
+     }
+   }
+   const avg=observations.length?mean(observations.map(o=>o.rating)):3.8;
+   const tagEffects=new Map();
+   for(const tag of new Set(observations.flatMap(o=>o.movie.tags))){
+     const matches=observations.filter(o=>o.movie.tags.includes(tag));
+     const difference=mean(matches.map(o=>o.rating))-avg;
+     tagEffects.set(tag,clamp(difference*matches.length/(matches.length+4),-1.3,.9));
+   }
+   return {observations,personal,avg,tagEffects};
  });
- const family=mean(people.map(p=>p.value));const dissenters=people.filter(p=>p.value<=2.2&&(p.actual||p.n>=2)).length;
+}
+function similarRatings(movie,history,similarities){
+ return history.filter(o=>o.movie.id!==movie.id)
+   .map(o=>{
+     if(!similarities.has(o.movie))similarities.set(o.movie,similarity(movie,o.movie));
+     return {...o,sim:similarities.get(o.movie)};
+   })
+   .filter(o=>o.sim>.1)
+   .sort((a,b)=>b.sim-a.sim).slice(0,16);
+}
+function weightedEstimate(matches,prior,priorWeight){
+ let total=prior*priorWeight,weight=priorWeight;
+ for(const match of matches){
+   const influence=match.sim**2;
+   total+=match.rating*influence;
+   weight+=influence;
+ }
+ return total/weight;
+}
+function estimates(movie){
+ if(modelCache.has(movie.id))return modelCache.get(movie.id);
+ const similarities=new Map();
+ const people=models.map(({observations,personal,avg,tagEffects},i)=>{
+   const near=similarRatings(movie,observations,similarities);
+   const effects=movie.tags.reduce((total,t)=>total+(tagEffects.get(t)||0),0);
+   const feature=clamp(avg+effects/Math.sqrt(Math.max(3,movie.tags.length)),1,5);
+   const base=weightedEstimate(near,feature,1);
+   const own=individualRating(movie.id,i);
+   const actual=own||fallbackRating(movie.id);
+   const matches=similarRatings(movie,personal,similarities);
+   const value=actual||weightedEstimate(matches,base,.55);
+   return {i,value,actual:Boolean(actual),matches,near,fallback:i!==AIDAN&&!personal.length};
+ });
+ modelCache.set(movie.id,people);
+ return people;
+}
+function scoreMovie(movie){
+ if(scoreCache.has(movie.id))return scoreCache.get(movie.id);
+ const individual=estimates(movie).filter(p=>audience.has(p.i));
+ // Empty profiles share one fallback. Never add another vote for Aidan.
+ const voters=individual.filter(p=>!p.fallback);
+ const fallback=individual.find(p=>p.fallback);
+ if(fallback && !audience.has(AIDAN))voters.push(fallback);
+ const near=voters.flatMap(p=>p.near).sort((a,b)=>b.sim-a.sim);
+ const prediction=mean(voters.map(p=>p.value));
+ const dissenters=voters.filter(p=>p.value<=2.2 && !p.fallback).length;
  const caution=dissenters>=2,seen=countSeen(movie.id);
- const rank=family-(caution?.65+(dissenters-2)*.12:0)-(seen>=2?.38+(seen-2)*.15:0);
- return {avg:family,dissenters,caution,seen,rank,individual:people};
+ // Prefer a consensus when the same average hides very different preferences.
+ const spread=prediction-Math.min(...voters.map(p=>p.value));
+ const rank=prediction-.25*spread-(caution?.5:0)-(seen>=2?.38:0);
+ const result={avg:prediction,dissenters,caution,seen,rank,individual,near};
+ scoreCache.set(movie.id,result);
+ return result;
+}
+function audienceControls(){
+ const all=audience.size===BASE_NAMES.length;
+ $('audienceName').textContent=all?'Everyone':state.names.filter((_,i)=>audience.has(i)).join(', ');
+ $('everyone').setAttribute('aria-pressed',String(all));
+ state.names.forEach((name,i)=>{
+   const button=$('viewers').children[i];
+   button.textContent=name;
+   button.setAttribute('aria-pressed',String(audience.has(i)));
+ });
+ const personal=[...audience].filter(i=>i===AIDAN||models[i].personal.length).length;
+ $('viewerNote').textContent=`${personal} of ${audience.size} viewers have ratings. ${state.names[AIDAN]}’s imported scores fill gaps.`;
+}
+function changeAudience(index){
+ if(index===null || (audience.size===1 && audience.has(index))){
+   BASE_NAMES.forEach((_,i)=>audience.add(i));
+ }else if(audience.has(index))audience.delete(index);
+ else audience.add(index);
+ scoreCache.clear();
+ $('sortFilter').value='fit';
+ limit=15;
+ renderList();
+}
+$('everyone').onclick=()=>changeAudience(null);
+BASE_NAMES.forEach((_,i)=>{
+ const button=document.createElement('button');
+ button.type='button';
+ button.onclick=()=>changeAudience(i);
+ $('viewers').append(button);
+});
+$('watching').hidden=false;
+function predictionMarkup(movie,compact=false){
+ if(movie.source==='historical'||hasRating(movie.id))return '';
+ const fit=movie.fit||scoreMovie(movie);
+ const evidence=fit.individual.flatMap(p=>p.matches.map(o=>({...o,owner:state.names[p.i]})));
+ const personal=evidence.sort((a,b)=>b.sim-a.sim)[0];
+ const shown=new Set(personal?[personal.movie.id]:[]);
+ const family=fit.near.filter(o=>{
+   if(shown.has(o.movie.id))return false;
+   shown.add(o.movie.id);
+   return true;
+ });
+ const reasons=(personal?[personal,...family]:family).slice(0,2).map(o=>{
+   const tag=movie.tags.find(t=>o.movie.tags.includes(t) && t!==movie.genre.toLowerCase());
+   const connection=movie.genre===o.movie.genre ? movie.genre : tag?.replaceAll('-',' ');
+   return `<li>${escapeHTML(o.owner||'Family')} rated <strong>${escapeHTML(o.movie.title)}</strong> ${o.rating}/5${connection?' · '+escapeHTML(connection):''}</li>`;
+ });
+ const breakdown=personal?fit.individual.map(p=>
+   `<span>${escapeHTML(state.names[p.i])} · ${p.fallback?'Fallback':p.value.toFixed(1)+'/5'}</span>`
+ ).join(''):'Based on imported ratings and any family scores.';
+ return `<details class="prediction">
+   <summary><b>Predicted ${fit.avg.toFixed(1)}/5</b> ${compact?'Why?':'Why this pick?'}</summary>
+   ${reasons.length?`<ul>${reasons.join('')}</ul>`:'<p>Based on your family average and genre preferences.</p>'}
+   <div class="breakdown">${breakdown}</div>
+   <p>Estimates use similar films and shared themes. Close matches carry more weight.</p>
+ </details>`;
+}
+for(const [title,year,,,,,id,imdb,director] of MORE_MOVIES){
+ MEDIA_META[title]={year,id,imdb,director};
 }
 function media(movie){
  const data=MEDIA_META[movie.title];
@@ -611,25 +1381,43 @@ function posterMarkup(movie){const data=media(movie);const image=posterCache[mov
  return `<div class="poster-frame">${img}<div class="poster-placeholder" style="--p1:${a};--p2:${b}" ><span>${escapeHTML(movie.title)}</span></div></div>`;
 }
 let limit=15;
-const filters=()=>({q:$('discoverSearch').value.toLowerCase().trim(),genre:$('genreFilter').value,mood:$('moodFilter').value,year:$('yearFilter').value,sort:$('sortFilter').value,hide:$('hideSeen').checked,include:$('includeHistorical').checked});
+const searchText=value=>value.toLowerCase().replace(/[.?!’']/g,'').replace(/[- ]+/g,' ').trim();
+const filters=()=>({q:searchText($('discoverSearch').value),genre:$('genreFilter').value,mood:$('moodFilter').value,year:$('yearFilter').value,sort:$('sortFilter').value,hide:$('hideSeen').checked,include:$('includeHistorical').checked});
+// Mix close matches on the first page without changing any predicted score.
+function bestMatches(films){
+ films.sort((a,b)=>b.fit.rank-a.fit.rank||(a.editorial??999)-(b.editorial??999));
+ const repeats=new Map();
+ for(let i=0;i<Math.min(15,films.length);i++){
+   let best=i,bestValue=-Infinity;
+   for(let j=i;j<films.length && films[j].fit.rank>=films[i].fit.rank-.4;j++){
+     const value=films[j].fit.rank-.13*(repeats.get(films[j].genre)||0);
+     if(value>bestValue){best=j;bestValue=value;}
+   }
+   const [choice]=films.splice(best,1);
+   films.splice(i,0,choice);
+   repeats.set(choice.genre,(repeats.get(choice.genre)||0)+1);
+ }
+ return films;
+}
 function filteredMovies(){const f=filters();let films=allMovies.filter(m=>f.include||(m.source!=='historical'&&!hasRating(m.id))).map(m=>({...m,fit:scoreMovie(m)})).filter(m=>{
- if(f.q&&!`${m.title} ${m.summary} ${m.genre} ${m.year}`.toLowerCase().includes(f.q))return false;
+ if(f.q&&!searchText(`${m.title} ${m.summary} ${m.genre} ${m.year} ${media(m).director||''}`).includes(f.q))return false;
  if(f.genre!=='any'&&m.genre!==f.genre)return false;if(f.mood!=='any'&&!m.tags.includes(f.mood))return false;
- if(f.year==='2020'&&m.year<2020)return false;if(f.year==='2015'&&m.year<2015)return false;if(f.year==='before2010'&&m.year>=2010)return false;
+ if(['2025','2020','2015'].includes(f.year)&&m.year<Number(f.year))return false;if(f.year==='before2010'&&m.year>=2010)return false;
  if(f.hide&&m.fit.seen>=2)return false;return true;});
  if(f.sort==='recent')films.sort((a,b)=>b.year-a.year||b.fit.rank-a.fit.rank);
  else if(f.sort==='short')films.sort((a,b)=>(a.runtime||999)-(b.runtime||999));
  else if(['imdb','rt'].includes(f.sort))films.sort((a,b)=>(media(b)[f.sort]??-1)-(media(a)[f.sort]??-1));
- else films.sort((a,b)=>b.fit.rank-a.fit.rank||(a.editorial||999)-(b.editorial||999));
+ else bestMatches(films);
  return films;
 }
-function movieInfo(m){
+function movieInfo(m,tonight=false){
  const src=media(m);
  const query=encodeURIComponent(m.title+' '+m.year);
  const imdb=src.id ? `https://www.imdb.com/title/${src.id}/` : `https://www.imdb.com/find/?q=${query}&s=tt`;
  const rt='https://www.rottentomatoes.com/search?search='+encodeURIComponent(m.title);
  const trailer='https://www.youtube.com/results?search_query='+query+'%20official%20trailer';
  const watch='https://www.justwatch.com/us/search?q='+encodeURIComponent(m.title);
+ const interested=tonight && night.likes.includes(m.id);
  const external='target="_blank" rel="noopener noreferrer"';
  const facts=[
    escapeHTML(m.genre),
@@ -641,24 +1429,161 @@ function movieInfo(m){
    <h3 class="movie-title">${escapeHTML(m.title)} <small>(${m.year})</small></h3>
    <div class="movie-meta">${facts}</div>
    <p class="movie-desc">${escapeHTML(m.summary)}</p>
+   ${!tonight&&src.director?`<div class="movie-credit">Directed by ${escapeHTML(src.director)}</div>`:''}
+   ${predictionMarkup(m,tonight)}
    <div class="movie-links">
-     <a href="${trailer}" ${external}>▶ Trailers on YouTube</a>
-     <a href="${watch}" ${external} title="Check streaming, rental and purchase options on JustWatch US">Where to watch ↗</a>
+     <a class="trailer" href="${trailer}" ${external} aria-label="Search YouTube for ${escapeHTML(m.title)} trailers">▶ ${tonight?'Trailer':'Trailers on YouTube'}</a>
+     ${tonight?`<button class="interest" data-interest="${escapeHTML(m.id)}" aria-label="Interested in ${escapeHTML(m.title)}" aria-pressed="${interested}">${interested?'♥':'♡'} Interested</button>`:''}
+     <a href="${watch}" ${external} title="Check streaming, rental and purchase options on JustWatch US">Where to watch${tonight?'':' ↗'}</a>
+     ${tonight?`<button class="text-action" data-open-rate="${escapeHTML(m.id)}">Watched</button>`:''}
    </div>
    </div>`;
 }
-function movieRow(m,index){const f=m.fit||scoreMovie(m);const status=groupRating(m.id),personalCount=Object.keys(state.ratings[m.id]||{}).length;
+function movieRow(m,index){const f=m.fit||scoreMovie(m);const status=groupRating(m.id),personalCount=BASE_NAMES.filter((_,i)=>individualRating(m.id,i)).length;
  const tags=[status?`<span class="small-chip group">Family rated ${status}/5</span>`:'',personalCount?`<span class="small-chip">${personalCount} individual ${personalCount===1?'rating':'ratings'}</span>`:'',f.caution?'<span class="small-chip warning">2+ may dislike</span>':'',(!status&&!personalCount&&f.seen>0)?`<span class="small-chip">${f.seen}/5 seen</span>`:''].filter(Boolean).join('');
  return `<article class="movie-row ${f.seen>=2?'watched':''}" data-movie="${escapeHTML(m.id)}"><div class="rank">${index+1}</div>${posterMarkup(m)}<div>${movieInfo(m)}${tags?`<div class="member-summary">${tags}</div>`:''}</div><div class="movie-controls"><button type="button" class="primary-btn" data-open-rate="${escapeHTML(m.id)}">${status||personalCount?'Edit rating':'Watched'}</button></div></article>`;
 }
+// A night ends at 4 a.m. local time, so a late showing can cross midnight.
+function nightKey(){
+ const date=new Date();
+ date.setHours(date.getHours()-4);
+ return [date.toDateString(),shared?'shared':'local',[...audience].sort().join('')].join('/');
+}
+function freshNight(){
+ return {key:nightKey(),cards:[],likes:[],seen:[],history:[]};
+}
+let night;
+const nightStorage=()=>'filmclub-tonight-v1-'+(shared?'family':'local')+'-'+[...audience].sort().join('');
+function loadNight(){
+ const next=freshNight();
+ if(night?.key===next.key)return;
+ night=next;
+ try{
+   const saved=JSON.parse(localStorage.getItem(nightStorage()));
+   if(saved?.key===next.key && ['cards','likes','seen','history'].every(k=>Array.isArray(saved[k])))night=saved;
+ }catch{}
+}
+function rememberNight(){
+ try{localStorage.setItem(nightStorage(),JSON.stringify(night));}catch{}
+}
+function dailyBonus(id){
+ let seed=0;
+ for(const c of id+night.key)seed=(Math.imul(seed,31)+c.charCodeAt(0))|0;
+ return (Math.sin(seed)*.5+.5)*.12;
+}
+function candidatesTonight(){
+ return allMovies.filter(m=>m.source!=='historical' && !hasRating(m.id) && !countSeen(m.id));
+}
+function fillNight(){
+ const eligible=candidatesTonight();
+ const valid=new Set(eligible.map(m=>m.id));
+ night.cards=night.cards.filter(id=>valid.has(id));
+ night.likes=night.likes.filter(id=>night.cards.includes(id));
+ const liked=night.likes.map(byId);
+ const seen=new Set([...night.seen,...night.cards]);
+ const choices=eligible.filter(m=>!seen.has(m.id)).map(movie=>{
+   const similarities=liked.map(match=>similarity(movie,match));
+   const affinity=liked.length ? .7*Math.max(...similarities)+.3*mean(similarities) : 0;
+   const quality=scoreMovie(movie).rank;
+   return {movie,value:quality+dailyBonus(movie.id)+.85*affinity};
+ });
+ // Variety only breaks close contests. Stop rewarding it after three distinct styles.
+ while(night.cards.length<5 && choices.length){
+   const lineup=night.cards.map(byId);
+   const styles=new Set(lineup.map(m=>m.genre));
+   let best=0,high=-Infinity;
+   choices.forEach(({movie,value},index)=>{
+     const overlap=styles.size>=3?0:Math.max(0,...lineup.map(m=>similarity(m,movie)));
+     const repeats=lineup.filter(m=>m.genre===movie.genre).length;
+     const repeatPenalty=repeats>=2 ? .25 : (repeats && styles.size<3 ? .09 : 0);
+     const penalty=Math.min(.30,.08*overlap+repeatPenalty);
+     if(value-penalty>high){best=index;high=value-penalty;}
+   });
+   const [{movie}]=choices.splice(best,1);
+   night.cards.push(movie.id);
+   seen.add(movie.id);
+ }
+ night.seen=[...seen];
+ return choices.length;
+}
+function nightActions(){
+ const n=night.likes.length;
+ const count=Math.min(5-n,remainingTonight);
+ const onlyPick=n===5;
+ $('nextFive').textContent=onlyPick?'Pick one for us':!count?'No more matches':
+   n?`Keep ${n} & find ${count} more`:`Show ${count} More`;
+ $('nextFive').disabled=!onlyPick&&!count;
+ $('decide').hidden=onlyPick||!night.cards.length;
+ $('decide').textContent=n===1?'Choose my pick':'Pick one for us';
+ $('previousFive').disabled=!night.history.length;
+ $('nightStatus').textContent=!night.cards.length?'No unwatched movies left.':
+   !count&&!onlyPick?'End of the list':n?`${n} interested`:'';
+}
+let remainingTonight=0;
+function renderTonight(){
+ loadNight();
+ remainingTonight=fillNight();
+ rememberNight();
+ $('five').innerHTML=night.cards.map(id=>{
+   const m=byId(id);
+   return `<article data-movie="${escapeHTML(id)}" class="night-card${night.likes.includes(id)?' kept':''}">
+     ${posterMarkup(m)}${movieInfo(m,true)}</article>`;
+ }).join('');
+ resolvePosters(night.cards.map(byId));
+ nightActions();
+}
+$('five').addEventListener('click',e=>{
+ const button=e.target.closest('[data-interest]');
+ if(!button)return;
+ const id=button.dataset.interest;
+ const keep=!night.likes.includes(id);
+ if(keep)night.likes.push(id);
+ else night.likes=night.likes.filter(x=>x!==id);
+ button.setAttribute('aria-pressed',String(keep));
+ button.textContent=keep?'♥ Interested':'♡ Interested';
+ button.closest('article').classList.toggle('kept',keep);
+ nightActions();
+ rememberNight();
+});
+function refreshFive(){
+ renderTonight();
+ $('tonightTitle').focus({preventScroll:true});
+ $('tonightTitle').scrollIntoView({block:'start'});
+}
+function decide(){
+ const ids=night.likes.length?night.likes:night.cards;
+ presentPick(ids.map(byId));
+}
+$('nextFive').onclick=()=>{
+ if(night.likes.length===5)return decide();
+ night.history.push({cards:night.cards,likes:night.likes});
+ night.cards=night.cards.filter(id=>night.likes.includes(id));
+ night.likes=night.likes.slice();
+ refreshFive();
+};
+$('previousFive').onclick=()=>{
+ const previous=night.history.pop();
+ if(previous){
+   night.cards=previous.cards;
+   night.likes=previous.likes;
+   refreshFive();
+ }
+};
+$('restartFive').onclick=()=>{night=freshNight();refreshFive();};
+$('decide').onclick=decide;
 let cachedList=[];
 let lastPick;
 function pickMovie(){
- const pool=cachedList.filter(m=>m.source!=='historical' && m.fit.seen===0);
+ const pool=bestMatches(cachedList.filter(m=>m.source!=='historical' && m.fit.seen===0)).slice(0,10);
  if(!pool.length){
    $('pickHint').textContent='No unwatched matches. Try changing your filters.';
    return;
  }
+ presentPick(pool);
+}
+function presentPick(pool){
+ if(!pool.length)return;
+ $('pickAgain').onclick=()=>presentPick(pool);
  const choices=pool.length>1 ? pool.filter(m=>m.id!==lastPick) : pool;
  const movie=choices[Math.floor(Math.random()*choices.length)];
  lastPick=movie.id;
@@ -670,28 +1595,48 @@ function pickMovie(){
 }
 $('pickBar').hidden=false;
 $('pickTonight').onclick=pickMovie;
-$('pickAgain').onclick=pickMovie;
+
+$('quickPerson').onchange=renderHistory;
+$('pendingOnly').onchange=renderHistory;
 function renderHistory(){
  const saved=allMovies.filter(m=>hasRating(m.id));
  const originals=allMovies.filter(m=>m.source==='historical'&&!hasRating(m.id));
  const rated=[...saved,...originals];
  $('ratedCount').textContent=rated.length;
  if($('ratedPanel').hidden)return;
+ const picker=$('quickPerson');
+ const who=picker.value;
+ const quick=who!=='';
+ if(picker.options.length===1)state.names.forEach((name,i)=>picker.add(new Option(name,i)));
+ state.names.forEach((name,i)=>picker.options[i+1].text=name);
+ $('quickFilter').hidden=!quick;
+ const pending=m=>!individualRating(m.id,Number(who));
+ const list=quick ? rated.filter(m=>!$('pendingOnly').checked||pending(m)).sort((a,b)=>a.title.localeCompare(b.title)) : rated;
  const query=$('ratedSearch').value.trim().toLowerCase();
- const matches=rated.filter(m=>(m.title+' '+m.year+' '+m.genre).toLowerCase().includes(query));
- $('ratedStatus').textContent=query ? (matches.length ? `${matches.length} of ${rated.length} movies` : 'No rated movies match your search.') :
-   `${saved.length} movies rated in this browser · ${originals.length} with original scores only`;
+ const matches=list.filter(m=>(m.title+' '+m.year+' '+m.genre).toLowerCase().includes(query));
+ const remaining=rated.filter(pending).length;
+ $('ratedStatus').textContent=quick ? `${state.names[who]} · ${rated.length-remaining} of ${rated.length} rated · ${shared?'Saves to family':'Saves on this device'}` :
+ query ? (matches.length ? `${matches.length} of ${rated.length} movies` : 'No rated movies match your search.') :
+   `${saved.length+originals.filter(m=>m.rating).length} rated · ${originals.filter(m=>!m.rating).length} watched without a score`;
  $('ratedList').hidden=!matches.length;
  $('ratedList').innerHTML=matches.map(m=>{
    const family=groupRating(m.id);
    const scores=[];
-   if(family || m.source==='historical'){
-     scores.push(`<span class="small-chip group">${family?'Family':'Original family'} · ${family||m.rating}/5</span>`);
+   if(family){
+     scores.push(`<span class="small-chip group">Family · ${family}/5</span>`);
    }
    state.names.forEach((name,i)=>{
      const score=individualRating(m.id,i);
      if(score)scores.push(`<span class="small-chip">${escapeHTML(name)} · ${score}/5</span>`);
    });
+   if(!scores.length)scores.push('<span class="small-chip">Watched · No score yet</span>');
+   if(quick){
+     const score=individualRating(m.id,Number(who));
+     return `<li class="quick-row" data-movie="${escapeHTML(m.id)}">
+       ${posterMarkup(m)}
+       <div><strong>${escapeHTML(m.title)} <small>(${m.year})</small></strong><div class="rated-genre">${escapeHTML(m.genre)}</div></div>
+       <div class="quick-stars">${[1,2,3,4,5].map(n=>`<button data-quick="${n}" aria-pressed="${score===n}" aria-label="${escapeHTML(state.names[who])}, ${escapeHTML(m.title)}, ${n} out of 5">${n}</button>`).join('')}</div></li>`;
+   }
    return `<li data-movie="${escapeHTML(m.id)}">
      ${posterMarkup(m)}
      <div><strong>${escapeHTML(m.title)} <small>(${m.year})</small></strong>
@@ -701,24 +1646,27 @@ function renderHistory(){
  }).join('');
  resolvePosters(matches);
 }
-function showHistory(open){
- $('ratedPanel').hidden=!open;
- $('recommendationsPanel').hidden=open;
- for(const button of [$('ratedBtn'),$('recommendationsBtn')]){
-   const selected=button===$('ratedBtn') ? open : !open;
-   button.classList.toggle('active',selected);
-   button.setAttribute('aria-pressed',String(selected));
+const panels=['tonight','recommendations','rated'];
+function showPanel(name){
+ for(const tab of panels){
+   const selected=tab===name;
+   $(tab+'Panel').hidden=!selected;
+   $(tab+'Btn').classList.toggle('active',selected);
+   $(tab+'Btn').setAttribute('aria-pressed',String(selected));
  }
- if(open){
-   $('ratedSearch').value='';
-   renderHistory();
- }
+ $('viewerSettings').hidden=name==='rated';
+ if(name==='rated')$('ratedSearch').value='';
+ renderList();
 }
 $('libraryNav').hidden=false;
-$('ratedBtn').onclick=()=>showHistory(true);
-$('recommendationsBtn').onclick=()=>showHistory(false);
+for(const name of panels)$(name+'Btn').onclick=()=>showPanel(name);
 $('ratedSearch').oninput=renderHistory;
-function renderList(){renderHistory();cachedList=filteredMovies();$('pickHint').textContent='Unwatched movies matching your filters';$('movieGrid').innerHTML=cachedList.slice(0,limit).map(movieRow).join('');$('resultsCount').textContent=`${cachedList.length} movies`;$('emptyState').hidden=Boolean(cachedList.length);$('showMoreBtn').hidden=cachedList.length<=limit;resolvePosters(cachedList.slice(0,limit));}
+function renderList(){
+ audienceControls();
+ renderHistory();
+ if(!$('tonightPanel').hidden)return renderTonight();
+ if($('recommendationsPanel').hidden)return;
+ cachedList=filteredMovies();$('pickHint').textContent='Random pick from your top 10 unwatched matches';$('movieGrid').innerHTML=cachedList.slice(0,limit).map(movieRow).join('');$('resultsCount').textContent=`${cachedList.length} movies`;$('emptyState').hidden=Boolean(cachedList.length);$('showMoreBtn').hidden=cachedList.length<=limit;resolvePosters(cachedList.slice(0,limit));}
 let posterPending=new Set();
 async function resolvePosters(list){ // Public artwork lookup, no API key. Failures leave an intentional fallback.
  for(const m of list){if(((media(m).poster||media(m).id)&&!posterFailed.has(m.id))||posterCache[m.id]||posterPending.has(m.id)||posterFailed.has('lookup:'+m.id))continue;
@@ -740,38 +1688,62 @@ async function resolvePosters(list){ // Public artwork lookup, no API key. Failu
 }
 function toast(msg){const el=$('toast');el.textContent=msg;el.classList.add('visible');clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove('visible'),2400);}
 let currentMovie=null,mode='group',person=0;
-function openRating(id){currentMovie=id;mode='group';person=0;renderDialog();$('ratingDialog').showModal();}
+function openRating(id){currentMovie=id;
+ const selected=shared?$('profile').value:'family';
+ mode=selected==='family'?'group':'individual';
+ person=mode==='group'?0:Number(selected);renderDialog();$('ratingDialog').showModal();}
 function renderDialog(){const m=byId(currentMovie);if(!m)return;
  $('modalTitle').textContent=m.title;$('modalSubtitle').textContent=`${m.year} · ${m.genre}${m.runtime?' · '+Math.floor(m.runtime/60)+'h '+(m.runtime%60)+'m':''}`;
  $('groupMode').classList.toggle('active',mode==='group');$('individualMode').classList.toggle('active',mode==='individual');
  $('groupMode').setAttribute('aria-selected',String(mode==='group'));$('individualMode').setAttribute('aria-selected',String(mode==='individual'));
  $('groupRatingSection').hidden=mode!=='group';$('individualRatingSection').hidden=mode!=='individual';
- $('groupScoreLabel').textContent=groupRating(m.id)?`${groupRating(m.id)} / 5`:m.source==='historical'?`Original: ${m.rating} / 5`:'Not rated';
+ $('groupScoreLabel').textContent=groupRating(m.id)?`${groupRating(m.id)} / 5`:'Not rated';
  $('groupStars').innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-set-group="${n}" class="${groupRating(m.id)===n?'selected':''}" aria-label="Family rating ${n}/5" aria-pressed="${groupRating(m.id)===n}">${n}</button>`).join('');
  $('memberPicker').innerHTML=state.names.map((name,i)=>`<option value="${i}">${escapeHTML(name)}</option>`).join('');$('memberPicker').value=String(person);
- const individual=individualRating(m.id,person),effective=individual||groupRating(m.id);
- $('individualScoreLabel').textContent=individual?`${individual} / 5`:effective?`Family default: ${effective} / 5`:'Not rated';
+ const seeded=person===AIDAN && imported.has(m.id);
+ $('clearIndividualRating').textContent=seeded?'Restore imported rating':'Clear individual rating';
+ $('clearIndividualRating').hidden=seeded&&!validRating(state.ratings[m.id]?.[person]);
+ const individual=individualRating(m.id,person),effective=individual||fallbackRating(m.id);
+ $('individualScoreLabel').textContent=individual?`${individual} / 5`:effective?`Fallback: ${effective} / 5`:'Not rated';
  $('individualStars').innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-set-individual="${n}" class="${individual===n?'selected':''}" aria-label="${escapeHTML(state.names[person])} rating ${n}/5" aria-pressed="${individual===n}">${n}</button>`).join('');
- $('modalHistorical').textContent=m.source==='historical'?`Previous group score: ${m.rating}/5. A new family rating here replaces it in recommendation learning.`:'Scores save immediately. To edit later, open Already Rated.';
+ $('modalHistorical').textContent=m.rating?`${state.names[AIDAN]}’s rating fills gaps unless you set a family score. Individual ratings take priority.`:'Scores save when selected. To edit later, open Already Rated.';
 }
-function update(){save();rebuildModel();renderList();renderDialog();}
-function setGroupRating(value){state.groupRatings[currentMovie]=value;update();toast('Family rating saved for all five.');}
-function setIndividualRating(value){state.ratings[currentMovie]??={};state.ratings[currentMovie][person]=value;update();toast(`Saved for ${state.names[person]}.`);}
-function clearGroupRating(){delete state.groupRatings[currentMovie];state.groupSeen=state.groupSeen.filter(id=>id!==currentMovie);update();toast('Family rating cleared.');}
-function clearIndividualRating(){if(state.ratings[currentMovie])delete state.ratings[currentMovie][person];state.seen[currentMovie]=state.seen[currentMovie]?.filter(i=>i!==String(person));update();toast('Individual rating cleared.');}
+async function changeScore(person,value,id=currentMovie){
+ if(shared){
+   const current=person==='family'?groupRating(id):individualRating(id,person);
+   if(value!==null && current===value)return;
+   if(!await sync('edit',{changes:[{kind:'score',id,person,value}]}))return;
+ }else{
+   const family=person==='family';
+   const target=family?state.groupRatings:(state.ratings[id]??={});
+   const key=family?id:person;
+   if(value===null){
+     delete target[key];
+     if(family)state.groupSeen=state.groupSeen.filter(x=>x!==id);
+     else state.seen[id]=state.seen[id]?.filter(i=>i!==String(person));
+   }else target[key]=value;
+   save();
+   redraw();
+ }
+ toast(value===null?(person===AIDAN&&imported.has(id)?'Imported rating restored.':'Rating cleared.'):'Rating saved.');
+}
 function resetFilters(){for(const id of ['genreFilter','moodFilter','yearFilter'])$(id).value='any';$('sortFilter').value='fit';$('hideSeen').checked=false;$('includeHistorical').checked=false;$('discoverSearch').value='';limit=15;renderList();}
 // Interactions
-$('jumpToFilters').addEventListener('click',()=>$('filters').scrollIntoView({behavior:'smooth'}));
+$('jumpToFilters').addEventListener('click',()=>$('discoverSearch').focus());
 $('showMoreBtn').addEventListener('click',()=>{limit+=15;renderList();});
 $('resetFilters').addEventListener('click',resetFilters);
 for(const id of ['genreFilter','moodFilter','yearFilter','sortFilter','hideSeen','includeHistorical'])$(id).addEventListener('change',()=>{limit=15;renderList();});
 $('discoverSearch').addEventListener('input',()=>{limit=15;renderList();});
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.quick && $('quickPerson').value!==''){
+   const id=b.closest('li').dataset.movie;
+   return changeScore(Number($('quickPerson').value),Number(b.dataset.quick),id);
+ }
  if(b.dataset.openRate)return openRating(b.dataset.openRate);
  if(b.dataset.mode){mode=b.dataset.mode;renderDialog();return;}
- if(b.dataset.setGroup)return setGroupRating(Number(b.dataset.setGroup));
- if(b.dataset.setIndividual)return setIndividualRating(Number(b.dataset.setIndividual));
+ if(b.dataset.setGroup)return changeScore('family',Number(b.dataset.setGroup));
+ if(b.dataset.setIndividual)return changeScore(person,Number(b.dataset.setIndividual));
 });
 // Retry failed externally hosted posters using the keyless iTunes artwork lookup.
 document.addEventListener('error',event=>{
@@ -784,15 +1756,35 @@ document.addEventListener('error',event=>{
  resolvePosters([movie]);
 },true);
 $('memberPicker').addEventListener('change',e=>{person=Number(e.target.value);renderDialog();});
-$('clearGroupRating').addEventListener('click',clearGroupRating);
-$('clearIndividualRating').addEventListener('click',clearIndividualRating);
+$('clearGroupRating').addEventListener('click',()=>changeScore('family',null));
+$('clearIndividualRating').addEventListener('click',()=>changeScore(person,null));
 $('closeRatingBtn').addEventListener('click',()=>$('ratingDialog').close());
 $('doneRatingBtn').addEventListener('click',()=>$('ratingDialog').close());
-$('renameProfilesBtn').addEventListener('click',()=>{state.names=state.names.map((old,i)=>{const value=prompt(`Name for family member ${i+1}`,old);return value===null?old:value.trim().slice(0,30)||old;});save();renderDialog();renderHistory();toast('Member names updated.');});
+$('renameProfilesBtn').onclick=async ()=>{
+ const changes=[];
+ state.names.forEach((old,person)=>{
+   const value=prompt('Name for family member '+(person+1),old)?.trim().slice(0,30);
+   if(value&&value!==old)changes.push({kind:'name',person,value});
+ });
+ if(!changes.length)return;
+ if(shared){
+   if(!await sync('edit',{changes}))return;
+ }else{
+   changes.forEach(({person,value})=>state.names[person]=value);
+   save();renderDialog();renderList();
+ }
+ toast('Member names updated.');
+};
 $('addMovieBtn').addEventListener('click',()=>$('addDialog').showModal());
 $('closeAddBtn').addEventListener('click',()=>$('addDialog').close());
-$('addMovieForm').addEventListener('submit',e=>{e.preventDefault();const form=new FormData(e.currentTarget);const title=String(form.get('title')||'').trim(),year=Number(form.get('year')),genre=String(form.get('genre')),vibe=String(form.get('vibe'));if(!title||!year)return;const id=slug(title,year);if(!byId(id)){state.custom.push({id,title,year,genre,summary:'Added to your family movie list.',tags:tokens(genre.toLowerCase()+' '+vibe),runtime:0,source:'custom',editorial:1000});buildCatalog();save();rebuildModel();renderList();}e.currentTarget.reset();$('addDialog').close();openRating(id);});
-rebuildModel();renderList();
+$('addMovieForm').addEventListener('submit',async e=>{e.preventDefault();const form=new FormData(e.target);const title=String(form.get('title')||'').trim(),year=Number(form.get('year')),genre=String(form.get('genre')),vibe=String(form.get('vibe'));if(!title||!year)return;const id=slug(title,year);if(!byId(id)){const movie={id,title,year,genre,summary:'Added to your family movie list.',tags:tokens(genre.toLowerCase()+' '+vibe),runtime:0,source:'custom',editorial:1000};
+ if(shared){
+   if(!await sync('edit',{changes:[{kind:'movie',id,value:movie}]}))return;
+ }else{state.custom.push(movie);save();redraw();}
+}e.target.reset();$('addDialog').close();openRating(id);});
+rebuildModel();
+showPanel('tonight');
+if(!staticSite)restoreSession();
 window.FamilyFilmClub={getState:()=>structuredClone(state),score:title=>{const m=allMovies.find(x=>x.title===title);return m?scoreMovie(m):null;},getRanked:()=>filteredMovies().slice(0,10).map(m=>({title:m.title,rank:round(m.fit.rank),score:round(m.fit.avg)})),catalogCount:()=>allMovies.length};
 })();
 
